@@ -1,0 +1,1483 @@
+video_file,feature_path,sentence_id,sentence,category
+6C.mp4,./features/pose_data/6C.npy,6,Where is the waiting area?,General hospital interactions
+7A.mp4,./features/pose_data/7A.npy,7,What floor is the pediatric ward on?,General hospital interactions
+12C.mp4,./features/pose_data/12C.npy,12,What are the visiting hours?,General hospital interactions
+13D.mp4,./features/pose_data/13D.npy,13,Can I see the doctor now?,General hospital interactions
+14D.mp4,./features/pose_data/14D.npy,14,Is this the maternity ward?,General hospital interactions
+18A.mp4,./features/pose_data/18A.npy,18,What is your full name?,General hospital interactions
+19D.mp4,./features/pose_data/19D.npy,19,Please take a number and wait your turn.,General hospital interactions
+24A.mp4,./features/pose_data/24A.npy,24,Can I have a copy of my medical records?,General hospital interactions
+26D.mp4,./features/pose_data/26D.npy,26,Do you have a parking space available?,General hospital interactions
+34A.mp4,./features/pose_data/34A.npy,34,I need help filling out this form.,General hospital interactions
+35C.mp4,./features/pose_data/35C.npy,35,Can I have a translator?,General hospital interactions
+40A.mp4,./features/pose_data/40A.npy,40,What should I do after registration?,General hospital interactions
+41D.mp4,./features/pose_data/41D.npy,41,Are there any specialists available today?,General hospital interactions
+41C.mp4,./features/pose_data/41C.npy,41,Are there any specialists available today?,General hospital interactions
+50A.mp4,./features/pose_data/50A.npy,50,Do you have a map of the hospital?,General hospital interactions
+58A.mp4,./features/pose_data/58A.npy,58,Is there a church or prayer room in the hospital?,General hospital interactions
+58C.mp4,./features/pose_data/58C.npy,58,Is there a church or prayer room in the hospital?,General hospital interactions
+60A.mp4,./features/pose_data/60A.npy,60,Where is the nearest coffee shop?,General hospital interactions
+66C.mp4,./features/pose_data/66C.npy,66,Where is the nearest taxi stand?,General hospital interactions
+71C.mp4,./features/pose_data/71C.npy,71,Can I get a copy of my MRI scan?,General hospital interactions
+76D.mp4,./features/pose_data/76D.npy,76,Is there a patient support group I can join?,General hospital interactions
+77A.mp4,./features/pose_data/77A.npy,77,Can I get a copy of my CT scan results?,General hospital interactions
+81A.mp4,./features/pose_data/81A.npy,81,Where is the nearest airport?,General hospital interactions
+83A.mp4,./features/pose_data/83A.npy,83,Can I get a copy of my blood test results?,General hospital interactions
+85C.mp4,./features/pose_data/85C.npy,85,Is there a patient waiting-room in the hospital?,General hospital interactions
+96C.mp4,./features/pose_data/96C.npy,96,Where is the washroom?,General hospital interactions
+96A.mp4,./features/pose_data/96A.npy,96,Where is the washroom?,General hospital interactions
+100D.mp4,./features/pose_data/100D.npy,100,Is there a patient recovery room?,General hospital interactions
+102D.mp4,./features/pose_data/102D.npy,102,Where is the nearest laundry?,General hospital interactions
+103D.mp4,./features/pose_data/103D.npy,103,Is there a patient rehabilitation center?,General hospital interactions
+106D.mp4,./features/pose_data/106D.npy,106,Is there any queit room?,General hospital interactions
+118C.mp4,./features/pose_data/118C.npy,118,Please take a seat for me to check your blood pressure.,General hospital interactions
+125C.mp4,./features/pose_data/125C.npy,125,Have you been here before?,General hospital interactions
+126C.mp4,./features/pose_data/126C.npy,126,Is this your first time?,General hospital interactions
+128A.mp4,./features/pose_data/128A.npy,128,What foods should I avoid?,General hospital interactions
+129D.mp4,./features/pose_data/129D.npy,129,I think I broke my arm.,General hospital interactions
+131A.mp4,./features/pose_data/131A.npy,131,Can I see a doctor immediately?,General hospital interactions
+133C.mp4,./features/pose_data/133C.npy,133,Where is the ICU?,General hospital interactions
+134A.mp4,./features/pose_data/134A.npy,134,Is the patient allowed to receive visitors?,General hospital interactions
+136C.mp4,./features/pose_data/136C.npy,136,Do I need to schedule another appointment?,General hospital interactions
+137A.mp4,./features/pose_data/137A.npy,137,I think there's fire in the next room.,General hospital interactions
+137C.mp4,./features/pose_data/137C.npy,137,I think there's fire in the next room.,General hospital interactions
+145D.mp4,./features/pose_data/145D.npy,145,Is there a patient wound care service?,General hospital interactions
+162A.mp4,./features/pose_data/162A.npy,162,let me check your temperature.,General hospital interactions
+167A.mp4,./features/pose_data/167A.npy,167,You need to update your insurance information.,General hospital interactions
+167C.mp4,./features/pose_data/167C.npy,167,You need to update your insurance information.,General hospital interactions
+169A.mp4,./features/pose_data/169A.npy,169,You need to renew your NHIS card.,General hospital interactions
+195A.mp4,./features/pose_data/195A.npy,195,I have not eaten. Can I take the injection?,General hospital interactions
+202D.mp4,./features/pose_data/202D.npy,202,Can you describe your symptoms?,Doctor-Patient interactions
+203C.mp4,./features/pose_data/203C.npy,203,How long have you been feeling unwell?,Doctor-Patient interactions
+205D.mp4,./features/pose_data/205D.npy,205,Are you currently taking any medications?,Doctor-Patient interactions
+206A.mp4,./features/pose_data/206A.npy,206,Have you had any surgeries before?,Doctor-Patient interactions
+207D.mp4,./features/pose_data/207D.npy,207,When did the sickness start?,Doctor-Patient interactions
+213A.mp4,./features/pose_data/213A.npy,213,Have you been exposed to any sick person recently?,Doctor-Patient interactions
+216D.mp4,./features/pose_data/216D.npy,216,Please take a deep breath.,Doctor-Patient interactions
+227A.mp4,./features/pose_data/227A.npy,227,Do you feel fatigued during the day?,Doctor-Patient interactions
+230A.mp4,./features/pose_data/230A.npy,230,Please describe your daily activities.,Doctor-Patient interactions
+232A.mp4,./features/pose_data/232A.npy,232,How would you rate your pain on a scale of 1 to 10?,Doctor-Patient interactions
+240D.mp4,./features/pose_data/240D.npy,240,Are you able to eat and drink normally?,Doctor-Patient interactions
+247A.mp4,./features/pose_data/247A.npy,247,Do you experience chest pain during exercise?,Doctor-Patient interactions
+248C.mp4,./features/pose_data/248C.npy,248,Have you noticed any changes in your appetite?,Doctor-Patient interactions
+255C.mp4,./features/pose_data/255C.npy,255,Do you feel any discomfort in your chest?,Doctor-Patient interactions
+256A.mp4,./features/pose_data/256A.npy,256,Have you noticed any changes in your skin?,Doctor-Patient interactions
+261C.mp4,./features/pose_data/261C.npy,261,Do you feel any discomfort in your abdomen?,Doctor-Patient interactions
+263D.mp4,./features/pose_data/263D.npy,263,Do you have any trouble with your memory?,Doctor-Patient interactions
+266C.mp4,./features/pose_data/266C.npy,266,Have you been experiencing any muscle weakness?,Doctor-Patient interactions
+269D.mp4,./features/pose_data/269D.npy,269,Please give me your card,Doctor-Patient interactions
+271C.mp4,./features/pose_data/271C.npy,271,Do you feel any discomfort in your neck?,Doctor-Patient interactions
+280A.mp4,./features/pose_data/280A.npy,280,How often do you release bowel?,Doctor-Patient interactions
+287D.mp4,./features/pose_data/287D.npy,287,Do you feel any discomfort in your hands?,Doctor-Patient interactions
+288A.mp4,./features/pose_data/288A.npy,288,Have you noticed any changes in your skin color?,Doctor-Patient interactions
+299C.mp4,./features/pose_data/299C.npy,299,Do you feel any discomfort in your arm?,Doctor-Patient interactions
+302C.mp4,./features/pose_data/302C.npy,302,It’s normal to feel this way,Doctor-Patient interactions
+303D.mp4,./features/pose_data/303D.npy,303,You're overworking yourself,Doctor-Patient interactions
+307D.mp4,./features/pose_data/307D.npy,307,Have you noticed any changes in your vision?,Doctor-Patient interactions
+321D.mp4,./features/pose_data/321D.npy,321,Can you walk without assistance?,Doctor-Patient interactions
+330C.mp4,./features/pose_data/330C.npy,330,Have you been experiencing any pain when swallowing?,Doctor-Patient interactions
+332D.mp4,./features/pose_data/332D.npy,332,Have you been feeling more emotionally balanced?,Doctor-Patient interactions
+341A.mp4,./features/pose_data/341A.npy,341,Do you feel any discomfort in your stomach area?,Doctor-Patient interactions
+341D.mp4,./features/pose_data/341D.npy,341,Do you feel any discomfort in your stomach area?,Doctor-Patient interactions
+348C.mp4,./features/pose_data/348C.npy,348,Have you been feeling more sluggish lately?,Doctor-Patient interactions
+348A.mp4,./features/pose_data/348A.npy,348,Have you been feeling more sluggish lately?,Doctor-Patient interactions
+351A.mp4,./features/pose_data/351A.npy,351,Do you have any trouble with your temperature regulation?,Doctor-Patient interactions
+354C.mp4,./features/pose_data/354C.npy,354,Have you noticed any changes in your breathing patterns?,Doctor-Patient interactions
+355A.mp4,./features/pose_data/355A.npy,355,Do you have any trouble with your blood circulation?,Doctor-Patient interactions
+357C.mp4,./features/pose_data/357C.npy,357,Do you feel any discomfort in your mouth?,Doctor-Patient interactions
+361D.mp4,./features/pose_data/361D.npy,361,Do you feel any discomfort in your throat?,Doctor-Patient interactions
+361A.mp4,./features/pose_data/361A.npy,361,Do you feel any discomfort in your throat?,Doctor-Patient interactions
+373C.mp4,./features/pose_data/373C.npy,373,Apply this ointment on the rash.,Doctor-Patient interactions
+378C.mp4,./features/pose_data/378C.npy,378,Exercise regularly.,Doctor-Patient interactions
+379D.mp4,./features/pose_data/379D.npy,379,Don’t smoke or drink alcohol.,Doctor-Patient interactions
+379A.mp4,./features/pose_data/379A.npy,379,Don’t smoke or drink alcohol.,Doctor-Patient interactions
+381C.mp4,./features/pose_data/381C.npy,381,Reduce stress levels.,Doctor-Patient interactions
+386D.mp4,./features/pose_data/386D.npy,386,Let's do a scan.,Doctor-Patient interactions
+390A.mp4,./features/pose_data/390A.npy,390,You need a follow-up visit.,Doctor-Patient interactions
+394D.mp4,./features/pose_data/394D.npy,394,Have you been feeling more tired during the day?,Doctor-Patient interactions
+396C.mp4,./features/pose_data/396C.npy,396,Have you noticed any changes in your mental state?,Doctor-Patient interactions
+396D.mp4,./features/pose_data/396D.npy,396,Have you noticed any changes in your mental state?,Doctor-Patient interactions
+401D.mp4,./features/pose_data/401D.npy,401,Your rash appears to be an allergic reaction.,Dermatology and skin conditions
+405D.mp4,./features/pose_data/405D.npy,405,The dermatologist will examine your skin closely.,Dermatology and skin conditions
+405C.mp4,./features/pose_data/405C.npy,405,The dermatologist will examine your skin closely.,Dermatology and skin conditions
+406D.mp4,./features/pose_data/406D.npy,406,Have you noticed any changes in the color?,Dermatology and skin conditions
+407D.mp4,./features/pose_data/407D.npy,407,This skin condition is common and treatable.,Dermatology and skin conditions
+408D.mp4,./features/pose_data/408D.npy,408,We need to perform a test to rule out any concerns.,Dermatology and skin conditions
+414C.mp4,./features/pose_data/414C.npy,414,This condition is often triggered by stress or diet.,Dermatology and skin conditions
+418A.mp4,./features/pose_data/418A.npy,418,Please apply this cream daily.,Dermatology and skin conditions
+418C.mp4,./features/pose_data/418C.npy,418,Please apply this cream daily.,Dermatology and skin conditions
+423D.mp4,./features/pose_data/423D.npy,423,This medicated cream should help with the infection.,Dermatology and skin conditions
+426C.mp4,./features/pose_data/426C.npy,426,This medicine will help reduce the pain.,Dermatology and skin conditions
+427A.mp4,./features/pose_data/427A.npy,427,You may experience some redness after the procedure.,Dermatology and skin conditions
+429C.mp4,./features/pose_data/429C.npy,429,You should avoid hot showers to prevent skin irritation.,Dermatology and skin conditions
+430A.mp4,./features/pose_data/430A.npy,430,We’ll prescribe a medicated cream for your condition.,Dermatology and skin conditions
+431A.mp4,./features/pose_data/431A.npy,431,Wash your face before going to bed.,Dermatology and skin conditions
+433D.mp4,./features/pose_data/433D.npy,433,Please let us know if the rash spreads further.,Dermatology and skin conditions
+433C.mp4,./features/pose_data/433C.npy,433,Please let us know if the rash spreads further.,Dermatology and skin conditions
+438A.mp4,./features/pose_data/438A.npy,438,You may experience some mild peeling after this treatment.,Dermatology and skin conditions
+442C.mp4,./features/pose_data/442C.npy,442,This procedure may leave slight redness for a few hours.,Dermatology and skin conditions
+451A.mp4,./features/pose_data/451A.npy,451,You should avoid repeating clothes.,Dermatology and skin conditions
+451D.mp4,./features/pose_data/451D.npy,451,You should avoid repeating clothes.,Dermatology and skin conditions
+452A.mp4,./features/pose_data/452A.npy,452,The treatment may take a few weeks to show results.,Dermatology and skin conditions
+457A.mp4,./features/pose_data/457A.npy,457,Excessive sun exposure can increase your risk of skin cancer.,Dermatology and skin conditions
+457D.mp4,./features/pose_data/457D.npy,457,Excessive sun exposure can increase your risk of skin cancer.,Dermatology and skin conditions
+458A.mp4,./features/pose_data/458A.npy,458,This cream will help soothe the irritation.,Dermatology and skin conditions
+459A.mp4,./features/pose_data/459A.npy,459,We suggest avoiding dairy products.,Dermatology and skin conditions
+461C.mp4,./features/pose_data/461C.npy,461,The redness should subside within a few hours.,Dermatology and skin conditions
+463A.mp4,./features/pose_data/463A.npy,463,Wearing loose-fitting clothes can help prevent skin irritation.,Dermatology and skin conditions
+464C.mp4,./features/pose_data/464C.npy,464,You should apply the ointment twice daily for best results.,Dermatology and skin conditions
+465D.mp4,./features/pose_data/465D.npy,465,The skin biopsy procedure will be quick and painless.,Dermatology and skin conditions
+466D.mp4,./features/pose_data/466D.npy,466,Your skin may feel dry after the chemical peel.,Dermatology and skin conditions
+467C.mp4,./features/pose_data/467C.npy,467,We recommend a humidifier to prevent dry skin.,Dermatology and skin conditions
+468D.mp4,./features/pose_data/468D.npy,468,This medication may cause sensitivity to sunlight.,Dermatology and skin conditions
+470C.mp4,./features/pose_data/470C.npy,470,Your skin appears to be healing well after the treatment.,Dermatology and skin conditions
+472A.mp4,./features/pose_data/472A.npy,472,This antibacterial soap will help reduce infection risks.,Dermatology and skin conditions
+473C.mp4,./features/pose_data/473C.npy,473,Your condition might improve with dietary changes.,Dermatology and skin conditions
+474A.mp4,./features/pose_data/474A.npy,474,This gel is specifically formulated for rosacea.,Dermatology and skin conditions
+476C.mp4,./features/pose_data/476C.npy,476,We’ll monitor your progress over the next few weeks.,Dermatology and skin conditions
+477C.mp4,./features/pose_data/477C.npy,477,Your rash should start to fade within a few days.,Dermatology and skin conditions
+480A.mp4,./features/pose_data/480A.npy,480,This cream is designed for sensitive and inflamed skin.,Dermatology and skin conditions
+482A.mp4,./features/pose_data/482A.npy,482,You should wash your face with lukewarm water only.,Dermatology and skin conditions
+493A.mp4,./features/pose_data/493A.npy,493,Avoid using multiple acne treatments at the same time.,Dermatology and skin conditions
+494D.mp4,./features/pose_data/494D.npy,494,We suggest a gentle moisturizer for your baby’s skin.,Dermatology and skin conditions
+494C.mp4,./features/pose_data/494C.npy,494,We suggest a gentle moisturizer for your baby’s skin.,Dermatology and skin conditions
+495D.mp4,./features/pose_data/495D.npy,495,This light therapy can help with your condition.,Dermatology and skin conditions
+497D.mp4,./features/pose_data/497D.npy,497,Your scars will fade over time with the right treatment.,Dermatology and skin conditions
+499C.mp4,./features/pose_data/499C.npy,499,The new skincare regimen should improve your skin’s texture.,Dermatology and skin conditions
+503A.mp4,./features/pose_data/503A.npy,503,When was your last medical check-up?,Medical history
+504A.mp4,./features/pose_data/504A.npy,504,Do you have a history of diabetes?,Medical history
+506A.mp4,./features/pose_data/506A.npy,506,Are you allergic to any medications?,Medical history
+512B.mp4,./features/pose_data/512B.npy,512,When did you last have a tetanus shot?,Medical history
+523A.mp4,./features/pose_data/523A.npy,523,Do you have a history of anemia?,Medical history
+527B.mp4,./features/pose_data/527B.npy,527,Do you have a history of thyroid problems?,Medical history
+528A.mp4,./features/pose_data/528A.npy,528,Have you had hepatitis before?,Medical history
+530B.mp4,./features/pose_data/530B.npy,530,Do you have a history of migraines?,Medical history
+536B.mp4,./features/pose_data/536B.npy,536,Have you had issues with high cholesterol?,Medical history
+537B.mp4,./features/pose_data/537B.npy,537,Have you ever had a miscarriage?,Medical history
+538A.mp4,./features/pose_data/538A.npy,538,Have you undergone cancer treatment?,Medical history
+541A.mp4,./features/pose_data/541A.npy,541,Have you had problems with your liver?,Medical history
+553B.mp4,./features/pose_data/553B.npy,553,Have you ever had a blood disorder?,Medical history
+554A.mp4,./features/pose_data/554A.npy,554,He has frequent back pain.,Medical history
+556A.mp4,./features/pose_data/556A.npy,556,I was diagnosed with stomach ulcers in 2021.,Medical history
+557B.mp4,./features/pose_data/557B.npy,557,Have you been diagnosed with any neurological disorders?,Medical history
+558B.mp4,./features/pose_data/558B.npy,558,Do you have a history of low blood pressure?,Medical history
+560B.mp4,./features/pose_data/560B.npy,560,Have you been diagnosed with any lung diseases?,Medical history
+564B.mp4,./features/pose_data/564B.npy,564,Do you have a history of prostate issues?,Medical history
+573B.mp4,./features/pose_data/573B.npy,573,He gets severe headaches every week.,Medical history
+576B.mp4,./features/pose_data/576B.npy,576,She gets frequent urinary tract infections.,Medical history
+577B.mp4,./features/pose_data/577B.npy,577,Have you ever had a lung function test?,Medical history
+578A.mp4,./features/pose_data/578A.npy,578,Have you been diagnosed with any kidney stones?,Medical history
+579B.mp4,./features/pose_data/579B.npy,579,I have a history of fainting spells.,Medical history
+587B.mp4,./features/pose_data/587B.npy,587,I had high blood pressure during pregnancy.,Medical history
+588B.mp4,./features/pose_data/588B.npy,588,He gets frequent nosebleeds.,Medical history
+589A.mp4,./features/pose_data/589A.npy,589,Have you ever had a liver transplant?,Medical history
+602B.mp4,./features/pose_data/602B.npy,602,Have you been diagnosed with any breast cancer?,Medical history
+605B.mp4,./features/pose_data/605B.npy,605,Have you been diagnosed with any vaginal infections?,Medical history
+606A.mp4,./features/pose_data/606A.npy,606,Do you have a history of sexually transmitted infections (STIs)?,Medical history
+611A.mp4,./features/pose_data/611A.npy,611,Has he had food poisoning?,Medical history
+616A.mp4,./features/pose_data/616A.npy,616,Is there a family history of stroke?,Medical history
+617A.mp4,./features/pose_data/617A.npy,617,Have they had malaria recently?,Medical history
+617B.mp4,./features/pose_data/617B.npy,617,Have they had malaria recently?,Medical history
+619B.mp4,./features/pose_data/619B.npy,619,Severe headaches occur weekly.,Medical history
+628B.mp4,./features/pose_data/628B.npy,628,Kidney stones caused severe pain and required surgery.,Medical history
+637A.mp4,./features/pose_data/637A.npy,637,Low blood sugar causes dizziness and sweating.,Medical history
+642A.mp4,./features/pose_data/642A.npy,642,Does arthritis affect mobility?,Medical history
+648B.mp4,./features/pose_data/648B.npy,648,Skin rashes appear after using certain soaps.,Medical history
+652B.mp4,./features/pose_data/652B.npy,652,Food poisoning caused vomiting and diarrhea.,Medical history
+654A.mp4,./features/pose_data/654A.npy,654,Do fainting spells happen in hot weather?,Medical history
+658A.mp4,./features/pose_data/658A.npy,658,Have you ever had a shoulder surgery?,Medical history
+662A.mp4,./features/pose_data/662A.npy,662,Was a fungal infection treated with cream?,Medical history
+675B.mp4,./features/pose_data/675B.npy,675,The dislocated shoulder happened during a fall.,Medical history
+680B.mp4,./features/pose_data/680B.npy,680,Have you been diagnosed with any organ failure?,Medical history
+681B.mp4,./features/pose_data/681B.npy,681,Do you have a history of organ rejection?,Medical history
+683A.mp4,./features/pose_data/683A.npy,683,Can you fart after the surgery?,Medical history
+689B.mp4,./features/pose_data/689B.npy,689,Do nosebleeds happen during harmattan?,Medical history
+695A.mp4,./features/pose_data/695A.npy,695,Have you been diagnosed with any prostate issues?,Medical history
+697B.mp4,./features/pose_data/697B.npy,697,Have you ever had a prostate exam?,Medical history
+699B.mp4,./features/pose_data/699B.npy,699,A cat scratch required antibiotic treatment.,Medical history
+703A.mp4,./features/pose_data/703A.npy,703,We will start with a physical examination.,Treatment and diagnosis
+714B.mp4,./features/pose_data/714B.npy,714,You will need to take this medication with food.,Treatment and diagnosis
+720A.mp4,./features/pose_data/720A.npy,720,We need to do some tests to determine the cause of your symptoms.,Treatment and diagnosis
+723B.mp4,./features/pose_data/723B.npy,723,You need to take this prescription for 10 days.,Treatment and diagnosis
+724A.mp4,./features/pose_data/724A.npy,724,"The surgery was successful, and you should recover soon.",Treatment and diagnosis
+728B.mp4,./features/pose_data/728B.npy,728,I'll prescribe some antibiotics for your condition.,Treatment and diagnosis
+729A.mp4,./features/pose_data/729A.npy,729,The X-ray shows no fractures.,Treatment and diagnosis
+735B.mp4,./features/pose_data/735B.npy,735,We need to change your medication due to side effects.,Treatment and diagnosis
+738B.mp4,./features/pose_data/738B.npy,738,You will need to rest and avoid strenuous activity.,Treatment and diagnosis
+754A.mp4,./features/pose_data/754A.npy,754,The doctor has suggested a low-sodium diet to manage your blood pressure.,Treatment and diagnosis
+771A.mp4,./features/pose_data/771A.npy,771,You will need to avoid strenuous activities for the next two weeks.,Treatment and diagnosis
+773A.mp4,./features/pose_data/773A.npy,773,You will need to take this medication before bedtime.,Treatment and diagnosis
+775A.mp4,./features/pose_data/775A.npy,775,Take this medicine twice a day.,Treatment and diagnosis
+775B.mp4,./features/pose_data/775B.npy,775,Take this medicine twice a day.,Treatment and diagnosis
+776A.mp4,./features/pose_data/776A.npy,776,Rest well and drink plenty of water.,Treatment and diagnosis
+777A.mp4,./features/pose_data/777A.npy,777,Avoid lifting heavy things for now.,Treatment and diagnosis
+785A.mp4,./features/pose_data/785A.npy,785,Wash your hands often to stay clean.,Treatment and diagnosis
+788B.mp4,./features/pose_data/788B.npy,788,Do not smoke to help your lungs heal.,Treatment and diagnosis
+793A.mp4,./features/pose_data/793A.npy,793,Avoid crowded places to stay safe.,Treatment and diagnosis
+794B.mp4,./features/pose_data/794B.npy,794,Drink warm water to help your throat.,Treatment and diagnosis
+798A.mp4,./features/pose_data/798A.npy,798,Eat more beans and fish for protein.,Treatment and diagnosis
+803A.mp4,./features/pose_data/803A.npy,803,Take this medicine with breakfast.,Treatment and diagnosis
+805A.mp4,./features/pose_data/805A.npy,805,Eat more whole grains like oats.,Treatment and diagnosis
+806B.mp4,./features/pose_data/806B.npy,806,Avoid too much bread and milk.,Treatment and diagnosis
+812B.mp4,./features/pose_data/812B.npy,812,Avoid sitting for too long; move around.,Treatment and diagnosis
+813B.mp4,./features/pose_data/813B.npy,813,Drink coconut water to stay hydrated.,Treatment and diagnosis
+813A.mp4,./features/pose_data/813A.npy,813,Drink coconut water to stay hydrated.,Treatment and diagnosis
+816B.mp4,./features/pose_data/816B.npy,816,Avoid too much screen time before bed.,Treatment and diagnosis
+829A.mp4,./features/pose_data/829A.npy,829,Eat more soups and stews for warmth.,Treatment and diagnosis
+834B.mp4,./features/pose_data/834B.npy,834,Avoid too much fried plantain.,Treatment and diagnosis
+860B.mp4,./features/pose_data/860B.npy,860,Avoid too much sugary juice.,Treatment and diagnosis
+864A.mp4,./features/pose_data/864A.npy,864,Use a clean bandage to cover the wound.,Treatment and diagnosis
+871A.mp4,./features/pose_data/871A.npy,871,Use a mild soap to wash your skin.,Treatment and diagnosis
+872B.mp4,./features/pose_data/872B.npy,872,Avoid sitting in one position for too long.,Treatment and diagnosis
+873B.mp4,./features/pose_data/873B.npy,873,Take this medicine with a banana if you feel nauseous.,Treatment and diagnosis
+875A.mp4,./features/pose_data/875A.npy,875,Use a soft toothbrush to protect your gum,Treatment and diagnosis
+877A.mp4,./features/pose_data/877A.npy,877,Take this medicine with a glass of coconut water.,Treatment and diagnosis
+885B.mp4,./features/pose_data/885B.npy,885,Avoid standing for too long without resting.,Treatment and diagnosis
+887A.mp4,./features/pose_data/887A.npy,887,Avoid eating too much canned fruit.,Treatment and diagnosis
+891A.mp4,./features/pose_data/891A.npy,891,Take this medicine with a glass of hibiscus tea.,Treatment and diagnosis
+894A.mp4,./features/pose_data/894A.npy,894,Take this medicine with a piece of watermelon.,Treatment and diagnosis
+896B.mp4,./features/pose_data/896B.npy,896,Use a soft pillow to support your neck.,Treatment and diagnosis
+897A.mp4,./features/pose_data/897A.npy,897,Avoid eating too much fried bean cake.,Treatment and diagnosis
+903B.mp4,./features/pose_data/903B.npy,903,My eyes feel dry and itchy all day.,Ophthalmology & Vision Care
+905B.mp4,./features/pose_data/905B.npy,905,"My eyes water a lot, especially outside.",Ophthalmology & Vision Care
+906B.mp4,./features/pose_data/906B.npy,906,I can’t see clearly at night anymore.,Ophthalmology & Vision Care
+908A.mp4,./features/pose_data/908A.npy,908,There’s a burning feeling in my eyes.,Ophthalmology & Vision Care
+910A.mp4,./features/pose_data/910A.npy,910,Bright lights make my head ache.,Ophthalmology & Vision Care
+911A.mp4,./features/pose_data/911A.npy,911,When did your eye problem start?,Ophthalmology & Vision Care
+914B.mp4,./features/pose_data/914B.npy,914,Do you wear contact lenses or glasses?,Ophthalmology & Vision Care
+914A.mp4,./features/pose_data/914A.npy,914,Do you wear contact lenses or glasses?,Ophthalmology & Vision Care
+915B.mp4,./features/pose_data/915B.npy,915,Does anyone in your family have eye issues?,Ophthalmology & Vision Care
+916B.mp4,./features/pose_data/916B.npy,916,Have you had eye surgery before?,Ophthalmology & Vision Care
+920B.mp4,./features/pose_data/920B.npy,920,Have you noticed any vision changes?,Ophthalmology & Vision Care
+920A.mp4,./features/pose_data/920A.npy,920,Have you noticed any vision changes?,Ophthalmology & Vision Care
+922A.mp4,./features/pose_data/922A.npy,922,Look straight ahead at the chart on the wall.,Ophthalmology & Vision Care
+924A.mp4,./features/pose_data/924A.npy,924,Let me shine a light to check your pupils.,Ophthalmology & Vision Care
+924B.mp4,./features/pose_data/924B.npy,924,Let me shine a light to check your pupils.,Ophthalmology & Vision Care
+925B.mp4,./features/pose_data/925B.npy,925,Blink slowly while I examine your eyelids.,Ophthalmology & Vision Care
+927B.mp4,./features/pose_data/927B.npy,927,This machine will check your eye pressure—stay still.,Ophthalmology & Vision Care
+928A.mp4,./features/pose_data/928A.npy,928,"Look to the left, then right, then up and down.",Ophthalmology & Vision Care
+930A.mp4,./features/pose_data/930A.npy,930,I’ll use a microscope to see inside your eye.,Ophthalmology & Vision Care
+933A.mp4,./features/pose_data/933A.npy,933,Your cornea has a small scratch—it needs care.,Ophthalmology & Vision Care
+934A.mp4,./features/pose_data/934A.npy,934,You’re developing cataracts; surgery can fix this.,Ophthalmology & Vision Care
+935B.mp4,./features/pose_data/935B.npy,935,Your eye pressure is high—this is called glaucoma.,Ophthalmology & Vision Care
+935A.mp4,./features/pose_data/935A.npy,935,Your eye pressure is high—this is called glaucoma.,Ophthalmology & Vision Care
+943B.mp4,./features/pose_data/943B.npy,943,Avoid rubbing your eyes—it makes it worse.,Ophthalmology & Vision Care
+944A.mp4,./features/pose_data/944A.npy,944,Come back in two weeks for a follow-up.,Ophthalmology & Vision Care
+945A.mp4,./features/pose_data/945A.npy,945,Stop using expired contact lenses.,Ophthalmology & Vision Care
+945B.mp4,./features/pose_data/945B.npy,945,Stop using expired contact lenses.,Ophthalmology & Vision Care
+951B.mp4,./features/pose_data/951B.npy,951,Don’t worry—this is common and treatable.,Ophthalmology & Vision Care
+959A.mp4,./features/pose_data/959A.npy,959,We’ll help you manage this condition.,Ophthalmology & Vision Care
+960B.mp4,./features/pose_data/960B.npy,960,Your vision will improve with these drops.,Ophthalmology & Vision Care
+961A.mp4,./features/pose_data/961A.npy,961,Return immediately if pain or redness worsens.,Ophthalmology & Vision Care
+963B.mp4,./features/pose_data/963B.npy,963,Bring your old glasses to the next appointment.,Ophthalmology & Vision Care
+964A.mp4,./features/pose_data/964A.npy,964,Share this report with your family doctor.,Ophthalmology & Vision Care
+965A.mp4,./features/pose_data/965A.npy,965,Teach your family how to prevent eye infections.,Ophthalmology & Vision Care
+966A.mp4,./features/pose_data/966A.npy,966,Practice the eye exercises I showed you.,Ophthalmology & Vision Care
+969B.mp4,./features/pose_data/969B.npy,969,Stay under a fan or AC if dust bothers you.,Ophthalmology & Vision Care
+974A.mp4,./features/pose_data/974A.npy,974,"My vision is foggy, like looking through a cloud.",Ophthalmology & Vision Care
+975B.mp4,./features/pose_data/975B.npy,975,One eye sees better than the other.,Ophthalmology & Vision Care
+978A.mp4,./features/pose_data/978A.npy,978,Bright lights make me squint and tear up.,Ophthalmology & Vision Care
+979A.mp4,./features/pose_data/979A.npy,979,My eyes feel heavy and hard to keep open.,Ophthalmology & Vision Care
+981A.mp4,./features/pose_data/981A.npy,981,Have you had any recent eye injuries?,Ophthalmology & Vision Care
+981B.mp4,./features/pose_data/981B.npy,981,Have you had any recent eye injuries?,Ophthalmology & Vision Care
+982A.mp4,./features/pose_data/982A.npy,982,Do your eyes hurt more in the morning or evening?,Ophthalmology & Vision Care
+987B.mp4,./features/pose_data/987B.npy,987,Have you lost vision suddenly in one eye?,Ophthalmology & Vision Care
+990A.mp4,./features/pose_data/990A.npy,990,Are you pregnant or breastfeeding?,Ophthalmology & Vision Care
+992A.mp4,./features/pose_data/992A.npy,992,Focus on the red light in this machine.,Ophthalmology & Vision Care
+993B.mp4,./features/pose_data/993B.npy,993,Let me measure the distance between your eyes.,Ophthalmology & Vision Care
+1004D.mp4,./features/pose_data/1004D.npy,1004,Please take this medicine before meals.,Prescriptions
+1019E.mp4,./features/pose_data/1019E.npy,1019,This prescription is for pain relief.,Prescriptions
+1028B.mp4,./features/pose_data/1028B.npy,1028,Take this medication with food to prevent stomach upset.,Prescriptions
+1035D.mp4,./features/pose_data/1035D.npy,1035,Avoid taking this medication if pregnant.,Prescriptions
+1036E.mp4,./features/pose_data/1036E.npy,1036,Take one pill every 8 hours as directed.,Prescriptions
+1043B.mp4,./features/pose_data/1043B.npy,1043,"If you miss a dose, take it as soon as possible.",Prescriptions
+1048B.mp4,./features/pose_data/1048B.npy,1048,Dispose of any unused medication properly.,Prescriptions
+1051B.mp4,./features/pose_data/1051B.npy,1051,Take with a full glass of water.,Prescriptions
+1052E.mp4,./features/pose_data/1052E.npy,1052,This prescription is for a 60-day supply.,Prescriptions
+1060E.mp4,./features/pose_data/1060E.npy,1060,Take with a snack to prevent stomach upset.,Prescriptions
+1067B.mp4,./features/pose_data/1067B.npy,1067,This is for blood.,Prescriptions
+1067E.mp4,./features/pose_data/1067E.npy,1067,This is for blood.,Prescriptions
+1070D.mp4,./features/pose_data/1070D.npy,1070,Take this with a snack to avoid dizziness.,Prescriptions
+1071B.mp4,./features/pose_data/1071B.npy,1071,This is for antifungal treatment.,Prescriptions
+1075D.mp4,./features/pose_data/1075D.npy,1075,This prescription is for cold.,Prescriptions
+1076B.mp4,./features/pose_data/1076B.npy,1076,Take with food to prevent nausea.,Prescriptions
+1082D.mp4,./features/pose_data/1082D.npy,1082,Drink plenty of water to avoid kidney issues.,Prescriptions
+1086E.mp4,./features/pose_data/1086E.npy,1086,Take with a snack to avoid nausea.,Prescriptions
+1087E.mp4,./features/pose_data/1087E.npy,1087,This is for anti-anxiety medication.,Prescriptions
+1088Z.mp4,./features/pose_data/1088Z.npy,1088,Take with food to prevent heartburn.,Prescriptions
+1093D.mp4,./features/pose_data/1093D.npy,1093,Take 1 tablet every 12 hours for 7 days to treat infections.,Prescriptions
+1098E.mp4,./features/pose_data/1098E.npy,1098,Drink plenty of water to avoid dehydration.,Prescriptions
+1100D.mp4,./features/pose_data/1100D.npy,1100,Take with food to prevent stomach upset.,Prescriptions
+1100E.mp4,./features/pose_data/1100E.npy,1100,Take with food to prevent stomach upset.,Prescriptions
+1102E.mp4,./features/pose_data/1102E.npy,1102,Take with a snack to avoid dizziness.,Prescriptions
+1103D.mp4,./features/pose_data/1103D.npy,1103,This is for anti-diarrheal medication.,Prescriptions
+1106D.mp4,./features/pose_data/1106D.npy,1106,Drink plenty of water to keep yourself hydrated.,Prescriptions
+1107D.mp4,./features/pose_data/1107D.npy,1107,Wash hands after use.,Prescriptions
+1109E.mp4,./features/pose_data/1109E.npy,1109,A potassium supplement has been prescribed for low levels.,Prescriptions
+1113E.mp4,./features/pose_data/1113E.npy,1113,A zinc supplement has been prescribed for immune health.,Prescriptions
+1114B.mp4,./features/pose_data/1114B.npy,1114,Drink plenty of water to prevent dehydration.,Prescriptions
+1116E.mp4,./features/pose_data/1116E.npy,1116,Take with food to prevent stomach pain.,Prescriptions
+1121D.mp4,./features/pose_data/1121D.npy,1121,This eye drop will help with your eye problem.,Prescriptions
+1121B.mp4,./features/pose_data/1121B.npy,1121,This eye drop will help with your eye problem.,Prescriptions
+1128E.mp4,./features/pose_data/1128E.npy,1128,This medication should be taken after every 8 hours.,Prescriptions
+1148B.mp4,./features/pose_data/1148B.npy,1148,"Swallow the tablet whole, do not chew it.",Prescriptions
+1150D.mp4,./features/pose_data/1150D.npy,1150,"Take this only when you feel pain, not regularly.",Prescriptions
+1150B.mp4,./features/pose_data/1150B.npy,1150,"Take this only when you feel pain, not regularly.",Prescriptions
+1152B.mp4,./features/pose_data/1152B.npy,1152,Wait at least 30 minutes before eating after taking this.,Prescriptions
+1154D.mp4,./features/pose_data/1154D.npy,1154,"If symptoms do not improve, come back for a review.",Prescriptions
+1157B.mp4,./features/pose_data/1157B.npy,1157,Avoid direct sunlight while using this medication.,Prescriptions
+1159E.mp4,./features/pose_data/1159E.npy,1159,Dissolve the tablet in water before drinking.,Prescriptions
+1162E.mp4,./features/pose_data/1162E.npy,1162,Do not take more than the recommended dose.,Prescriptions
+1163E.mp4,./features/pose_data/1163E.npy,1163,Use this ointment three times daily.,Prescriptions
+1166E.mp4,./features/pose_data/1166E.npy,1166,Come back in two weeks for a follow-up checkup.,Prescriptions
+1170B.mp4,./features/pose_data/1170B.npy,1170,Chew the tablet before swallowing.,Prescriptions
+1174B.mp4,./features/pose_data/1174B.npy,1174,Apply this gel before bedtime for best results.,Prescriptions
+1181B.mp4,./features/pose_data/1181B.npy,1181,Take this one hour before bedtime.,Prescriptions
+1193E.mp4,./features/pose_data/1193E.npy,1193,"This medicine might make you sleepy, so avoid driving.",Prescriptions
+1196E.mp4,./features/pose_data/1196E.npy,1196,Call me if your symptoms do not improve within a week.,Prescriptions
+1197B.mp4,./features/pose_data/1197B.npy,1197,Keep this away from direct sunlight and moisture.,Prescriptions
+1199B.mp4,./features/pose_data/1199B.npy,1199,Avoid sugary drinks while taking this medicine.,Prescriptions
+1207B.mp4,./features/pose_data/1207B.npy,1207,Is there any difficulty breathing?,Medical emergencies
+1209E.mp4,./features/pose_data/1209E.npy,1209,Administer CPR if the patient is unresponsive and not breathing.,Medical emergencies
+1219B.mp4,./features/pose_data/1219B.npy,1219,The patient has lost consciousness; we need to assess their airway.,Medical emergencies
+1224B.mp4,./features/pose_data/1224B.npy,1224,We need to control the patient's bleeding before moving the patient.,Medical emergencies
+1224D.mp4,./features/pose_data/1224D.npy,1224,We need to control the patient's bleeding before moving the patient.,Medical emergencies
+1227D.mp4,./features/pose_data/1227D.npy,1227,The patient's heart rate is dangerously low.,Medical emergencies
+1229E.mp4,./features/pose_data/1229E.npy,1229,Move the injured person only if it's necessary.,Medical emergencies
+1231B.mp4,./features/pose_data/1231B.npy,1231,The patient has a broken bone.,Medical emergencies
+1245B.mp4,./features/pose_data/1245B.npy,1245,Stay with the person and monitor their condition.,Medical emergencies
+1250B.mp4,./features/pose_data/1250B.npy,1250,Avoid touching a burn with bare hands.,Medical emergencies
+1251B.mp4,./features/pose_data/1251B.npy,1251,Remove tight jewelry from a swollen area.,Medical emergencies
+1254D.mp4,./features/pose_data/1254D.npy,1254,The patient is having a severe panic attack; help them calm down.,Medical emergencies
+1254B.mp4,./features/pose_data/1254B.npy,1254,The patient is having a severe panic attack; help them calm down.,Medical emergencies
+1255D.mp4,./features/pose_data/1255D.npy,1255,The patient is experiencing a severe migraine; administer pain relief.,Medical emergencies
+1263D.mp4,./features/pose_data/1263D.npy,1263,Rinse the affected eye with clean water for at least 15 minutes.,Medical emergencies
+1265D.mp4,./features/pose_data/1265D.npy,1265,Stay with them until medical help arrives.,Medical emergencies
+1281B.mp4,./features/pose_data/1281B.npy,1281,Lift your head slowly.,Medical emergencies
+1283D.mp4,./features/pose_data/1283D.npy,1283,Squeeze my hand if you can hear me.,Medical emergencies
+1284E.mp4,./features/pose_data/1284E.npy,1284,Close your eyes and rest.,Medical emergencies
+1288B.mp4,./features/pose_data/1288B.npy,1288,Do not eat or drink right now.,Medical emergencies
+1291D.mp4,./features/pose_data/1291D.npy,1291,Hold your stomach if it hurts.,Medical emergencies
+1298D.mp4,./features/pose_data/1298D.npy,1298,Point to the pain.,Medical emergencies
+1298E.mp4,./features/pose_data/1298E.npy,1298,Point to the pain.,Medical emergencies
+1302B.mp4,./features/pose_data/1302B.npy,1302,"Do not panic, I am here.",Medical emergencies
+1306E.mp4,./features/pose_data/1306E.npy,1306,Stay warm and still.,Medical emergencies
+1311B.mp4,./features/pose_data/1311B.npy,1311,Lift your leg if it hurts.,Medical emergencies
+1319D.mp4,./features/pose_data/1319D.npy,1319,Rub your stomach if it feels bad.,Medical emergencies
+1323B.mp4,./features/pose_data/1323B.npy,1323,Point up if you need help now.,Medical emergencies
+1326B.mp4,./features/pose_data/1326B.npy,1326,Raise one finger if you are in pain.,Medical emergencies
+1328E.mp4,./features/pose_data/1328E.npy,1328,"If you feel dizzy, close your eyes for a moment.",Medical emergencies
+1329B.mp4,./features/pose_data/1329B.npy,1329,Hold your stomach if you feel sick.,Medical emergencies
+1331B.mp4,./features/pose_data/1331B.npy,1331,Tap my hand if you need help.,Medical emergencies
+1331D.mp4,./features/pose_data/1331D.npy,1331,Tap my hand if you need help.,Medical emergencies
+1336E.mp4,./features/pose_data/1336E.npy,1336,Touch your forehead if you feel hot.,Medical emergencies
+1342D.mp4,./features/pose_data/1342D.npy,1342,Look at my hand and follow the movement of my fingers.,Medical emergencies
+1343B.mp4,./features/pose_data/1343B.npy,1343,"If you feel tightness in your chest, press here.",Medical emergencies
+1346E.mp4,./features/pose_data/1346E.npy,1346,"If you have a strange feeling under your feet, tap your leg.",Medical emergencies
+1348D.mp4,./features/pose_data/1348D.npy,1348,"If your head hurts, press gently here.",Medical emergencies
+1357B.mp4,./features/pose_data/1357B.npy,1357,"If your legs feel weak, sit down.",Medical emergencies
+1361B.mp4,./features/pose_data/1361B.npy,1361,Lay your hand flat if you need more time.,Medical emergencies
+1364B.mp4,./features/pose_data/1364B.npy,1364,Press your palm to your chest if you need help.,Medical emergencies
+1366E.mp4,./features/pose_data/1366E.npy,1366,"If you feel confused, close your eyes and breathe.",Medical emergencies
+1366B.mp4,./features/pose_data/1366B.npy,1366,"If you feel confused, close your eyes and breathe.",Medical emergencies
+1385B.mp4,./features/pose_data/1385B.npy,1385,Are you in a lot of pain?,Medical emergencies
+1386B.mp4,./features/pose_data/1386B.npy,1386,Can you open your eyes?,Medical emergencies
+1387E.mp4,./features/pose_data/1387E.npy,1387,Do you feel weak?,Medical emergencies
+1389B.mp4,./features/pose_data/1389B.npy,1389,Are you feeling sick?,Medical emergencies
+1399B.mp4,./features/pose_data/1399B.npy,1399,Is help on the way?,Medical emergencies
+1403D.mp4,./features/pose_data/1403D.npy,1403,Please avoid loud noises to protect your hearing.,"ENT (Ear, Nose, and Throat) Interactions"
+1403E.mp4,./features/pose_data/1403E.npy,1403,Please avoid loud noises to protect your hearing.,"ENT (Ear, Nose, and Throat) Interactions"
+1404B.mp4,./features/pose_data/1404B.npy,1404,Your nasal congestion might be due to allergies.,"ENT (Ear, Nose, and Throat) Interactions"
+1405D.mp4,./features/pose_data/1405D.npy,1405,You have a mild ear infection that requires antibiotics.,"ENT (Ear, Nose, and Throat) Interactions"
+1406E.mp4,./features/pose_data/1406E.npy,1406,We will examine your throat for signs of inflammation.,"ENT (Ear, Nose, and Throat) Interactions"
+1408B.mp4,./features/pose_data/1408B.npy,1408,Try using a humidifier to relieve dry throat symptoms.,"ENT (Ear, Nose, and Throat) Interactions"
+1408E.mp4,./features/pose_data/1408E.npy,1408,Try using a humidifier to relieve dry throat symptoms.,"ENT (Ear, Nose, and Throat) Interactions"
+1409E.mp4,./features/pose_data/1409E.npy,1409,What's the meaning of a humidifier?,"ENT (Ear, Nose, and Throat) Interactions"
+1413D.mp4,./features/pose_data/1413D.npy,1413,Sinus pressure can cause headaches and facial pain.,"ENT (Ear, Nose, and Throat) Interactions"
+1414D.mp4,./features/pose_data/1414D.npy,1414,Do you experience dizziness or balance issues?,"ENT (Ear, Nose, and Throat) Interactions"
+1416B.mp4,./features/pose_data/1416B.npy,1416,We need to check your vocal cords for any abnormalities.,"ENT (Ear, Nose, and Throat) Interactions"
+1416E.mp4,./features/pose_data/1416E.npy,1416,We need to check your vocal cords for any abnormalities.,"ENT (Ear, Nose, and Throat) Interactions"
+1417D.mp4,./features/pose_data/1417D.npy,1417,Please describe the type of pain you feel in your throat.,"ENT (Ear, Nose, and Throat) Interactions"
+1420E.mp4,./features/pose_data/1420E.npy,1420,Your ear infection is likely caused by a viral infection.,"ENT (Ear, Nose, and Throat) Interactions"
+1424E.mp4,./features/pose_data/1424E.npy,1424,Frequent sinus infections may require further evaluation.,"ENT (Ear, Nose, and Throat) Interactions"
+1432B.mp4,./features/pose_data/1432B.npy,1432,You should avoid sudden changes in altitude to prevent ear pain.,"ENT (Ear, Nose, and Throat) Interactions"
+1435D.mp4,./features/pose_data/1435D.npy,1435,Your snoring might be caused by obstructed nasal airflow.,"ENT (Ear, Nose, and Throat) Interactions"
+1440B.mp4,./features/pose_data/1440B.npy,1440,Let’s test your ability to detect different sound frequencies.,"ENT (Ear, Nose, and Throat) Interactions"
+1440D.mp4,./features/pose_data/1440D.npy,1440,Let’s test your ability to detect different sound frequencies.,"ENT (Ear, Nose, and Throat) Interactions"
+1444D.mp4,./features/pose_data/1444D.npy,1444,Your voice sounds hoarse; have you been overusing it?,"ENT (Ear, Nose, and Throat) Interactions"
+1444B.mp4,./features/pose_data/1444B.npy,1444,Your voice sounds hoarse; have you been overusing it?,"ENT (Ear, Nose, and Throat) Interactions"
+1445E.mp4,./features/pose_data/1445E.npy,1445,This anti-allergy medication should help with your symptoms.,"ENT (Ear, Nose, and Throat) Interactions"
+1448D.mp4,./features/pose_data/1448D.npy,1448,Your nasal turbinates appear swollen due to allergies.,"ENT (Ear, Nose, and Throat) Interactions"
+1452B.mp4,./features/pose_data/1452B.npy,1452,You may be experiencing temporary hearing loss due to congestion.,"ENT (Ear, Nose, and Throat) Interactions"
+1452D.mp4,./features/pose_data/1452D.npy,1452,You may be experiencing temporary hearing loss due to congestion.,"ENT (Ear, Nose, and Throat) Interactions"
+1453B.mp4,./features/pose_data/1453B.npy,1453,This anti-inflammatory medication should ease your throat pain.,"ENT (Ear, Nose, and Throat) Interactions"
+1456E.mp4,./features/pose_data/1456E.npy,1456,Your ears should be kept dry to prevent infections.,"ENT (Ear, Nose, and Throat) Interactions"
+1458E.mp4,./features/pose_data/1458E.npy,1458,Do you experience postnasal drip frequently?,"ENT (Ear, Nose, and Throat) Interactions"
+1462E.mp4,./features/pose_data/1462E.npy,1462,"Your throat redness suggests irritation, possibly from acid reflux.","ENT (Ear, Nose, and Throat) Interactions"
+1465D.mp4,./features/pose_data/1465D.npy,1465,Let’s check your throat for signs of bacterial infection.,"ENT (Ear, Nose, and Throat) Interactions"
+1465E.mp4,./features/pose_data/1465E.npy,1465,Let’s check your throat for signs of bacterial infection.,"ENT (Ear, Nose, and Throat) Interactions"
+1465B.mp4,./features/pose_data/1465B.npy,1465,Let’s check your throat for signs of bacterial infection.,"ENT (Ear, Nose, and Throat) Interactions"
+1467D.mp4,./features/pose_data/1467D.npy,1467,Try sleeping with an elevated pillow to reduce nasal congestion.,"ENT (Ear, Nose, and Throat) Interactions"
+1469E.mp4,./features/pose_data/1469E.npy,1469,Your hearing seems to be within the normal range.,"ENT (Ear, Nose, and Throat) Interactions"
+1472E.mp4,./features/pose_data/1472E.npy,1472,You should avoid smoking to protect your throat and lungs.,"ENT (Ear, Nose, and Throat) Interactions"
+1473B.mp4,./features/pose_data/1473B.npy,1473,Try sucking on sugar-free lozenges for throat relief.,"ENT (Ear, Nose, and Throat) Interactions"
+1474B.mp4,./features/pose_data/1474B.npy,1474,"Your voice box appears normal, with no visible abnormalities.","ENT (Ear, Nose, and Throat) Interactions"
+1477D.mp4,./features/pose_data/1477D.npy,1477,Your nasal congestion could be a result of seasonal allergies.,"ENT (Ear, Nose, and Throat) Interactions"
+1480D.mp4,./features/pose_data/1480D.npy,1480,Do you hear a persistent buzzing or humming sound?,"ENT (Ear, Nose, and Throat) Interactions"
+1481E.mp4,./features/pose_data/1481E.npy,1481,Your ear pain may be linked to a temporomandibular joint issue.,"ENT (Ear, Nose, and Throat) Interactions"
+1483B.mp4,./features/pose_data/1483B.npy,1483,Let’s test your hearing using different pitch levels.,"ENT (Ear, Nose, and Throat) Interactions"
+1484E.mp4,./features/pose_data/1484E.npy,1484,Your nasal passages look slightly inflamed.,"ENT (Ear, Nose, and Throat) Interactions"
+1487B.mp4,./features/pose_data/1487B.npy,1487,Try tilting your head to drain water from your ear.,"ENT (Ear, Nose, and Throat) Interactions"
+1492B.mp4,./features/pose_data/1492B.npy,1492,Try avoiding dairy if your mucus production is excessive.,"ENT (Ear, Nose, and Throat) Interactions"
+1495D.mp4,./features/pose_data/1495D.npy,1495,Your nasal septum appears slightly deviated.,"ENT (Ear, Nose, and Throat) Interactions"
+1496E.mp4,./features/pose_data/1496E.npy,1496,Do you have trouble hearing high-pitched sounds?,"ENT (Ear, Nose, and Throat) Interactions"
+1497B.mp4,./features/pose_data/1497B.npy,1497,You should avoid swimming in untreated water to prevent infections.,"ENT (Ear, Nose, and Throat) Interactions"
+1499D.mp4,./features/pose_data/1499D.npy,1499,Your symptoms suggest possible chronic sinusitis.,"ENT (Ear, Nose, and Throat) Interactions"
+1502A.mp4,./features/pose_data/1502A.npy,1502,I need to pick up my medication from the pharmacy.,Pharmacy interactions
+1503E.mp4,./features/pose_data/1503E.npy,1503,Do you have this medication in stock?,Pharmacy interactions
+1503C.mp4,./features/pose_data/1503C.npy,1503,Do you have this medication in stock?,Pharmacy interactions
+1516A.mp4,./features/pose_data/1516A.npy,1516,Does this medication have any alcohol restrictions?,Pharmacy interactions
+1521C.mp4,./features/pose_data/1521C.npy,1521,Is this medication covered under my insurance plan?,Pharmacy interactions
+1537C.mp4,./features/pose_data/1537C.npy,1537,Please provide me with a consultation about my new prescription.,Pharmacy interactions
+1539A.mp4,./features/pose_data/1539A.npy,1539,Is it safe to use this medication long-term?,Pharmacy interactions
+1545E.mp4,./features/pose_data/1545E.npy,1545,Can you suggest an alternative if this medicine isn't available?,Pharmacy interactions
+1547C.mp4,./features/pose_data/1547C.npy,1547,please remind me of the refill schedule for this medication?,Pharmacy interactions
+1549C.mp4,./features/pose_data/1549C.npy,1549,This prescription is for your headache,Pharmacy interactions
+1550A.mp4,./features/pose_data/1550A.npy,1550,I need assistance with filling a new prescription for my diabetes medication.,Pharmacy interactions
+1556E.mp4,./features/pose_data/1556E.npy,1556,Is this medication safe for someone with kidney disease?,Pharmacy interactions
+1558C.mp4,./features/pose_data/1558C.npy,1558,Is this medication safe for someone with liver disease?,Pharmacy interactions
+1561E.mp4,./features/pose_data/1561E.npy,1561,Can you provide me with something to treat my anxiety?,Pharmacy interactions
+1561C.mp4,./features/pose_data/1561C.npy,1561,Can you provide me with something to treat my anxiety?,Pharmacy interactions
+1563A.mp4,./features/pose_data/1563A.npy,1563,Can you recommend something for my seasonal allergies?,Pharmacy interactions
+1566C.mp4,./features/pose_data/1566C.npy,1566,Is this medication safe for someone with high cholesterol?,Pharmacy interactions
+1566E.mp4,./features/pose_data/1566E.npy,1566,Is this medication safe for someone with high cholesterol?,Pharmacy interactions
+1573C.mp4,./features/pose_data/1573C.npy,1573,Can you provide me with something to treat my insomnia?,Pharmacy interactions
+1591E.mp4,./features/pose_data/1591E.npy,1591,This medicine may cause dry mouth.,Pharmacy interactions
+1593C.mp4,./features/pose_data/1593C.npy,1593,Keep this medicine in its original container.,Pharmacy interactions
+1599E.mp4,./features/pose_data/1599E.npy,1599,Can you recommend something for my acne?,Pharmacy interactions
+1604A.mp4,./features/pose_data/1604A.npy,1604,Is this medication safe for someone with a history of irritable bowel syndrome?,Pharmacy interactions
+1612E.mp4,./features/pose_data/1612E.npy,1612,Do not eat or drink anything for 30 minutes after taking this pill.,Pharmacy interactions
+1614E.mp4,./features/pose_data/1614E.npy,1614,Do not apply this cream near your mouth or eyes.,Pharmacy interactions
+1614C.mp4,./features/pose_data/1614C.npy,1614,Do not apply this cream near your mouth or eyes.,Pharmacy interactions
+1617A.mp4,./features/pose_data/1617A.npy,1617,Shake this suspension well before each use.,Pharmacy interactions
+1622A.mp4,./features/pose_data/1622A.npy,1622,Do not mix this powder with hot water.,Pharmacy interactions
+1626A.mp4,./features/pose_data/1626A.npy,1626,Apply this patch to a hair-free area of your skin.,Pharmacy interactions
+1626E.mp4,./features/pose_data/1626E.npy,1626,Apply this patch to a hair-free area of your skin.,Pharmacy interactions
+1627E.mp4,./features/pose_data/1627E.npy,1627,Wait a few minutes before inserting another eye drop.,Pharmacy interactions
+1630A.mp4,./features/pose_data/1630A.npy,1630,Do not take this medicine if you are breastfeeding.,Pharmacy interactions
+1631A.mp4,./features/pose_data/1631A.npy,1631,Avoid carbonated drinks while using this medicine.,Pharmacy interactions
+1635E.mp4,./features/pose_data/1635E.npy,1635,Take this medicine at equal intervals every day.,Pharmacy interactions
+1639A.mp4,./features/pose_data/1639A.npy,1639,Apply this gel only once per day.,Pharmacy interactions
+1641C.mp4,./features/pose_data/1641C.npy,1641,Take this pill 30 minutes before exercising if needed.,Pharmacy interactions
+1642E.mp4,./features/pose_data/1642E.npy,1642,Do not use this cream on your face unless directed.,Pharmacy interactions
+1644E.mp4,./features/pose_data/1644E.npy,1644,This medicine may make you feel hungrier than usual.,Pharmacy interactions
+1647A.mp4,./features/pose_data/1647A.npy,1647,"This syrup may cause drowsiness, do not drive after taking it.",Pharmacy interactions
+1650E.mp4,./features/pose_data/1650E.npy,1650,Take this medication with a high-fat meal for better absorption.,Pharmacy interactions
+1652C.mp4,./features/pose_data/1652C.npy,1652,"Do not share this medicine, even if someone has the same symptoms.",Pharmacy interactions
+1658C.mp4,./features/pose_data/1658C.npy,1658,This medicine may cause a temporary bitter taste.,Pharmacy interactions
+1660E.mp4,./features/pose_data/1660E.npy,1660,Use this medicine within 30 days after opening.,Pharmacy interactions
+1675A.mp4,./features/pose_data/1675A.npy,1675,Take this medicine 10 minutes before physical activity.,Pharmacy interactions
+1677A.mp4,./features/pose_data/1677A.npy,1677,Take this medicine with juice if you do not like the taste.,Pharmacy interactions
+1681C.mp4,./features/pose_data/1681C.npy,1681,Keep this liquid medicine away from direct sunlight.,Pharmacy interactions
+1683A.mp4,./features/pose_data/1683A.npy,1683,Do not eat or drink for at least 15 minutes after using this spray.,Pharmacy interactions
+1683E.mp4,./features/pose_data/1683E.npy,1683,Do not eat or drink for at least 15 minutes after using this spray.,Pharmacy interactions
+1686A.mp4,./features/pose_data/1686A.npy,1686,Do not use this medicine if you have an allergy to penicillin.,Pharmacy interactions
+1687A.mp4,./features/pose_data/1687A.npy,1687,Check the label for instructions before each dose.,Pharmacy interactions
+1688E.mp4,./features/pose_data/1688E.npy,1688,Swallow this capsule with a full glass of water.,Pharmacy interactions
+1690C.mp4,./features/pose_data/1690C.npy,1690,Do not share this medicine with anyone.,Pharmacy interactions
+1693E.mp4,./features/pose_data/1693E.npy,1693,Shake well before using this syrup.,Pharmacy interactions
+1695E.mp4,./features/pose_data/1695E.npy,1695,Keep this inhaler upright when using it.,Pharmacy interactions
+1699E.mp4,./features/pose_data/1699E.npy,1699,Take this tablet with food to prevent stomach upset.,Pharmacy interactions
+1705A.mp4,./features/pose_data/1705A.npy,1705,You need to take your medication now.,Nursing/Patient care
+1706A.mp4,./features/pose_data/1706A.npy,1706,Let me know if you need assistance with anything.,Nursing/Patient care
+1711E.mp4,./features/pose_data/1711E.npy,1711,Let me know if the pain gets worse.,Nursing/Patient care
+1720E.mp4,./features/pose_data/1720E.npy,1720,Please lie down and relax while I take your temperature.,Nursing/Patient care
+1720A.mp4,./features/pose_data/1720A.npy,1720,Please lie down and relax while I take your temperature.,Nursing/Patient care
+1721A.mp4,./features/pose_data/1721A.npy,1721,I'll be administering your daily medications now.,Nursing/Patient care
+1723E.mp4,./features/pose_data/1723E.npy,1723,I will assist you in changing your position to prevent bedsores.,Nursing/Patient care
+1725A.mp4,./features/pose_data/1725A.npy,1725,Let me know if you feel dizzy or lightheaded.,Nursing/Patient care
+1731A.mp4,./features/pose_data/1731A.npy,1731,I'll be helping you with your personal hygiene today.,Nursing/Patient care
+1733A.mp4,./features/pose_data/1733A.npy,1733,Let me know if you feel any discomfort while I clean your wound.,Nursing/Patient care
+1737A.mp4,./features/pose_data/1737A.npy,1737,Are you experiencing any shortness of breath?,Nursing/Patient care
+1740C.mp4,./features/pose_data/1740C.npy,1740,I'll make sure you're comfortable before I leave.,Nursing/Patient care
+1745C.mp4,./features/pose_data/1745C.npy,1745,Let me know if you need any help with your medications.,Nursing/Patient care
+1746A.mp4,./features/pose_data/1746A.npy,1746,I'll assist you with positioning to prevent any complications.,Nursing/Patient care
+1747E.mp4,./features/pose_data/1747E.npy,1747,Your recovery is going well; keep following the care plan.,Nursing/Patient care
+1750E.mp4,./features/pose_data/1750E.npy,1750,It's important to stay positive and follow your care plan closely.,Nursing/Patient care
+1751C.mp4,./features/pose_data/1751C.npy,1751,I'm going to check your blood sugar levels now.,Nursing/Patient care
+1753A.mp4,./features/pose_data/1753A.npy,1753,I'll help you with your range-of-motion exercises.,Nursing/Patient care
+1753E.mp4,./features/pose_data/1753E.npy,1753,I'll help you with your range-of-motion exercises.,Nursing/Patient care
+1753C.mp4,./features/pose_data/1753C.npy,1753,I'll help you with your range-of-motion exercises.,Nursing/Patient care
+1754C.mp4,./features/pose_data/1754C.npy,1754,You need to avoid putting pressure on your wound.,Nursing/Patient care
+1755A.mp4,./features/pose_data/1755A.npy,1755,I'll be here to assist you with your walking exercises.,Nursing/Patient care
+1767C.mp4,./features/pose_data/1767C.npy,1767,I'll be here to assist you with your back exercises.,Nursing/Patient care
+1780C.mp4,./features/pose_data/1780C.npy,1780,Please let me know if you feel any pain while gripping objects.,Nursing/Patient care
+1791C.mp4,./features/pose_data/1791C.npy,1791,I'll be here to assist you with your pelvic exercises.,Nursing/Patient care
+1795A.mp4,./features/pose_data/1795A.npy,1795,I'll be here to assist you with your upper back exercises.,Nursing/Patient care
+1800E.mp4,./features/pose_data/1800E.npy,1800,Please let me know if you feel any pain while turning your head.,Nursing/Patient care
+1801C.mp4,./features/pose_data/1801C.npy,1801,I'll help you with your hip and knee exercises to improve mobility.,Nursing/Patient care
+1805A.mp4,./features/pose_data/1805A.npy,1805,I'll help you with your hand and wrist exercises to improve grip strength.,Nursing/Patient care
+1810A.mp4,./features/pose_data/1810A.npy,1810,You need to avoid overhead lifting during your recovery.,Nursing/Patient care
+1811E.mp4,./features/pose_data/1811E.npy,1811,I'll be here to assist you with your chest and shoulder exercises.,Nursing/Patient care
+1812A.mp4,./features/pose_data/1812A.npy,1812,Please let me know if you feel any pain while pushing or pulling objects.,Nursing/Patient care
+1816C.mp4,./features/pose_data/1816C.npy,1816,Please let me know if you feel any pain while sitting for long periods.,Nursing/Patient care
+1817C.mp4,./features/pose_data/1817C.npy,1817,I'll help you with your lower back and hip exercises to improve flexibility.,Nursing/Patient care
+1819E.mp4,./features/pose_data/1819E.npy,1819,I'll be here to assist you with your spine and pelvis exercises.,Nursing/Patient care
+1828E.mp4,./features/pose_data/1828E.npy,1828,Please let me know if you feel any pain while gripping or twisting objects.,Nursing/Patient care
+1833E.mp4,./features/pose_data/1833E.npy,1833,I'll help you with your ankle and foot exercises to improve balance.,Nursing/Patient care
+1834E.mp4,./features/pose_data/1834E.npy,1834,You need to avoid high-impact activities during your recovery.,Nursing/Patient care
+1844A.mp4,./features/pose_data/1844A.npy,1844,Please let me know if you feel any pain while walking briskly.,Nursing/Patient care
+1845E.mp4,./features/pose_data/1845E.npy,1845,I'll help you with your balance exercises to improve stability.,Nursing/Patient care
+1846C.mp4,./features/pose_data/1846C.npy,1846,You need to avoid sudden movements while standing up.,Nursing/Patient care
+1852C.mp4,./features/pose_data/1852C.npy,1852,Please let me know if you feel any pain while stretching.,Nursing/Patient care
+1853C.mp4,./features/pose_data/1853C.npy,1853,I'll help you with your daily stretching routine to improve flexibility.,Nursing/Patient care
+1867E.mp4,./features/pose_data/1867E.npy,1867,I'll be here to assist you with your rehabilitation exercises.,Nursing/Patient care
+1872A.mp4,./features/pose_data/1872A.npy,1872,Please let me know if you feel any pain while doing aerobic exercises.,Nursing/Patient care
+1876A.mp4,./features/pose_data/1876A.npy,1876,Please let me know if you feel any pain while performing lower body exercises.,Nursing/Patient care
+1878A.mp4,./features/pose_data/1878A.npy,1878,You need to avoid joint strain during your recovery.,Nursing/Patient care
+1880A.mp4,./features/pose_data/1880A.npy,1880,Please let me know if you feel any pain while doing strength exercises.,Nursing/Patient care
+1882E.mp4,./features/pose_data/1882E.npy,1882,You need to avoid lifting heavy weights during your recovery.,Nursing/Patient care
+1891C.mp4,./features/pose_data/1891C.npy,1891,I'll be here to assist you with your upper body exercises.,Nursing/Patient care
+1891A.mp4,./features/pose_data/1891A.npy,1891,I'll be here to assist you with your upper body exercises.,Nursing/Patient care
+1898C.mp4,./features/pose_data/1898C.npy,1898,You need to avoid overextending your arms during your recovery.,Nursing/Patient care
+1901C.mp4,./features/pose_data/1901C.npy,1901,Do you feel pain when moving your joints?,Orthopedic & Physical Therapy
+1901E.mp4,./features/pose_data/1901E.npy,1901,Do you feel pain when moving your joints?,Orthopedic & Physical Therapy
+1903A.mp4,./features/pose_data/1903A.npy,1903,Walk with crutches to avoid putting pressure on your foot,Orthopedic & Physical Therapy
+1905A.mp4,./features/pose_data/1905A.npy,1905,Use a firm pillow to support your neck while sleeping,Orthopedic & Physical Therapy
+1906C.mp4,./features/pose_data/1906C.npy,1906,Physical therapy can help improve mobility.,Orthopedic & Physical Therapy
+1910C.mp4,./features/pose_data/1910C.npy,1910,Let’s perform a strength test on your muscles.,Orthopedic & Physical Therapy
+1911E.mp4,./features/pose_data/1911E.npy,1911,You may need crutches for a few weeks.,Orthopedic & Physical Therapy
+1912E.mp4,./features/pose_data/1912E.npy,1912,Stretching exercises can help with flexibility.,Orthopedic & Physical Therapy
+1914A.mp4,./features/pose_data/1914A.npy,1914,We’ll take an X-ray to check for fractures.,Orthopedic & Physical Therapy
+1914C.mp4,./features/pose_data/1914C.npy,1914,We’ll take an X-ray to check for fractures.,Orthopedic & Physical Therapy
+1918A.mp4,./features/pose_data/1918A.npy,1918,We’ll create a rehabilitation plan for you.,Orthopedic & Physical Therapy
+1919E.mp4,./features/pose_data/1919E.npy,1919,Does your pain worsen with physical activity?,Orthopedic & Physical Therapy
+1922A.mp4,./features/pose_data/1922A.npy,1922,We need to test your balance and coordination.,Orthopedic & Physical Therapy
+1924C.mp4,./features/pose_data/1924C.npy,1924,Your muscle weakness may be due to nerve damage.,Orthopedic & Physical Therapy
+1930A.mp4,./features/pose_data/1930A.npy,1930,You should practice low-impact exercises like swimming.,Orthopedic & Physical Therapy
+1931E.mp4,./features/pose_data/1931E.npy,1931,Do not stand for too long if your legs feel weak.,Orthopedic & Physical Therapy
+1932C.mp4,./features/pose_data/1932C.npy,1932,Let’s work on strengthening your core muscles.,Orthopedic & Physical Therapy
+1932E.mp4,./features/pose_data/1932E.npy,1932,Let’s work on strengthening your core muscles.,Orthopedic & Physical Therapy
+1936C.mp4,./features/pose_data/1936C.npy,1936,We’ll use ultrasound therapy to reduce pain.,Orthopedic & Physical Therapy
+1937A.mp4,./features/pose_data/1937A.npy,1937,Try gentle yoga to improve flexibility.,Orthopedic & Physical Therapy
+1938E.mp4,./features/pose_data/1938E.npy,1938,We need to check your muscle reflexes.,Orthopedic & Physical Therapy
+1941C.mp4,./features/pose_data/1941C.npy,1941,Massage the area gently to improve blood flow.,Orthopedic & Physical Therapy
+1945E.mp4,./features/pose_data/1945E.npy,1945,You should take breaks to stretch during long hours of sitting.,Orthopedic & Physical Therapy
+1951C.mp4,./features/pose_data/1951C.npy,1951,We’ll evaluate your walking pattern for abnormalities.,Orthopedic & Physical Therapy
+1954A.mp4,./features/pose_data/1954A.npy,1954,Avoid sitting in one position for too long,Orthopedic & Physical Therapy
+1956E.mp4,./features/pose_data/1956E.npy,1956,Have you ever had a fracture before?,Orthopedic & Physical Therapy
+1956A.mp4,./features/pose_data/1956A.npy,1956,Have you ever had a fracture before?,Orthopedic & Physical Therapy
+1961E.mp4,./features/pose_data/1961E.npy,1961,Do you feel pain while bending your back?,Orthopedic & Physical Therapy
+1962A.mp4,./features/pose_data/1962A.npy,1962,We’ll check for tendon inflammation.,Orthopedic & Physical Therapy
+1967A.mp4,./features/pose_data/1967A.npy,1967,Try water therapy for low-impact rehabilitation.,Orthopedic & Physical Therapy
+1967E.mp4,./features/pose_data/1967E.npy,1967,Try water therapy for low-impact rehabilitation.,Orthopedic & Physical Therapy
+1969A.mp4,./features/pose_data/1969A.npy,1969,You should use a walking aid to avoid strain.,Orthopedic & Physical Therapy
+1969C.mp4,./features/pose_data/1969C.npy,1969,You should use a walking aid to avoid strain.,Orthopedic & Physical Therapy
+1974A.mp4,./features/pose_data/1974A.npy,1974,Your injury may take several weeks to heal.,Orthopedic & Physical Therapy
+1980C.mp4,./features/pose_data/1980C.npy,1980,Try standing up and stretching every 30 minutes.,Orthopedic & Physical Therapy
+1981E.mp4,./features/pose_data/1981E.npy,1981,Follow the therapist's instructions for a faster recovery,Orthopedic & Physical Therapy
+1982C.mp4,./features/pose_data/1982C.npy,1982,Do you have trouble balancing on one foot?,Orthopedic & Physical Therapy
+1983E.mp4,./features/pose_data/1983E.npy,1983,Do not remove your sling unless your doctor says so.,Orthopedic & Physical Therapy
+1983A.mp4,./features/pose_data/1983A.npy,1983,Do not remove your sling unless your doctor says so.,Orthopedic & Physical Therapy
+1984A.mp4,./features/pose_data/1984A.npy,1984,We need to strengthen the stabilizing muscles in your legs.,Orthopedic & Physical Therapy
+1987A.mp4,./features/pose_data/1987A.npy,1987,We’ll assess your ability to bear weight on the injured limb.,Orthopedic & Physical Therapy
+1991E.mp4,./features/pose_data/1991E.npy,1991,We’ll work on coordination exercises to improve movement.,Orthopedic & Physical Therapy
+1991A.mp4,./features/pose_data/1991A.npy,1991,We’ll work on coordination exercises to improve movement.,Orthopedic & Physical Therapy
+1994A.mp4,./features/pose_data/1994A.npy,1994,Stretch your arms above your head to loosen tight shoulders,Orthopedic & Physical Therapy
+1994C.mp4,./features/pose_data/1994C.npy,1994,Stretch your arms above your head to loosen tight shoulders,Orthopedic & Physical Therapy
+1997C.mp4,./features/pose_data/1997C.npy,1997,Proper warm-up exercises can prevent injuries.,Orthopedic & Physical Therapy
+1998A.mp4,./features/pose_data/1998A.npy,1998,Your shoulder may need more strengthening exercises.,Orthopedic & Physical Therapy
+2004B.mp4,./features/pose_data/2004B.npy,2004,Payment is due 30 days after your visit.,Admin and billing
+2006B.mp4,./features/pose_data/2006B.npy,2006,Check your invoice for a list of charges.,Admin and billing
+2010E.mp4,./features/pose_data/2010E.npy,2010,Confirm your name and address for our records.,Admin and billing
+2013B.mp4,./features/pose_data/2013B.npy,2013,Pay your co-pay at your appointment (next visit).,Admin and billing
+2018B.mp4,./features/pose_data/2018B.npy,2018,We can split your bill into smaller payments.,Admin and billing
+2019E.mp4,./features/pose_data/2019E.npy,2019,"Pay online, by phone, or in person.",Admin and billing
+2025E.mp4,./features/pose_data/2025E.npy,2025,Check your bill for errors and inform us.,Admin and billing
+2026E.mp4,./features/pose_data/2026E.npy,2026,Insurance coverage can change—verify each visit.,Admin and billing
+2029B.mp4,./features/pose_data/2029B.npy,2029,Pay now or later in installments.,Admin and billing
+2030B.mp4,./features/pose_data/2030B.npy,2030,Your bill includes doctor visits and tests.,Admin and billing
+2031B.mp4,./features/pose_data/2031B.npy,2031,Check your insurance benefits for covered services.,Admin and billing
+2040E.mp4,./features/pose_data/2040E.npy,2040,Review billing details for accuracy.,Admin and billing
+2043B.mp4,./features/pose_data/2043B.npy,2043,Provide your billing address for invoices.,Admin and billing
+2044E.mp4,./features/pose_data/2044E.npy,2044,Do you need help paying for this visit?,Admin and billing
+2051E.mp4,./features/pose_data/2051E.npy,2051,Show your insurance card for verification.,Admin and billing
+2054E.mp4,./features/pose_data/2054E.npy,2054,We’ll give a cost estimate before treatment.,Admin and billing
+2057B.mp4,./features/pose_data/2057B.npy,2057,We’ll check your insurance benefits.,Admin and billing
+2057E.mp4,./features/pose_data/2057E.npy,2057,We’ll check your insurance benefits.,Admin and billing
+2063E.mp4,./features/pose_data/2063E.npy,2063,Insurance needs a referral from your doctor.,Admin and billing
+2065E.mp4,./features/pose_data/2065E.npy,2065,Your insurance has a yearly spending limit.,Admin and billing
+2069B.mp4,./features/pose_data/2069B.npy,2069,Pay a co-pay for specialist visits.,Admin and billing
+2071E.mp4,./features/pose_data/2071E.npy,2071,Pay your deductible before insurance pays.,Admin and billing
+2073E.mp4,./features/pose_data/2073E.npy,2073,Insurance covers 80% after deductible.,Admin and billing
+2075E.mp4,./features/pose_data/2075E.npy,2075,Pre-approval needed for this medication.,Admin and billing
+2077E.mp4,./features/pose_data/2077E.npy,2077,Use in-network doctors for coverage.,Admin and billing
+2077B.mp4,./features/pose_data/2077B.npy,2077,Use in-network doctors for coverage.,Admin and billing
+2078E.mp4,./features/pose_data/2078E.npy,2078,Here’s a list of approved doctors.,Admin and billing
+2082B.mp4,./features/pose_data/2082B.npy,2082,We’ll summarize your insurance benefits.,Admin and billing
+2086B.mp4,./features/pose_data/2086B.npy,2086,Custom payment plans available.,Admin and billing
+2089E.mp4,./features/pose_data/2089E.npy,2089,Pay a co-pay for prescriptions.,Admin and billing
+2096E.mp4,./features/pose_data/2096E.npy,2096,We’ll explain your insurance terms.,Admin and billing
+2100B.mp4,./features/pose_data/2100B.npy,2100,We’ll explain preventive care coverage.,Admin and billing
+2101B.mp4,./features/pose_data/2101B.npy,2101,Pay a co-pay for specialist visits.,Admin and billing
+2107B.mp4,./features/pose_data/2107B.npy,2107,Rehab services have a coverage limit.,Admin and billing
+2116E.mp4,./features/pose_data/2116E.npy,2116,We’ll explain emergency care coverage.,Admin and billing
+2118E.mp4,./features/pose_data/2118E.npy,2118,Track your payments online.,Admin and billing
+2120E.mp4,./features/pose_data/2120E.npy,2120,We’ll explain prescription drug coverage.,Admin and billing
+2121E.mp4,./features/pose_data/2121E.npy,2121,Pay a co-pay for hearing tests.,Admin and billing
+2127E.mp4,./features/pose_data/2127E.npy,2127,Occupational therapy has a coverage limit.,Admin and billing
+2132B.mp4,./features/pose_data/2132B.npy,2132,We’ll explain fertility treatment coverage.,Admin and billing
+2135B.mp4,./features/pose_data/2135B.npy,2135,Outpatient services have a coverage limit.,Admin and billing
+2140E.mp4,./features/pose_data/2140E.npy,2140,We’ll explain medical device coverage.,Admin and billing
+2152B.mp4,./features/pose_data/2152B.npy,2152,We’ll explain cosmetic procedure coverage.,Admin and billing
+2158E.mp4,./features/pose_data/2158E.npy,2158,Payment plan manager assistance.,Admin and billing
+2161E.mp4,./features/pose_data/2161E.npy,2161,Pay a co-pay for hospital discharge.,Admin and billing
+2163B.mp4,./features/pose_data/2163B.npy,2163,Dental procedures have a coverage limit.,Admin and billing
+2176B.mp4,./features/pose_data/2176B.npy,2176,We’ll explain outpatient service coverage.,Admin and billing
+2181B.mp4,./features/pose_data/2181B.npy,2181,Pay a co-pay for ER visits.,Admin and billing
+2182B.mp4,./features/pose_data/2182B.npy,2182,Detailed payment reports available.,Admin and billing
+2186B.mp4,./features/pose_data/2186B.npy,2186,Make extra payments if possible.,Admin and billing
+2190B.mp4,./features/pose_data/2190B.npy,2190,Modify payment plans as needed.,Admin and billing
+2190E.mp4,./features/pose_data/2190E.npy,2190,Modify payment plans as needed.,Admin and billing
+2197B.mp4,./features/pose_data/2197B.npy,2197,Pay a co-pay for medications.,Admin and billing
+2203B.mp4,./features/pose_data/2203B.npy,2203,Do you feel weak or tired all day?,Common symptons
+2203E.mp4,./features/pose_data/2203E.npy,2203,Do you feel weak or tired all day?,Common symptons
+2206B.mp4,./features/pose_data/2206B.npy,2206,Is your skin itchy with rashes or bumps?,Common symptons
+2211E.mp4,./features/pose_data/2211E.npy,2211,Have you lost your appetite for food?,Common symptons
+2214B.mp4,./features/pose_data/2214B.npy,2214,Is your urine dark or very little?,Common symptons
+2227E.mp4,./features/pose_data/2227E.npy,2227,Is your baby refusing to breastfeed or eat?,Common symptons
+2228E.mp4,./features/pose_data/2228E.npy,2228,Is your child having frequent diarrhea?,Common symptons
+2230B.mp4,./features/pose_data/2230B.npy,2230,Does it hurt when you urinate?,Common symptons
+2230E.mp4,./features/pose_data/2230E.npy,2230,Does it hurt when you urinate?,Common symptons
+2235B.mp4,./features/pose_data/2235B.npy,2235,Is your face or body swollen (like kidney issues)?,Common symptons
+2237B.mp4,./features/pose_data/2237B.npy,2237,"Do you feel sad, worried, or scared often?",Common symptons
+2239B.mp4,./features/pose_data/2239B.npy,2239,Do you have bad dreams or scary thoughts?,Common symptons
+2243E.mp4,./features/pose_data/2243E.npy,2243,Did herbal remedies make you feel worse?,Common symptons
+2253E.mp4,./features/pose_data/2253E.npy,2253,Are your nails discolored or brittle?,Common symptons
+2254E.mp4,./features/pose_data/2254E.npy,2254,Do you feel pain when walking or standing?,Common symptons
+2255E.mp4,./features/pose_data/2255E.npy,2255,Is your vision blurry or eyes sensitive to light?,Common symptons
+2256B.mp4,./features/pose_data/2256B.npy,2256,Are you losing hair in patches?,Common symptons
+2257B.mp4,./features/pose_data/2257B.npy,2257,Do you have white patches on your skin?,Common symptons
+2259B.mp4,./features/pose_data/2259B.npy,2259,Do you have a bitter taste in your mouth?,Common symptons
+2266B.mp4,./features/pose_data/2266B.npy,2266,Do you feel like you’re spinning (vertigo)?,Common symptons
+2274E.mp4,./features/pose_data/2274E.npy,2274,Do you have mouth ulcers or sores?,Common symptons
+2276B.mp4,./features/pose_data/2276B.npy,2276,Are you shivering even in warm weather?,Common symptons
+2279E.mp4,./features/pose_data/2279E.npy,2279,Do you feel a lump in your throat?,Common symptons
+2282E.mp4,./features/pose_data/2282E.npy,2282,Are your legs cramping at night?,Common symptons
+2289E.mp4,./features/pose_data/2289E.npy,2289,Do you have bruises without injury?,Common symptons
+2290E.mp4,./features/pose_data/2290E.npy,2290,Are you struggling to bend your knees or elbows?,Common symptons
+2293E.mp4,./features/pose_data/2293E.npy,2293,Do you feel like your throat is closing up?,Common symptons
+2296B.mp4,./features/pose_data/2296B.npy,2296,Are your legs heavy and hard to move?,Common symptons
+2303B.mp4,./features/pose_data/2303B.npy,2303,Do you have a clicking sound in your jaw?,Common symptons
+2304B.mp4,./features/pose_data/2304B.npy,2304,Are your shoulders stiff or painful?,Common symptons
+2307E.mp4,./features/pose_data/2307E.npy,2307,"Do you have a rash in skin folds (armpits, groin)?",Common symptons
+2307B.mp4,./features/pose_data/2307B.npy,2307,"Do you have a rash in skin folds (armpits, groin)?",Common symptons
+2310E.mp4,./features/pose_data/2310E.npy,2310,Malaria requires antimalarial medication—start treatment today.,Common symptons
+2310B.mp4,./features/pose_data/2310B.npy,2310,Malaria requires antimalarial medication—start treatment today.,Common symptons
+2316E.mp4,./features/pose_data/2316E.npy,2316,Your child’s next vaccination is due in two weeks.,Common symptons
+2328B.mp4,./features/pose_data/2328B.npy,2328,Elevate swollen legs after standing all day at the market.,Common symptons
+2330B.mp4,./features/pose_data/2330B.npy,2330,Stop using scented soap if your skin itches.,Common symptons
+2341B.mp4,./features/pose_data/2341B.npy,2341,Have you tested for typhoid if the fever continues?,Common symptons
+2351B.mp4,./features/pose_data/2351B.npy,2351,Iron-rich foods like kontomire and beans fight anemia.,Common symptons
+2356E.mp4,./features/pose_data/2356E.npy,2356,Apply honey to minor burns after cleaning with cool water.,Common symptons
+2363E.mp4,./features/pose_data/2363E.npy,2363,Low iron levels cause tiredness—eat liver and agushie.,Common symptons
+2373E.mp4,./features/pose_data/2373E.npy,2373,Are mosquito bites causing itching or swelling?,Common symptons
+2380E.mp4,./features/pose_data/2380E.npy,2380,Has the child’s diarrhea improved with zinc tablets?,Common symptons
+2384B.mp4,./features/pose_data/2384B.npy,2384,Your child’s fever is from teething—give cool water.,Common symptons
+2385B.mp4,./features/pose_data/2385B.npy,2385,Malaria pills must be taken with food to avoid nausea.,Common symptons
+2386B.mp4,./features/pose_data/2386B.npy,2386,Wash fruits with clean water before eating.,Common symptons
+2397E.mp4,./features/pose_data/2397E.npy,2397,Your leg pain is from overwork—rest and massage.,Common symptons
+2402B.mp4,./features/pose_data/2402B.npy,2402,Let’s check your blood pressure.,Cardiovascular health
+2403B.mp4,./features/pose_data/2403B.npy,2403,A healthy diet can reduce your risk of heart disease.,Cardiovascular health
+2406E.mp4,./features/pose_data/2406E.npy,2406,Exercise can help strengthen your heart.,Cardiovascular health
+2408E.mp4,./features/pose_data/2408E.npy,2408,We’ll perform an electrocardiogram (ECG) to assess your heart rhythm.,Cardiovascular health
+2411E.mp4,./features/pose_data/2411E.npy,2411,Try to limit your intake of saturated fats.,Cardiovascular health
+2413E.mp4,./features/pose_data/2413E.npy,2413,We’ll check for signs of hypertension.,Cardiovascular health
+2421E.mp4,./features/pose_data/2421E.npy,2421,An irregular heartbeat can indicate atrial fibrillation.,Cardiovascular health
+2423E.mp4,./features/pose_data/2423E.npy,2423,Do you experience swelling in your legs or feet?,Cardiovascular health
+2424E.mp4,./features/pose_data/2424E.npy,2424,We’ll check your arteries for any blockages.,Cardiovascular health
+2427B.mp4,./features/pose_data/2427B.npy,2427,Do you feel dizzy frequently?,Cardiovascular health
+2429E.mp4,./features/pose_data/2429E.npy,2429,Cutting down on alcohol can benefit your heart health.,Cardiovascular health
+2433E.mp4,./features/pose_data/2433E.npy,2433,Regular check-ups can help detect heart problems early.,Cardiovascular health
+2436B.mp4,./features/pose_data/2436B.npy,2436,We need to monitor your triglyceride levels.,Cardiovascular health
+2439B.mp4,./features/pose_data/2439B.npy,2439,You should maintain a healthy weight to prevent heart strain.,Cardiovascular health
+2447B.mp4,./features/pose_data/2447B.npy,2447,Omega-3 fatty acids are good for heart health.,Cardiovascular health
+2447E.mp4,./features/pose_data/2447E.npy,2447,Omega-3 fatty acids are good for heart health.,Cardiovascular health
+2450E.mp4,./features/pose_data/2450E.npy,2450,Avoid trans fats to keep your arteries clear.,Cardiovascular health
+2452B.mp4,./features/pose_data/2452B.npy,2452,Your resting heart rate should be within a healthy range.,Cardiovascular health
+2453E.mp4,./features/pose_data/2453E.npy,2453,Do you have a history of stroke in your family?,Cardiovascular health
+2454B.mp4,./features/pose_data/2454B.npy,2454,A low-sodium diet helps manage high blood pressure.,Cardiovascular health
+2458B.mp4,./features/pose_data/2458B.npy,2458,Heart disease can be prevented with lifestyle changes.,Cardiovascular health
+2463B.mp4,./features/pose_data/2463B.npy,2463,Do you feel a rapid heartbeat while resting?,Cardiovascular health
+2463E.mp4,./features/pose_data/2463E.npy,2463,Do you feel a rapid heartbeat while resting?,Cardiovascular health
+2464B.mp4,./features/pose_data/2464B.npy,2464,We need to check your blood flow efficiency.,Cardiovascular health
+2465E.mp4,./features/pose_data/2465E.npy,2465,Do you experience cold hands and feet often?,Cardiovascular health
+2467E.mp4,./features/pose_data/2467E.npy,2467,Your diet plays a key role in preventing cardiovascular issues.,Cardiovascular health
+2472B.mp4,./features/pose_data/2472B.npy,2472,Do you experience sharp pain in your chest?,Cardiovascular health
+2475B.mp4,./features/pose_data/2475B.npy,2475,Your heart needs regular exercise to stay strong.,Cardiovascular health
+2477B.mp4,./features/pose_data/2477B.npy,2477,A blood clot can increase the risk of stroke.,Cardiovascular health
+2477E.mp4,./features/pose_data/2477E.npy,2477,A blood clot can increase the risk of stroke.,Cardiovascular health
+2479B.mp4,./features/pose_data/2479B.npy,2479,A heart murmur may require further testing.,Cardiovascular health
+2480B.mp4,./features/pose_data/2480B.npy,2480,We’ll monitor your oxygen saturation levels.,Cardiovascular health
+2481B.mp4,./features/pose_data/2481B.npy,2481,Poor circulation can cause leg cramps.,Cardiovascular health
+2485E.mp4,./features/pose_data/2485E.npy,2485,A stent can help open blocked arteries.,Cardiovascular health
+2485B.mp4,./features/pose_data/2485B.npy,2485,A stent can help open blocked arteries.,Cardiovascular health
+2490B.mp4,./features/pose_data/2490B.npy,2490,Monitor your blood pressure daily at home.,Cardiovascular health
+2491E.mp4,./features/pose_data/2491E.npy,2491,Chronic inflammation can lead to heart disease.,Cardiovascular health
+2493E.mp4,./features/pose_data/2493E.npy,2493,A stress test can help evaluate your heart’s response to exercise.,Cardiovascular health
+2495B.mp4,./features/pose_data/2495B.npy,2495,We’ll measure your cardiac output.,Cardiovascular health
+2495E.mp4,./features/pose_data/2495E.npy,2495,We’ll measure your cardiac output.,Cardiovascular health
+2497E.mp4,./features/pose_data/2497E.npy,2497,Hydration is important for proper blood circulation.,Cardiovascular health
+2499B.mp4,./features/pose_data/2499B.npy,2499,We’ll check your lipid profile for abnormalities.,Cardiovascular health
+2499E.mp4,./features/pose_data/2499E.npy,2499,We’ll check your lipid profile for abnormalities.,Cardiovascular health
+2503D.mp4,./features/pose_data/2503D.npy,2503,I am worried about my health.,Emotional Phrase
+2507D.mp4,./features/pose_data/2507D.npy,2507,I am grateful for your help.,Emotional Phrase
+2508B.mp4,./features/pose_data/2508B.npy,2508,I feel anxious about the test results.,Emotional Phrase
+2518D.mp4,./features/pose_data/2518D.npy,2518,I appreciate your patience and understanding.,Emotional Phrase
+2526B.mp4,./features/pose_data/2526B.npy,2526,Thank you for explaining everything clearly.,Emotional Phrase
+2528D.mp4,./features/pose_data/2528D.npy,2528,I feel hopeful because of your encouragement.,Emotional Phrase
+2528B.mp4,./features/pose_data/2528B.npy,2528,I feel hopeful because of your encouragement.,Emotional Phrase
+2530D.mp4,./features/pose_data/2530D.npy,2530,I feel guilty for not taking better care of myself.,Emotional Phrase
+2537D.mp4,./features/pose_data/2537D.npy,2537,It's scary to think about the worst-case scenario.,Emotional Phrase
+2542D.mp4,./features/pose_data/2542D.npy,2542,I feel reassured knowing you're experienced.,Emotional Phrase
+2545B.mp4,./features/pose_data/2545B.npy,2545,I am hopeful that I'll get through this.,Emotional Phrase
+2546B.mp4,./features/pose_data/2546B.npy,2546,I feel uneasy about trying new medication.,Emotional Phrase
+2554B.mp4,./features/pose_data/2554B.npy,2554,I am relieved that the surgery went well.,Emotional Phrase
+2556D.mp4,./features/pose_data/2556D.npy,2556,I am hopeful that the new medication will work.,Emotional Phrase
+2557D.mp4,./features/pose_data/2557D.npy,2557,I feel scared about the potential complications.,Emotional Phrase
+2558B.mp4,./features/pose_data/2558B.npy,2558,I am thankful for the care I've received.,Emotional Phrase
+2563B.mp4,./features/pose_data/2563B.npy,2563,I feel anxious about the long recovery process.,Emotional Phrase
+2566D.mp4,./features/pose_data/2566D.npy,2566,I am hopeful that the therapy will help.,Emotional Phrase
+2571B.mp4,./features/pose_data/2571B.npy,2571,I feel overwhelmed by the number of appointments.,Emotional Phrase
+2572B.mp4,./features/pose_data/2572B.npy,2572,I am hopeful that I'll be able to return to work soon.,Emotional Phrase
+2580D.mp4,./features/pose_data/2580D.npy,2580,I am grateful for the support from my loved ones.,Emotional Phrase
+2581D.mp4,./features/pose_data/2581D.npy,2581,I feel overwhelmed by the emotional toll of my illness.,Emotional Phrase
+2587D.mp4,./features/pose_data/2587D.npy,2587,I feel scared about the potential for complications.,Emotional Phrase
+2591B.mp4,./features/pose_data/2591B.npy,2591,I feel overwhelmed by the physical demands of treatment.,Emotional Phrase
+2591D.mp4,./features/pose_data/2591D.npy,2591,I feel overwhelmed by the physical demands of treatment.,Emotional Phrase
+2593B.mp4,./features/pose_data/2593B.npy,2593,I'm grateful. I owe you my life,Emotional Phrase
+2595D.mp4,./features/pose_data/2595D.npy,2595,I feel frustrated with the slow pace of recovery.,Emotional Phrase
+2596B.mp4,./features/pose_data/2596B.npy,2596,I am hopeful that the new medication will improve my condition.,Emotional Phrase
+2603B.mp4,./features/pose_data/2603B.npy,2603,Thank you so much,Emotional Phrase
+2611D.mp4,./features/pose_data/2611D.npy,2611,I feel overwhelmed by the financial and emotional burden.,Emotional Phrase
+2616D.mp4,./features/pose_data/2616D.npy,2616,I am hopeful that the new medication will improve my quality of life.,Emotional Phrase
+2630B.mp4,./features/pose_data/2630B.npy,2630,I'm so happy knowing I'll be discharged soon.,Emotional Phrase
+2632D.mp4,./features/pose_data/2632D.npy,2632,I am hopeful that I'll be able to return to my normal activities and lifestyle.,Emotional Phrase
+2634B.mp4,./features/pose_data/2634B.npy,2634,"Seeing you in the hospital like this breaks my heart, but I’ll be with you every step of the way.",Emotional Phrase
+2636B.mp4,./features/pose_data/2636B.npy,2636,I’m so confused about all the medical terms; it’s hard to keep track of everything.,Emotional Phrase
+2638D.mp4,./features/pose_data/2638D.npy,2638,"The doctor said the recovery process is going well, and I’m so relieved!",Emotional Phrase
+2639B.mp4,./features/pose_data/2639B.npy,2639,It feels like a dream hearing that everything is okay after the surgery.,Emotional Phrase
+2640B.mp4,./features/pose_data/2640B.npy,2640,Seeing my loved one hooked up to so many machines is heartbreaking.,Emotional Phrase
+2643D.mp4,./features/pose_data/2643D.npy,2643,I feel nervous waiting for the test results; I just want to know if everything’s alright.,Emotional Phrase
+2648D.mp4,./features/pose_data/2648D.npy,2648,It was a complete surprise when she sat up and started talking after being unconscious.,Emotional Phrase
+2652B.mp4,./features/pose_data/2652B.npy,2652,"You’re doing great with your therapy today! Keep it up, and you’ll be out of here in no time!",Emotional Phrase
+2655D.mp4,./features/pose_data/2655D.npy,2655,I understand you’re frustrated with the treatment plan. Let’s talk about your concerns so we can find a solution together.,Emotional Phrase
+2656D.mp4,./features/pose_data/2656D.npy,2656,"I can see you're upset about the delay, and I truly apologize. I'll do everything I can to get answers.",Emotional Phrase
+2672D.mp4,./features/pose_data/2672D.npy,2672,I’m really nervous about the surgery. What if something goes wrong?,Emotional Phrase
+2673D.mp4,./features/pose_data/2673D.npy,2673,I appreciate everything you’ve done for me. You gave me hope when I thought I had none.,Emotional Phrase
+2684B.mp4,./features/pose_data/2684B.npy,2684,Why wasn’t I informed about this side effect of my medication? This is unacceptable.,Emotional Phrase
+2685D.mp4,./features/pose_data/2685D.npy,2685,I’m terrified of having another procedure. What if it doesn’t work this time?,Emotional Phrase
+2688D.mp4,./features/pose_data/2688D.npy,2688,I can’t thank you enough for being here for me every day. Your kindness makes this so much easier.,Emotional Phrase
+2690B.mp4,./features/pose_data/2690B.npy,2690,"Wow, I didn’t expect to be able to walk on my own this soon! I’m so surprised by how fast I’m recovering.",Emotional Phrase
+2693B.mp4,./features/pose_data/2693B.npy,2693,It’s such a relief to see you today! Your warm smile always makes me feel so much better.,Emotional Phrase
+2694D.mp4,./features/pose_data/2694D.npy,2694,It’s hard to believe that I need more treatments. I was hoping I could go home soon.,Emotional Phrase
+2709D.mp4,./features/pose_data/2709D.npy,2709,Are there any side effects of the treatment?,Questions from patients
+2710B.mp4,./features/pose_data/2710B.npy,2710,Can I get a second opinion on this diagnosis?,Questions from patients
+2712D.mp4,./features/pose_data/2712D.npy,2712,Will this condition affect my daily life?,Questions from patients
+2717D.mp4,./features/pose_data/2717D.npy,2717,Is this contagious to others?,Questions from patients
+2718B.mp4,./features/pose_data/2718B.npy,2718,How can I prevent this from happening again?,Questions from patients
+2719D.mp4,./features/pose_data/2719D.npy,2719,What should I do if the symptoms worsen?,Questions from patients
+2721D.mp4,./features/pose_data/2721D.npy,2721,Are there any alternatives to surgery?,Questions from patients
+2723D.mp4,./features/pose_data/2723D.npy,2723,How soon will the medication start working?,Questions from patients
+2724B.mp4,./features/pose_data/2724B.npy,2724,Are there any risks involved in this procedure?,Questions from patients
+2726D.mp4,./features/pose_data/2726D.npy,2726,Will I need any physical therapy after treatment?,Questions from patients
+2729D.mp4,./features/pose_data/2729D.npy,2729,How often should I take the prescribed medication?,Questions from patients
+2732B.mp4,./features/pose_data/2732B.npy,2732,What is the success rate of this treatment?,Questions from patients
+2735D.mp4,./features/pose_data/2735D.npy,2735,Will I need any vaccinations?,Questions from patients
+2737D.mp4,./features/pose_data/2737D.npy,2737,What signs should I watch out for?,Questions from patients
+2741B.mp4,./features/pose_data/2741B.npy,2741,Is there any chance of a misdiagnosis?,Questions from patients
+2741D.mp4,./features/pose_data/2741D.npy,2741,Is there any chance of a misdiagnosis?,Questions from patients
+2742D.mp4,./features/pose_data/2742D.npy,2742,Can I take over-the-counter medicines with this prescription?,Questions from patients
+2745D.mp4,./features/pose_data/2745D.npy,2745,How does this condition affect my long-term health?,Questions from patients
+2754D.mp4,./features/pose_data/2754D.npy,2754,What are the long-term effects of this medication?,Questions from patients
+2760B.mp4,./features/pose_data/2760B.npy,2760,What are the risks of not treating this condition?,Questions from patients
+2760D.mp4,./features/pose_data/2760D.npy,2760,What are the risks of not treating this condition?,Questions from patients
+2765D.mp4,./features/pose_data/2765D.npy,2765,Can I take this medication if I have other health conditions?,Questions from patients
+2768B.mp4,./features/pose_data/2768B.npy,2768,Can I take this medication if I'm pregnant?,Questions from patients
+2774B.mp4,./features/pose_data/2774B.npy,2774,Can I take this medication if I have a history of heart disease?,Questions from patients
+2775B.mp4,./features/pose_data/2775B.npy,2775,What are the risks of this treatment for someone with diabetes?,Questions from patients
+2775D.mp4,./features/pose_data/2775D.npy,2775,What are the risks of this treatment for someone with diabetes?,Questions from patients
+2778D.mp4,./features/pose_data/2778D.npy,2778,What are the risks of this treatment for someone with high blood pressure?,Questions from patients
+2785D.mp4,./features/pose_data/2785D.npy,2785,How will this condition affect my ability to perform daily tasks?,Questions from patients
+2785B.mp4,./features/pose_data/2785B.npy,2785,How will this condition affect my ability to perform daily tasks?,Questions from patients
+2790B.mp4,./features/pose_data/2790B.npy,2790,What are the risks of this treatment for someone with a history of ulcers?,Questions from patients
+2792D.mp4,./features/pose_data/2792D.npy,2792,Can I take this medication if I have a history of anemia?,Questions from patients
+2822D.mp4,./features/pose_data/2822D.npy,2822,Can I take this medication if I have a history of insomnia?,Questions from patients
+2854B.mp4,./features/pose_data/2854B.npy,2854,What happens if the treatment doesn’t work?,Questions from patients
+2855D.mp4,./features/pose_data/2855D.npy,2855,Is there a generic version of this medication?,Questions from patients
+2856B.mp4,./features/pose_data/2856B.npy,2856,What should I do if I feel like the medication isn’t working?,Questions from patients
+2863D.mp4,./features/pose_data/2863D.npy,2863,How will this condition affect my ability to maintain a healthy sleep schedule?,Questions from patients
+2869B.mp4,./features/pose_data/2869B.npy,2869,What activities are safe for me to do while I’m recovering?,Questions from patients
+2876D.mp4,./features/pose_data/2876D.npy,2876,What should I do if I need help in the middle of the night?,Questions from patients
+2878D.mp4,./features/pose_data/2878D.npy,2878,Can you tell me what to expect in the next few hours of my stay?,Questions from patients
+2881B.mp4,./features/pose_data/2881B.npy,2881,Are there any changes I should make to my diet or exercise routine?,Questions from patients
+2883B.mp4,./features/pose_data/2883B.npy,2883,Should I be worried about any long-term effects of my treatment?,Questions from patients
+2884D.mp4,./features/pose_data/2884D.npy,2884,What signs should I look for that would indicate a complication?,Questions from patients
+2887D.mp4,./features/pose_data/2887D.npy,2887,Can I take my regular medications while I'm on the hospital meds?,Questions from patients
+2887B.mp4,./features/pose_data/2887B.npy,2887,Can I take my regular medications while I'm on the hospital meds?,Questions from patients
+2893D.mp4,./features/pose_data/2893D.npy,2893,How will the test results affect my treatment plan?,Questions from patients
+2901B.mp4,./features/pose_data/2901B.npy,2901,"I’ve been feeling really short of breath lately, especially after walking short distances. What could be causing this?",Respiratory & Pulmonary Care
+2901D.mp4,./features/pose_data/2901D.npy,2901,"I’ve been feeling really short of breath lately, especially after walking short distances. What could be causing this?",Respiratory & Pulmonary Care
+2903B.mp4,./features/pose_data/2903B.npy,2903,"Sometimes it feels like I can’t catch my breath, especially at night. Is this normal?",Respiratory & Pulmonary Care 
+2905D.mp4,./features/pose_data/2905D.npy,2905,Why do I feel like I'm struggling to breathe even when I'm just sitting still?,Respiratory & Pulmonary Care 
+2906D.mp4,./features/pose_data/2906D.npy,2906,"I’ve been coughing a lot, and sometimes there’s a lot of mucus. Should I be concerned?",Respiratory & Pulmonary Care 
+2907B.mp4,./features/pose_data/2907B.npy,2907,How do I know if my cough is a sign of something serious?,Respiratory & Pulmonary Care 
+2908D.mp4,./features/pose_data/2908D.npy,2908,I’ve had a persistent cough for weeks. What could be causing it?,Respiratory & Pulmonary Care 
+2908B.mp4,./features/pose_data/2908B.npy,2908,I’ve had a persistent cough for weeks. What could be causing it?,Respiratory & Pulmonary Care 
+2909B.mp4,./features/pose_data/2909B.npy,2909,Is there anything I can do to get rid of this cough and mucus buildup?,Respiratory & Pulmonary Care 
+2911B.mp4,./features/pose_data/2911B.npy,2911,I’ve been using my inhaler more often lately. Is that a sign that my asthma is getting worse?,Respiratory & Pulmonary Care 
+2913D.mp4,./features/pose_data/2913D.npy,2913,I’ve been feeling tightness in my chest more frequently. Is this a normal asthma symptom?,Respiratory & Pulmonary Care 
+2914B.mp4,./features/pose_data/2914B.npy,2914,How can I prevent an asthma attack from happening while I’m sleeping?,Respiratory & Pulmonary Care 
+2915D.mp4,./features/pose_data/2915D.npy,2915,I’m feeling overwhelmed by managing my asthma. Are there other treatments I should consider?,Respiratory & Pulmonary Care 
+2916B.mp4,./features/pose_data/2916B.npy,2916,I’ve been told I snore loudly at night and sometimes stop breathing. Could this be sleep apnea?,Respiratory & Pulmonary Care 
+2916D.mp4,./features/pose_data/2916D.npy,2916,I’ve been told I snore loudly at night and sometimes stop breathing. Could this be sleep apnea?,Respiratory & Pulmonary Care 
+2917D.mp4,./features/pose_data/2917D.npy,2917,I wake up feeling tired even after a full night’s sleep. Could I have sleep apnea (a sleep disorder that causes breathing to repeatedly stop and start while you sleep)?,Respiratory & Pulmonary Care 
+2921D.mp4,./features/pose_data/2921D.npy,2921,"I’ve been smoking for years, and now I’m starting to feel more breathless. Could smoking be causing this?",Respiratory & Pulmonary Care 
+2922D.mp4,./features/pose_data/2922D.npy,2922,"Should I be tested for lung damage due to smoking, even if I don’t have symptoms yet?",Respiratory & Pulmonary Care 
+2923D.mp4,./features/pose_data/2923D.npy,2923,"Is it too late for me to quit smoking, or will it still benefit my lung health?",Respiratory & Pulmonary Care 
+2925B.mp4,./features/pose_data/2925B.npy,2925,Can smoking cause long-term issues even if I stop now?,Respiratory & Pulmonary Care 
+2926D.mp4,./features/pose_data/2926D.npy,2926,I’ve been feeling feverish and short of breath.,Respiratory & Pulmonary Care 
+2926B.mp4,./features/pose_data/2926B.npy,2926,I’ve been feeling feverish and short of breath.,Respiratory & Pulmonary Care 
+2928B.mp4,./features/pose_data/2928B.npy,2928,I have a history of respiratory infections. What can I do to prevent them from happening again?,Respiratory & Pulmonary Care 
+2931B.mp4,./features/pose_data/2931B.npy,2931,Are you feeling short of breath right now?,Respiratory & Pulmonary Care 
+2932B.mp4,./features/pose_data/2932B.npy,2932,Have you had any wheezing?,Respiratory & Pulmonary Care 
+2935D.mp4,./features/pose_data/2935D.npy,2935,What do the results of this test tell you about my lung capacity and overall health?,Respiratory & Pulmonary Care 
+2940B.mp4,./features/pose_data/2940B.npy,2940,Do you have trouble breathing when lying down?,Respiratory & Pulmonary Care 
+2941D.mp4,./features/pose_data/2941D.npy,2941,"It sounds like you’re experiencing shortness of breath, which could be related to a number of conditions. Let’s run some tests to determine the cause.",Respiratory & Pulmonary Care 
+2943D.mp4,./features/pose_data/2943D.npy,2943,"Breathing difficulties, especially when walking or climbing stairs, could be a sign of a lung condition. I’ll have you do a spirometry test to check your lung capacity.",Respiratory & Pulmonary Care 
+2945D.mp4,./features/pose_data/2945D.npy,2945,"A persistent cough, especially with mucus, might indicate an infection or chronic bronchitis. We’ll need to check your chest and lungs to rule out any serious conditions.",Respiratory & Pulmonary Care 
+2945B.mp4,./features/pose_data/2945B.npy,2945,"A persistent cough, especially with mucus, might indicate an infection or chronic bronchitis. We’ll need to check your chest and lungs to rule out any serious conditions.",Respiratory & Pulmonary Care 
+2952B.mp4,./features/pose_data/2952B.npy,2952,We need a plan to stop asthma from getting worse.,Respiratory & Pulmonary Care 
+2955B.mp4,./features/pose_data/2955B.npy,2955,Sleep apnea makes breathing stop and start when sleeping.,Respiratory & Pulmonary Care 
+2956B.mp4,./features/pose_data/2956B.npy,2956,A CPAP machine helps keep your breathing open when sleeping.,Respiratory & Pulmonary Care 
+2958B.mp4,./features/pose_data/2958B.npy,2958,Sit up straight to help your breathing.,Respiratory & Pulmonary Care 
+2962B.mp4,./features/pose_data/2962B.npy,2962,"Because you smoke, we must check your lungs often.",Respiratory & Pulmonary Care 
+2963B.mp4,./features/pose_data/2963B.npy,2963,You may have pneumonia. Fever and short breath are signs.,Respiratory & Pulmonary Care 
+2964D.mp4,./features/pose_data/2964D.npy,2964,Breathe in deep for me.,Respiratory & Pulmonary Care 
+2966B.mp4,./features/pose_data/2966B.npy,2966,"If breathing is very hard or fever is high, tell us fast.",Respiratory & Pulmonary Care 
+2966D.mp4,./features/pose_data/2966D.npy,2966,"If breathing is very hard or fever is high, tell us fast.",Respiratory & Pulmonary Care 
+2971B.mp4,./features/pose_data/2971B.npy,2971,Have you noticed any changes in your energy level?,Respiratory & Pulmonary Care 
+2974B.mp4,./features/pose_data/2974B.npy,2974,Are you having trouble breathing?,Respiratory & Pulmonary Care 
+2976D.mp4,./features/pose_data/2976D.npy,2976,How does your breathing feel?,Respiratory & Pulmonary Care 
+2976B.mp4,./features/pose_data/2976B.npy,2976,How does your breathing feel?,Respiratory & Pulmonary Care 
+2980D.mp4,./features/pose_data/2980D.npy,2980,Do you have a cough?,Respiratory & Pulmonary Care 
+2981B.mp4,./features/pose_data/2981B.npy,2981,Is your cough dry or with mucus?,Respiratory & Pulmonary Care 
+2983D.mp4,./features/pose_data/2983D.npy,2983,Do you smoke?,Respiratory & Pulmonary Care 
+2987B.mp4,./features/pose_data/2987B.npy,2987,Your oxygen is low,Respiratory & Pulmonary Care 
+2989B.mp4,./features/pose_data/2989B.npy,2989,How long have you been coughing?,Respiratory & Pulmonary Care 
+2990B.mp4,./features/pose_data/2990B.npy,2990,I will check your lung function.,Respiratory & Pulmonary Care 
+2993D.mp4,./features/pose_data/2993D.npy,2993,Do you sleep well at night?,Respiratory & Pulmonary Care 
+2994D.mp4,./features/pose_data/2994D.npy,2994,Can you afford an inhaler monthly?,Respiratory & Pulmonary Care 
+2995D.mp4,./features/pose_data/2995D.npy,2995,Do you snore while sleeping?,Respiratory & Pulmonary Care 
+3009E.mp4,./features/pose_data/3009E.npy,3009,Shoulders,Human Body Parts
+3010C.mp4,./features/pose_data/3010C.npy,3010,Chest,Human Body Parts
+3015E.mp4,./features/pose_data/3015E.npy,3015,Elbow,Human Body Parts
+3020C.mp4,./features/pose_data/3020C.npy,3020,Legs,Human Body Parts
+3023C.mp4,./features/pose_data/3023C.npy,3023,Calf,Human Body Parts
+3025E.mp4,./features/pose_data/3025E.npy,3025,Feet,Human Body Parts
+3026E.mp4,./features/pose_data/3026E.npy,3026,Toes,Human Body Parts
+3034C.mp4,./features/pose_data/3034C.npy,3034,Cheeks,Human Body Parts
+3036E.mp4,./features/pose_data/3036E.npy,3036,Eyelashes,Human Body Parts
+3038E.mp4,./features/pose_data/3038E.npy,3038,Pelvis,Human Body Parts
+3040E.mp4,./features/pose_data/3040E.npy,3040,Lungs,Human Body Parts
+3041E.mp4,./features/pose_data/3041E.npy,3041,Heart,Human Body Parts
+3042C.mp4,./features/pose_data/3042C.npy,3042,Liver,Human Body Parts
+3046C.mp4,./features/pose_data/3046C.npy,3046,Bladder,Human Body Parts
+3055E.mp4,./features/pose_data/3055E.npy,3055,Nostrils,Human Body Parts
+3060E.mp4,./features/pose_data/3060E.npy,3060,Collarbone,Human Body Parts
+3069E.mp4,./features/pose_data/3069E.npy,3069,Sole,Human Body Parts
+3070C.mp4,./features/pose_data/3070C.npy,3070,Toenails,Human Body Parts
+3079E.mp4,./features/pose_data/3079E.npy,3079,Pelvic bone,Human Body Parts
+3080C.mp4,./features/pose_data/3080C.npy,3080,Neckline,Human Body Parts
+3082E.mp4,./features/pose_data/3082E.npy,3082,Armpit,Human Body Parts
+3083E.mp4,./features/pose_data/3083E.npy,3083,Back of hand,Human Body Parts
+3090C.mp4,./features/pose_data/3090C.npy,3090,Fingertip,Human Body Parts
+3092E.mp4,./features/pose_data/3092E.npy,3092,Hairline,Human Body Parts
+3095E.mp4,./features/pose_data/3095E.npy,3095,Anus,Human Body Parts
+3097C.mp4,./features/pose_data/3097C.npy,3097,Prostate,Human Body Parts
+3098E.mp4,./features/pose_data/3098E.npy,3098,Testicles,Human Body Parts
+3101E.mp4,./features/pose_data/3101E.npy,3101,Uterus,Human Body Parts
+3104E.mp4,./features/pose_data/3104E.npy,3104,Cervix,Human Body Parts
+3104C.mp4,./features/pose_data/3104C.npy,3104,Cervix,Human Body Parts
+3106E.mp4,./features/pose_data/3106E.npy,3106,Labia,Human Body Parts
+3112C.mp4,./features/pose_data/3112C.npy,3112,Body hair,Human Body Parts
+3114E.mp4,./features/pose_data/3114E.npy,3114,Do you experience frequent mood swings?,Mental health interactions
+3116C.mp4,./features/pose_data/3116C.npy,3116,Do you have trouble concentrating on tasks?,Mental health interactions
+3126E.mp4,./features/pose_data/3126E.npy,3126,Do you feel like you’re under a lot of stress?,Mental health interactions
+3129C.mp4,./features/pose_data/3129C.npy,3129,Have you been feeling more tired than usual?,Mental health interactions
+3133C.mp4,./features/pose_data/3133C.npy,3133,Have you been feeling disconnected from reality?,Mental health interactions
+3135C.mp4,./features/pose_data/3135C.npy,3135,Have you been feeling guilty or ashamed?,Mental health interactions
+3148E.mp4,./features/pose_data/3148E.npy,3148,Do you feel like you’re not able to enjoy life?,Mental health interactions
+3152E.mp4,./features/pose_data/3152E.npy,3152,It's hard to focus on tasks?,Mental health interactions
+3154C.mp4,./features/pose_data/3154C.npy,3154,Do you feel like you’re not able to connect with others?,Mental health interactions
+3160C.mp4,./features/pose_data/3160C.npy,3160,Do you feel like you’re not able to sleep well?,Mental health interactions
+3167C.mp4,./features/pose_data/3167C.npy,3167,Do you have a support system you can rely on?,Mental health interactions
+3168E.mp4,./features/pose_data/3168E.npy,3168,Have you been keeping a journal to track your emotions?,Mental health interactions
+3168C.mp4,./features/pose_data/3168C.npy,3168,Have you been keeping a journal to track your emotions?,Mental health interactions
+3170C.mp4,./features/pose_data/3170C.npy,3170,Have you tried any breathing exercises to calm yourself?,Mental health interactions
+3172E.mp4,./features/pose_data/3172E.npy,3172,Have you considered joining a support group?,Mental health interactions
+3174C.mp4,./features/pose_data/3174C.npy,3174,"I'm not able to sleep well, my mind is not at peace.",Mental health interactions
+3178C.mp4,./features/pose_data/3178C.npy,3178,Have you noticed any triggers for your anxiety?,Mental health interactions
+3182E.mp4,./features/pose_data/3182E.npy,3182,My current treatment plan is not working. Can we try another alternative?,Mental health interactions
+3182C.mp4,./features/pose_data/3182C.npy,3182,My current treatment plan is not working. Can we try another alternative?,Mental health interactions
+3188C.mp4,./features/pose_data/3188C.npy,3188,Have you considered setting boundaries to protect your mental health?,Mental health interactions
+3189C.mp4,./features/pose_data/3189C.npy,3189,Do you feel like you’re able to prioritize self-care?,Mental health interactions
+3199C.mp4,./features/pose_data/3199C.npy,3199,Do you feel like you’re able to practice self-compassion?,Mental health interactions
+3204E.mp4,./features/pose_data/3204E.npy,3204,Have you considered seeking couples or family therapy?,Mental health interactions
+3204C.mp4,./features/pose_data/3204C.npy,3204,Have you considered seeking couples or family therapy?,Mental health interactions
+3209E.mp4,./features/pose_data/3209E.npy,3209,Do you feel like you’re able to maintain a healthy social life?,Mental health interactions
+3215C.mp4,./features/pose_data/3215C.npy,3215,Do you feel like you’re able to prioritize tasks effectively?,Mental health interactions
+3223C.mp4,./features/pose_data/3223C.npy,3223,Do you feel like you’re able to manage emotional eating?,Mental health interactions
+3226C.mp4,./features/pose_data/3226C.npy,3226,Have you tried any physical activities to improve your mental health?,Mental health interactions
+3231E.mp4,./features/pose_data/3231E.npy,3231,Do you feel like you’re able to manage body image issues?,Mental health interactions
+3238C.mp4,./features/pose_data/3238C.npy,3238,Have you tried any identity exploration exercises to understand yourself better?,Mental health interactions
+3239C.mp4,./features/pose_data/3239C.npy,3239,Do you feel like you’re able to manage identity crises?,Mental health interactions
+3241E.mp4,./features/pose_data/3241E.npy,3241,Do you feel like you’re able to maintain a healthy sense of purpose?,Mental health interactions
+3245E.mp4,./features/pose_data/3245E.npy,3245,Do you feel like you’re able to maintain a healthy sense of spirituality?,Mental health interactions
+3245C.mp4,./features/pose_data/3245C.npy,3245,Do you feel like you’re able to maintain a healthy sense of spirituality?,Mental health interactions
+3251E.mp4,./features/pose_data/3251E.npy,3251,Do you feel like you’re able to manage feelings of isolation?,Mental health interactions
+3257C.mp4,./features/pose_data/3257C.npy,3257,Do you feel like you’re able to maintain a healthy sense of safety?,Mental health interactions
+3258C.mp4,./features/pose_data/3258C.npy,3258,Have you tried any safety planning exercises to improve your sense of security?,Mental health interactions
+3275E.mp4,./features/pose_data/3275E.npy,3275,Do you feel like you’re able to manage feelings of failure?,Mental health interactions
+3275C.mp4,./features/pose_data/3275C.npy,3275,Do you feel like you’re able to manage feelings of failure?,Mental health interactions
+3276E.mp4,./features/pose_data/3276E.npy,3276,Have you considered seeking help for any perfectionism issues?,Mental health interactions
+3277E.mp4,./features/pose_data/3277E.npy,3277,Do you feel like you’re able to maintain a healthy sense of creativity?,Mental health interactions
+3280C.mp4,./features/pose_data/3280C.npy,3280,Have you considered seeking help for any creative issues?,Mental health interactions
+3282E.mp4,./features/pose_data/3282E.npy,3282,Have you tried any playful activities to improve your mood?,Mental health interactions
+3283C.mp4,./features/pose_data/3283C.npy,3283,Do you feel like you’re able to manage feelings of boredom?,Mental health interactions
+3284C.mp4,./features/pose_data/3284C.npy,3284,Have you considered seeking help for any boredom-related issues?,Mental health interactions
+3290C.mp4,./features/pose_data/3290C.npy,3290,Have you tried any humor-based exercises to improve your mood?,Mental health interactions
+3290E.mp4,./features/pose_data/3290E.npy,3290,Have you tried any humor-based exercises to improve your mood?,Mental health interactions
+3315C.mp4,./features/pose_data/3315C.npy,3315,Wash your hands with soap and water.,Infectious disease and prevention
+3316E.mp4,./features/pose_data/3316E.npy,3316,Cover your mouth when coughing or sneezing.,Infectious disease and prevention
+3323C.mp4,./features/pose_data/3323C.npy,3323,Practice good hygiene to prevent infection.,Infectious disease and prevention
+3324E.mp4,./features/pose_data/3324E.npy,3324,Visit the hospital if you have symptoms of an infectious disease.,Infectious disease and prevention
+3327E.mp4,./features/pose_data/3327E.npy,3327,Do not share personal items like towels or toothbrushes.,Infectious disease and prevention
+3335C.mp4,./features/pose_data/3335C.npy,3335,Eat a balanced diet to strengthen your immune system.,Infectious disease and prevention
+3336E.mp4,./features/pose_data/3336E.npy,3336,Avoid touching your face with unwashed hands.,Infectious disease and prevention
+3336C.mp4,./features/pose_data/3336C.npy,3336,Avoid touching your face with unwashed hands.,Infectious disease and prevention
+3337E.mp4,./features/pose_data/3337E.npy,3337,"If you have a fever, see a doctor immediately.",Infectious disease and prevention
+3340E.mp4,./features/pose_data/3340E.npy,3340,Wash your hands frequently to remove germs.,Infectious disease and prevention
+3340C.mp4,./features/pose_data/3340C.npy,3340,Wash your hands frequently to remove germs.,Infectious disease and prevention
+3345C.mp4,./features/pose_data/3345C.npy,3345,Stay away from crowded places if you are sick.,Infectious disease and prevention
+3350E.mp4,./features/pose_data/3350E.npy,3350,Cook seafood properly to avoid foodborne illnesses.,Infectious disease and prevention
+3354E.mp4,./features/pose_data/3354E.npy,3354,Cover food properly to keep flies away.,Infectious disease and prevention
+3355E.mp4,./features/pose_data/3355E.npy,3355,Do not share razors or needles to avoid infections.,Infectious disease and prevention
+3356C.mp4,./features/pose_data/3356C.npy,3356,Practice safe food handling to prevent stomach infections.,Infectious disease and prevention
+3366E.mp4,./features/pose_data/3366E.npy,3366,Public toilets should be kept clean to prevent disease outbreaks.,Infectious disease and prevention
+3367E.mp4,./features/pose_data/3367E.npy,3367,Proper handwashing takes at least 20 seconds.,Infectious disease and prevention
+3367C.mp4,./features/pose_data/3367C.npy,3367,Proper handwashing takes at least 20 seconds.,Infectious disease and prevention
+3369E.mp4,./features/pose_data/3369E.npy,3369,Wear protective clothing when dealing with infectious patients.,Infectious disease and prevention
+3373C.mp4,./features/pose_data/3373C.npy,3373,"Take your full course of medicine, even if you feel better.",Infectious disease and prevention
+3377C.mp4,./features/pose_data/3377C.npy,3377,Disinfect mobile phones and frequently touched objects regularly.,Infectious disease and prevention
+3377E.mp4,./features/pose_data/3377E.npy,3377,Disinfect mobile phones and frequently touched objects regularly.,Infectious disease and prevention
+3379C.mp4,./features/pose_data/3379C.npy,3379,Good nutrition helps the body fight off infections naturally.,Infectious disease and prevention
+3381E.mp4,./features/pose_data/3381E.npy,3381,Avoid handling food when you have a cold or flu.,Infectious disease and prevention
+3397E.mp4,./features/pose_data/3397E.npy,3397,Sanitize children’s toys regularly to prevent illness.,Infectious disease and prevention
+3400C.mp4,./features/pose_data/3400C.npy,3400,Wear a mask if you have flu symptoms to protect others.,Infectious disease and prevention
+3401C.mp4,./features/pose_data/3401C.npy,3401,Use a handkerchief or tissue when wiping your nose.,Infectious disease and prevention
+3405C.mp4,./features/pose_data/3405C.npy,3405,Keep livestock separate from living areas to prevent zoonotic diseases.,Infectious disease and prevention
+3413E.mp4,./features/pose_data/3413E.npy,3413,Cholera is caused by contaminated water.,Infectious disease and prevention
+3413C.mp4,./features/pose_data/3413C.npy,3413,Cholera is caused by contaminated water.,Infectious disease and prevention
+3416E.mp4,./features/pose_data/3416E.npy,3416,Fever and cough are symptoms of flu.,Infectious disease and prevention
+3420C.mp4,./features/pose_data/3420C.npy,3420,Muscle pain and headache are symptoms of malaria.,Infectious disease and prevention
+3423E.mp4,./features/pose_data/3423E.npy,3423,Wear a face mask to prevent the spread of disease.,Infectious disease and prevention
+3425C.mp4,./features/pose_data/3425C.npy,3425,Avoid touching your face with unwashed hands.,Infectious disease and prevention
+3430E.mp4,./features/pose_data/3430E.npy,3430,Eat healthy food to boost your immune system.,Infectious disease and prevention
+3431E.mp4,./features/pose_data/3431E.npy,3431,Use insect repellent to prevent mosquito bites.,Infectious disease and prevention
+3435E.mp4,./features/pose_data/3435E.npy,3435,Keep your surroundings clean to prevent disease outbreaks.,Infectious disease and prevention
+3460C.mp4,./features/pose_data/3460C.npy,3460,Encourage sick people to visit a hospital for proper treatment.,Infectious disease and prevention
+3461E.mp4,./features/pose_data/3461E.npy,3461,Sleep in a well-ventilated room to reduce the risk of airborne infections.,Infectious disease and prevention
+3464C.mp4,./features/pose_data/3464C.npy,3464,Regularly clean water storage containers to prevent bacteria growth.,Infectious disease and prevention
+3471E.mp4,./features/pose_data/3471E.npy,3471,Drink plenty of water to stay hydrated and help flush out toxins.,Infectious disease and prevention
+3473C.mp4,./features/pose_data/3473C.npy,3473,Cover your wounds with a clean bandage to prevent infections.,Infectious disease and prevention
+3475E.mp4,./features/pose_data/3475E.npy,3475,Practice safe food storage to avoid contamination.,Infectious disease and prevention
+3479C.mp4,./features/pose_data/3479C.npy,3479,Dispose of animal waste properly to prevent infections.,Infectious disease and prevention
+3492E.mp4,./features/pose_data/3492E.npy,3492,Avoid close contact with sick animals.,Infectious disease and prevention
+3495E.mp4,./features/pose_data/3495E.npy,3495,Boil milk before drinking if it is not pasteurized.,Infectious disease and prevention
+3496C.mp4,./features/pose_data/3496C.npy,3496,Use a toilet instead of open defecation to prevent disease outbreaks.,Infectious disease and prevention
+3505A.mp4,./features/pose_data/3505A.npy,3505,Make sure your young one washes their face every morning.,Pediatric interaction
+3506E.mp4,./features/pose_data/3506E.npy,3506,Has your little one had any accidents or falls recently?,Pediatric interaction
+3507C.mp4,./features/pose_data/3507C.npy,3507,"If your boy has trouble concentrating, we should check.",Pediatric interaction
+3507E.mp4,./features/pose_data/3507E.npy,3507,"If your boy has trouble concentrating, we should check.",Pediatric interaction
+3509C.mp4,./features/pose_data/3509C.npy,3509,Does your daughter complain of chest pain?,Pediatric interaction
+3514E.mp4,./features/pose_data/3514E.npy,3514,Make sure your young one wears shoes outside.,Pediatric interaction
+3515A.mp4,./features/pose_data/3515A.npy,3515,Does your daughter have trouble remembering things?,Pediatric interaction
+3515E.mp4,./features/pose_data/3515E.npy,3515,Does your daughter have trouble remembering things?,Pediatric interaction
+3516C.mp4,./features/pose_data/3516C.npy,3516,"If your boy has ear pain, avoid loud noises.",Pediatric interaction
+3516A.mp4,./features/pose_data/3516A.npy,3516,"If your boy has ear pain, avoid loud noises.",Pediatric interaction
+3523C.mp4,./features/pose_data/3523C.npy,3523,Encourage your son to speak clearly.,Pediatric interaction
+3528E.mp4,./features/pose_data/3528E.npy,3528,Your daughter should practice good hygiene.,Pediatric interaction
+3529D.mp4,./features/pose_data/3529D.npy,3529,Tell me if your young one’s behavior has changed.,Pediatric interaction
+3530D.mp4,./features/pose_data/3530D.npy,3530,"If your little one is irritable, check if they are hungry or tired.",Pediatric interaction
+3537E.mp4,./features/pose_data/3537E.npy,3537,Tell me if your little girl has frequent headaches.,Pediatric interaction
+3538E.mp4,./features/pose_data/3538E.npy,3538,Encourage your baby to sleep early.,Pediatric interaction
+3547C.mp4,./features/pose_data/3547C.npy,3547,Does your son have any fears or worries?,Pediatric interaction
+3549E.mp4,./features/pose_data/3549E.npy,3549,Make sure your daughter has time to rest.,Pediatric interaction
+3550D.mp4,./features/pose_data/3550D.npy,3550,"If your baby has a rash, avoid strong soaps.",Pediatric interaction
+3552D.mp4,./features/pose_data/3552D.npy,3552,Encourage your daughter to listen and follow instructions.,Pediatric interaction
+3557C.mp4,./features/pose_data/3557C.npy,3557,"If your little girl has a fever, dress her lightly.",Pediatric interaction
+3562D.mp4,./features/pose_data/3562D.npy,3562,Has your daughter been feeling nervous or anxious?,Pediatric interaction
+3579A.mp4,./features/pose_data/3579A.npy,3579,"If your little one feels cold, give them warm clothing.",Pediatric interaction
+3580D.mp4,./features/pose_data/3580D.npy,3580,Has your young one been falling down often?,Pediatric interaction
+3582D.mp4,./features/pose_data/3582D.npy,3582,Your daughter should chew food well before swallowing.,Pediatric interaction
+3589D.mp4,./features/pose_data/3589D.npy,3589,Does your son wake up feeling tired?,Pediatric interaction
+3592D.mp4,./features/pose_data/3592D.npy,3592,Has your young one been having trouble learning?,Pediatric interaction
+3593C.mp4,./features/pose_data/3593C.npy,3593,Your son should sit properly to avoid back pain.,Pediatric interaction
+3593A.mp4,./features/pose_data/3593A.npy,3593,Your son should sit properly to avoid back pain.,Pediatric interaction
+3598A.mp4,./features/pose_data/3598A.npy,3598,Has your son been feeling lonely?,Pediatric interaction
+3606D.mp4,./features/pose_data/3606D.npy,3606,Encourage your baby to respect others.,Pediatric interaction
+3607C.mp4,./features/pose_data/3607C.npy,3607,Tell me if your son has been daydreaming too much.,Pediatric interaction
+3608C.mp4,./features/pose_data/3608C.npy,3608,Your young one should wash their ears carefully.,Pediatric interaction
+3615D.mp4,./features/pose_data/3615D.npy,3615,Your baby should stretch before playing sports.,Pediatric interaction
+3615A.mp4,./features/pose_data/3615A.npy,3615,Your baby should stretch before playing sports.,Pediatric interaction
+3620C.mp4,./features/pose_data/3620C.npy,3620,Encourage your daughter to be patient.,Pediatric interaction
+3625C.mp4,./features/pose_data/3625C.npy,3625,Your son should wash his feet before bed.,Pediatric interaction
+3628A.mp4,./features/pose_data/3628A.npy,3628,Your young one should have fun every day.,Pediatric interaction
+3650D.mp4,./features/pose_data/3650D.npy,3650,"If your daughter has trouble focusing, reduce distractions.",Pediatric interaction
+3661C.mp4,./features/pose_data/3661C.npy,3661,"If your baby feels nervous, help them breathe slowly.",Pediatric interaction
+3663D.mp4,./features/pose_data/3663D.npy,3663,Your child should always feel safe and loved.,Pediatric interaction
+3663A.mp4,./features/pose_data/3663A.npy,3663,Your child should always feel safe and loved.,Pediatric interaction
+3665C.mp4,./features/pose_data/3665C.npy,3665,Does your baby seem more tired than usual?,Pediatric interaction
+3676C.mp4,./features/pose_data/3676C.npy,3676,Tell me if your daughter has trouble making decisions.,Pediatric interaction
+3677C.mp4,./features/pose_data/3677C.npy,3677,Your little one should avoid playing with sharp objects.,Pediatric interaction
+3677D.mp4,./features/pose_data/3677D.npy,3677,Your little one should avoid playing with sharp objects.,Pediatric interaction
+3680D.mp4,./features/pose_data/3680D.npy,3680,Make sure your daughter gets plenty of rest when sick.,Pediatric interaction
+3685D.mp4,./features/pose_data/3685D.npy,3685,Tell me if your daughter is feeling down or unwell.,Pediatric interaction
+3687D.mp4,./features/pose_data/3687D.npy,3687,Does your son have any concerns about school?,Pediatric interaction
+3693A.mp4,./features/pose_data/3693A.npy,3693,Your young one should get plenty of fresh fruits and vegetables.,Pediatric interaction
+3702C.mp4,./features/pose_data/3702C.npy,3702,"If you notice any changes in your memory, let me know.",Geriatric Interactions
+3702D.mp4,./features/pose_data/3702D.npy,3702,"If you notice any changes in your memory, let me know.",Geriatric Interactions
+3703C.mp4,./features/pose_data/3703C.npy,3703,Move slowly if you feel dizzy or lose balance.,Geriatric Interactions
+3705C.mp4,./features/pose_data/3705C.npy,3705,Tell me if you have trouble sleeping.,Geriatric Interactions
+3707C.mp4,./features/pose_data/3707C.npy,3707,Keep your room well-lit if you have trouble with vision.,Geriatric Interactions
+3710A.mp4,./features/pose_data/3710A.npy,3710,Spending time with loved ones can help with loneliness.,Geriatric Interactions
+3711A.mp4,./features/pose_data/3711A.npy,3711,"If you forget things often, write them down.",Geriatric Interactions
+3712C.mp4,./features/pose_data/3712C.npy,3712,Notice if your mood changes suddenly and let me know.,Geriatric Interactions
+3716C.mp4,./features/pose_data/3716C.npy,3716,Raise your legs if you notice swelling in your feet.,Geriatric Interactions
+3716D.mp4,./features/pose_data/3716D.npy,3716,Raise your legs if you notice swelling in your feet.,Geriatric Interactions
+3717D.mp4,./features/pose_data/3717D.npy,3717,Monitor your blood sugar levels if you have concerns.,Geriatric Interactions
+3720A.mp4,./features/pose_data/3720A.npy,3720,"If you fall, stay calm and check for injuries.",Geriatric Interactions
+3721C.mp4,./features/pose_data/3721C.npy,3721,Take your medications as prescribed.,Geriatric Interactions
+3723C.mp4,./features/pose_data/3723C.npy,3723,Chew food slowly if you have trouble swallowing.,Geriatric Interactions
+3724A.mp4,./features/pose_data/3724A.npy,3724,Make sure your diet includes fiber to help with digestion.,Geriatric Interactions
+3724C.mp4,./features/pose_data/3724C.npy,3724,Make sure your diet includes fiber to help with digestion.,Geriatric Interactions
+3725D.mp4,./features/pose_data/3725D.npy,3725,Moisturize your skin if it feels dry or irritated.,Geriatric Interactions
+3730A.mp4,./features/pose_data/3730A.npy,3730,Practice remembering important things by repeating them.,Geriatric Interactions
+3734C.mp4,./features/pose_data/3734C.npy,3734,"If swallowing is difficult, try softer foods.",Geriatric Interactions
+3734A.mp4,./features/pose_data/3734A.npy,3734,"If swallowing is difficult, try softer foods.",Geriatric Interactions
+3734D.mp4,./features/pose_data/3734D.npy,3734,"If swallowing is difficult, try softer foods.",Geriatric Interactions
+3737A.mp4,./features/pose_data/3737A.npy,3737,Try to stay social by talking to friends or family.,Geriatric Interactions
+3737C.mp4,./features/pose_data/3737C.npy,3737,Try to stay social by talking to friends or family.,Geriatric Interactions
+3737D.mp4,./features/pose_data/3737D.npy,3737,Try to stay social by talking to friends or family.,Geriatric Interactions
+3744D.mp4,./features/pose_data/3744D.npy,3744,Eat small meals throughout the day to help digestion.,Geriatric Interactions
+3748C.mp4,./features/pose_data/3748C.npy,3748,"If you feel overwhelmed, take deep breaths and relax.",Geriatric Interactions
+3749A.mp4,./features/pose_data/3749A.npy,3749,Maintain a daily routine for stability and comfort.,Geriatric Interactions
+3750D.mp4,./features/pose_data/3750D.npy,3750,Your health is important. Take care of yourself every day.,Geriatric Interactions
+3751C.mp4,./features/pose_data/3751C.npy,3751,Keep your body active by stretching daily.,Geriatric Interactions
+3753D.mp4,./features/pose_data/3753D.npy,3753,"If you feel tired often, take short naps during the day.",Geriatric Interactions
+3753C.mp4,./features/pose_data/3753C.npy,3753,"If you feel tired often, take short naps during the day.",Geriatric Interactions
+3756C.mp4,./features/pose_data/3756C.npy,3756,Let me know if you feel dizzy when standing up.,Geriatric Interactions
+3760D.mp4,./features/pose_data/3760D.npy,3760,Try to get fresh air every day.,Geriatric Interactions
+3761D.mp4,./features/pose_data/3761D.npy,3761,"If you have trouble seeing, use brighter lights at home.",Geriatric Interactions
+3761A.mp4,./features/pose_data/3761A.npy,3761,"If you have trouble seeing, use brighter lights at home.",Geriatric Interactions
+3762A.mp4,./features/pose_data/3762A.npy,3762,Wash your hands often to prevent infections.,Geriatric Interactions
+3763D.mp4,./features/pose_data/3763D.npy,3763,Take deep breaths if you feel anxious or stressed.,Geriatric Interactions
+3765D.mp4,./features/pose_data/3765D.npy,3765,Use a calendar to track important dates and appointments.,Geriatric Interactions
+3769A.mp4,./features/pose_data/3769A.npy,3769,Let me know if you have trouble opening jars or bottles.,Geriatric Interactions
+3772A.mp4,./features/pose_data/3772A.npy,3772,Get up slowly from a chair to avoid dizziness.,Geriatric Interactions
+3773A.mp4,./features/pose_data/3773A.npy,3773,"If you feel sad often, talk to someone you trust.",Geriatric Interactions
+3783D.mp4,./features/pose_data/3783D.npy,3783,Drink warm tea to relax before bedtime.,Geriatric Interactions
+3785C.mp4,./features/pose_data/3785C.npy,3785,Ask for help if lifting heavy objects is difficult.,Geriatric Interactions
+3787D.mp4,./features/pose_data/3787D.npy,3787,Use both hands when carrying something heavy.,Geriatric Interactions
+3788D.mp4,./features/pose_data/3788D.npy,3788,Brush your teeth twice a day to keep them healthy.,Geriatric Interactions
+3788C.mp4,./features/pose_data/3788C.npy,3788,Brush your teeth twice a day to keep them healthy.,Geriatric Interactions
+3790A.mp4,./features/pose_data/3790A.npy,3790,Try listening to calm music if you feel stressed.,Geriatric Interactions
+3791D.mp4,./features/pose_data/3791D.npy,3791,"If your joints hurt, apply a warm or cold pack.",Geriatric Interactions
+3794D.mp4,./features/pose_data/3794D.npy,3794,Tell me if you feel more forgetful than usual.,Geriatric Interactions
+3797C.mp4,./features/pose_data/3797C.npy,3797,"If you have pain when moving, avoid sudden movements.",Geriatric Interactions
+3798D.mp4,./features/pose_data/3798D.npy,3798,Drink soup if chewing is difficult.,Geriatric Interactions
+3800C.mp4,./features/pose_data/3800C.npy,3800,Stay active but don’t overwork yourself.,Geriatric Interactions
+3802A.mp4,./features/pose_data/3802A.npy,3802,Floss between your teeth to remove trapped food.,Dental Interactions
+3810C.mp4,./features/pose_data/3810C.npy,3810,Use fluoride toothpaste to strengthen your teeth.,Dental Interactions
+3814A.mp4,./features/pose_data/3814A.npy,3814,Use a soft-bristled toothbrush to avoid gum irritation.,Dental Interactions
+3815A.mp4,./features/pose_data/3815A.npy,3815,Drink plenty of water to keep your mouth hydrated.,Dental Interactions
+3819C.mp4,./features/pose_data/3819C.npy,3819,"If your gums bleed, it could be a sign of gum disease.",Dental Interactions
+3823C.mp4,./features/pose_data/3823C.npy,3823,Don't skip meals to prevent plaque buildup.,Dental Interactions
+3825C.mp4,./features/pose_data/3825C.npy,3825,Wear braces if your dentist recommends them.,Dental Interactions
+3827C.mp4,./features/pose_data/3827C.npy,3827,"If you have bad breath, try brushing your tongue.",Dental Interactions
+3829C.mp4,./features/pose_data/3829C.npy,3829,Rinse with water after eating if you can't brush.,Dental Interactions
+3830A.mp4,./features/pose_data/3830A.npy,3830,"If you have sensitive teeth, use toothpaste for sensitive teeth.",Dental Interactions
+3832C.mp4,./features/pose_data/3832C.npy,3832,Take care of your gums as well as your teeth.,Dental Interactions
+3832A.mp4,./features/pose_data/3832A.npy,3832,Take care of your gums as well as your teeth.,Dental Interactions
+3833A.mp4,./features/pose_data/3833A.npy,3833,"If a tooth feels loose, see a dentist right away.",Dental Interactions
+3835C.mp4,./features/pose_data/3835C.npy,3835,Chewing sugar-free gum can stimulate saliva production.,Dental Interactions
+3836A.mp4,./features/pose_data/3836A.npy,3836,"If you have a dental emergency, contact your dentist.",Dental Interactions
+3837A.mp4,./features/pose_data/3837A.npy,3837,Make sure your dentures fit properly to avoid irritation.,Dental Interactions
+3838C.mp4,./features/pose_data/3838C.npy,3838,Avoid biting hard foods if you have sensitive teeth.,Dental Interactions
+3839C.mp4,./features/pose_data/3839C.npy,3839,"If you have dry mouth, sip water throughout the day.",Dental Interactions
+3839A.mp4,./features/pose_data/3839A.npy,3839,"If you have dry mouth, sip water throughout the day.",Dental Interactions
+3840C.mp4,./features/pose_data/3840C.npy,3840,Use fluoride treatment if your dentist recommends it.,Dental Interactions
+3842A.mp4,./features/pose_data/3842A.npy,3842,Take extra care of your teeth during pregnancy.,Dental Interactions
+3848A.mp4,./features/pose_data/3848A.npy,3848,Use a dental pick if you can't reach food between your teeth.,Dental Interactions
+3851C.mp4,./features/pose_data/3851C.npy,3851,Do you have any pain when chewing food?,Dental Interactions
+3852C.mp4,./features/pose_data/3852C.npy,3852,Are your gums swollen or bleeding when you brush?,Dental Interactions
+3853C.mp4,./features/pose_data/3853C.npy,3853,Have you noticed any cavities or spots on your teeth?,Dental Interactions
+3854A.mp4,./features/pose_data/3854A.npy,3854,Do you experience sensitivity to hot or cold foods?,Dental Interactions
+3854C.mp4,./features/pose_data/3854C.npy,3854,Do you experience sensitivity to hot or cold foods?,Dental Interactions
+3856C.mp4,./features/pose_data/3856C.npy,3856,Do you have any trouble with your dentures or braces?,Dental Interactions
+3856A.mp4,./features/pose_data/3856A.npy,3856,Do you have any trouble with your dentures or braces?,Dental Interactions
+3860A.mp4,./features/pose_data/3860A.npy,3860,Are your teeth feeling loose or wobbly?,Dental Interactions
+3861A.mp4,./features/pose_data/3861A.npy,3861,Do you notice any changes in your bite or alignment?,Dental Interactions
+3868C.mp4,./features/pose_data/3868C.npy,3868,Have you been avoiding brushing because of tooth pain?,Dental Interactions
+3872C.mp4,./features/pose_data/3872C.npy,3872,Have you had any recent dental work done?,Dental Interactions
+3872A.mp4,./features/pose_data/3872A.npy,3872,Have you had any recent dental work done?,Dental Interactions
+3874A.mp4,./features/pose_data/3874A.npy,3874,Do you follow a daily dental care routine?,Dental Interactions
+3874C.mp4,./features/pose_data/3874C.npy,3874,Do you follow a daily dental care routine?,Dental Interactions
+3875A.mp4,./features/pose_data/3875A.npy,3875,Do you use mouthwash regularly?,Dental Interactions
+3878C.mp4,./features/pose_data/3878C.npy,3878,Do you check your gums for infection?,Dental Interactions
+3879C.mp4,./features/pose_data/3879C.npy,3879,Do you use a soft-bristled toothbrush?,Dental Interactions
+3881A.mp4,./features/pose_data/3881A.npy,3881,Have you noticed a change in the color of your tongue?,Dental Interactions
+3881C.mp4,./features/pose_data/3881C.npy,3881,Have you noticed a change in the color of your tongue?,Dental Interactions
+3883C.mp4,./features/pose_data/3883C.npy,3883,Do you feel tooth pain with cold liquids?,Dental Interactions
+3884C.mp4,./features/pose_data/3884C.npy,3884,Do you avoid dentist visits due to fear?,Dental Interactions
+3886A.mp4,./features/pose_data/3886A.npy,3886,Does your toothbrush fit comfortably in your mouth?,Dental Interactions
+3890A.mp4,./features/pose_data/3890A.npy,3890,Do you experience pain in your jaw or face?,Dental Interactions
+3890C.mp4,./features/pose_data/3890C.npy,3890,Do you experience pain in your jaw or face?,Dental Interactions
+3891C.mp4,./features/pose_data/3891C.npy,3891,Are your wisdom teeth causing any issues?,Dental Interactions
+3894A.mp4,./features/pose_data/3894A.npy,3894,Do you feel pain while eating sticky foods?,Dental Interactions
+3897C.mp4,./features/pose_data/3897C.npy,3897,Do you avoid certain foods to protect your teeth?,Dental Interactions
+3898C.mp4,./features/pose_data/3898C.npy,3898,Do you have issues with crowns or fillings?,Dental Interactions
+3898A.mp4,./features/pose_data/3898A.npy,3898,Do you have issues with crowns or fillings?,Dental Interactions
+3901A.mp4,./features/pose_data/3901A.npy,3901,What do you usually eat in a day?,Nutrition and Diet
+3904A.mp4,./features/pose_data/3904A.npy,3904,Do you drink enough water each day?,Nutrition and Diet
+3905C.mp4,./features/pose_data/3905C.npy,3905,Are there any foods that make you feel uncomfortable?,Nutrition and Diet
+3906A.mp4,./features/pose_data/3906A.npy,3906,Do you take any vitamins or supplements?,Nutrition and Diet
+3907A.mp4,./features/pose_data/3907A.npy,3907,How often do you eat fast food?,Nutrition and Diet
+3907C.mp4,./features/pose_data/3907C.npy,3907,How often do you eat fast food?,Nutrition and Diet
+3909A.mp4,./features/pose_data/3909A.npy,3909,Are you trying to lose or gain weight?,Nutrition and Diet
+3909C.mp4,./features/pose_data/3909C.npy,3909,Are you trying to lose or gain weight?,Nutrition and Diet
+3910A.mp4,./features/pose_data/3910A.npy,3910,Do you watch how much food you eat?,Nutrition and Diet
+3911A.mp4,./features/pose_data/3911A.npy,3911,Do you eat sweets often?,Nutrition and Diet
+3912A.mp4,./features/pose_data/3912A.npy,3912,Do you eat breakfast every day?,Nutrition and Diet
+3912C.mp4,./features/pose_data/3912C.npy,3912,Do you eat breakfast every day?,Nutrition and Diet
+3915A.mp4,./features/pose_data/3915A.npy,3915,"How often do you eat dairy foods, like milk or cheese?",Nutrition and Diet
+3916A.mp4,./features/pose_data/3916A.npy,3916,Do you eat whole grains or white bread?,Nutrition and Diet
+3916C.mp4,./features/pose_data/3916C.npy,3916,Do you eat whole grains or white bread?,Nutrition and Diet
+3917C.mp4,./features/pose_data/3917C.npy,3917,Do you feel stomach problems after eating?,Nutrition and Diet
+3917A.mp4,./features/pose_data/3917A.npy,3917,Do you feel stomach problems after eating?,Nutrition and Diet
+3918A.mp4,./features/pose_data/3918A.npy,3918,"Do you eat enough foods like fruits, vegetables, or beans?",Nutrition and Diet
+3918C.mp4,./features/pose_data/3918C.npy,3918,"Do you eat enough foods like fruits, vegetables, or beans?",Nutrition and Diet
+3919C.mp4,./features/pose_data/3919C.npy,3919,How often do you eat meat or processed meats?,Nutrition and Diet
+3920A.mp4,./features/pose_data/3920A.npy,3920,"Do you eat healthy fats, like nuts or avocados?",Nutrition and Diet
+3921A.mp4,./features/pose_data/3921A.npy,3921,Have you felt more tired or energetic after eating?,Nutrition and Diet
+3922C.mp4,./features/pose_data/3922C.npy,3922,Do you eat enough green vegetables?,Nutrition and Diet
+3923C.mp4,./features/pose_data/3923C.npy,3923,How often do you eat fish?,Nutrition and Diet
+3924A.mp4,./features/pose_data/3924A.npy,3924,Do you avoid salty foods?,Nutrition and Diet
+3925C.mp4,./features/pose_data/3925C.npy,3925,Do you have stomach problems like bloating after eating?,Nutrition and Diet
+3926C.mp4,./features/pose_data/3926C.npy,3926,"Do you eat foods with iron, like beans or leafy greens?",Nutrition and Diet
+3927C.mp4,./features/pose_data/3927C.npy,3927,How often do you eat out or order food?,Nutrition and Diet
+3927A.mp4,./features/pose_data/3927A.npy,3927,How often do you eat out or order food?,Nutrition and Diet
+3928A.mp4,./features/pose_data/3928A.npy,3928,Do you cook most of your meals?,Nutrition and Diet
+3931C.mp4,./features/pose_data/3931C.npy,3931,How often do you drink coffee or tea?,Nutrition and Diet
+3931A.mp4,./features/pose_data/3931A.npy,3931,How often do you drink coffee or tea?,Nutrition and Diet
+3932C.mp4,./features/pose_data/3932C.npy,3932,"Do you eat foods with potassium, like bananas?",Nutrition and Diet
+3934C.mp4,./features/pose_data/3934C.npy,3934,Do you eat fried foods often?,Nutrition and Diet
+3935A.mp4,./features/pose_data/3935A.npy,3935,Do you eat foods like fish that are good for your heart?,Nutrition and Diet
+3937C.mp4,./features/pose_data/3937C.npy,3937,"Do you eat foods with zinc, like nuts or seeds?",Nutrition and Diet
+3938A.mp4,./features/pose_data/3938A.npy,3938,How often do you drink alcohol?,Nutrition and Diet
+3939A.mp4,./features/pose_data/3939A.npy,3939,"Do you eat foods with magnesium, like dark chocolate?",Nutrition and Diet
+3940C.mp4,./features/pose_data/3940C.npy,3940,Do you feel like eating certain foods often?,Nutrition and Diet
+3941A.mp4,./features/pose_data/3941A.npy,3941,You should try to eat a balanced diet every day.,Nutrition and Diet
+3941C.mp4,./features/pose_data/3941C.npy,3941,You should try to eat a balanced diet every day.,Nutrition and Diet
+3943C.mp4,./features/pose_data/3943C.npy,3943,Eating vegetables helps your body stay healthy.,Nutrition and Diet
+3944A.mp4,./features/pose_data/3944A.npy,3944,Too much junk food is not good for your health.,Nutrition and Diet
+3945C.mp4,./features/pose_data/3945C.npy,3945,Eating enough protein is important for your body.,Nutrition and Diet
+3946C.mp4,./features/pose_data/3946C.npy,3946,Having a good breakfast helps start your day right.,Nutrition and Diet
+3946A.mp4,./features/pose_data/3946A.npy,3946,Having a good breakfast helps start your day right.,Nutrition and Diet
+3947C.mp4,./features/pose_data/3947C.npy,3947,Eating healthy fats helps your heart.,Nutrition and Diet
+3947A.mp4,./features/pose_data/3947A.npy,3947,Eating healthy fats helps your heart.,Nutrition and Diet
+3948A.mp4,./features/pose_data/3948A.npy,3948,"It’s important to eat foods that help your bones, like milk.",Nutrition and Diet
+3951A.mp4,./features/pose_data/3951A.npy,3951,You should check the vaccinations needed for your destination.,Travel Medicine
+3952A.mp4,./features/pose_data/3952A.npy,3952,Are you planning to travel soon?,Travel Medicine
+3953C.mp4,./features/pose_data/3953C.npy,3953,It’s important to pack a health kit before your trip.,Travel Medicine
+3954C.mp4,./features/pose_data/3954C.npy,3954,Do you have any concerns about food or water safety at your destination?,Travel Medicine
+3955C.mp4,./features/pose_data/3955C.npy,3955,Make sure you take enough prescription medications with you.,Travel Medicine
+3955A.mp4,./features/pose_data/3955A.npy,3955,Make sure you take enough prescription medications with you.,Travel Medicine
+3956A.mp4,./features/pose_data/3956A.npy,3956,Do you know the emergency contact numbers at your destination?,Travel Medicine
+3959A.mp4,./features/pose_data/3959A.npy,3959,It's good to check if your travel insurance covers medical emergencies.,Travel Medicine
+3960C.mp4,./features/pose_data/3960C.npy,3960,Have you packed insect repellent if you're going to an area with mosquitoes?,Travel Medicine
+3961A.mp4,./features/pose_data/3961A.npy,3961,Be sure to research local hospitals or clinics in case of emergency.,Travel Medicine
+3963C.mp4,./features/pose_data/3963C.npy,3963,"If you have any chronic conditions, make sure they won’t affect your travel.",Travel Medicine
+3964A.mp4,./features/pose_data/3964A.npy,3964,Have you packed any medications for common travel illnesses?,Travel Medicine
+3967A.mp4,./features/pose_data/3967A.npy,3967,It’s good to bring hand sanitizer with you.,Travel Medicine
+3968A.mp4,./features/pose_data/3968A.npy,3968,Do you have any concerns about jet lag during your travels?,Travel Medicine
+3970A.mp4,./features/pose_data/3970A.npy,3970,"If you’re pregnant, there may be special travel precautions to take.",Travel Medicine
+3971C.mp4,./features/pose_data/3971C.npy,3971,You may need to adjust your schedule to avoid travel stress.,Travel Medicine
+3972A.mp4,./features/pose_data/3972A.npy,3972,Have you researched any potential health risks like altitude sickness?,Travel Medicine
+3972C.mp4,./features/pose_data/3972C.npy,3972,Have you researched any potential health risks like altitude sickness?,Travel Medicine
+3973C.mp4,./features/pose_data/3973C.npy,3973,Ensure you have medications for pain or fever in case of emergency.,Travel Medicine
+3973A.mp4,./features/pose_data/3973A.npy,3973,Ensure you have medications for pain or fever in case of emergency.,Travel Medicine
+3974C.mp4,./features/pose_data/3974C.npy,3974,Packing a first aid kit is always a good idea for your trip.,Travel Medicine
+3975C.mp4,./features/pose_data/3975C.npy,3975,"If you're traveling during flu season, take extra precautions.",Travel Medicine
+3976C.mp4,./features/pose_data/3976C.npy,3976,Make sure you know how to manage your medical conditions while traveling.,Travel Medicine
+3977C.mp4,./features/pose_data/3977C.npy,3977,"If you're traveling with a disability, you may need special accommodations.",Travel Medicine
+3977A.mp4,./features/pose_data/3977A.npy,3977,"If you're traveling with a disability, you may need special accommodations.",Travel Medicine
+3979A.mp4,./features/pose_data/3979A.npy,3979,It’s good to plan for any possible issues with digestion or allergies.,Travel Medicine
+3979C.mp4,./features/pose_data/3979C.npy,3979,It’s good to plan for any possible issues with digestion or allergies.,Travel Medicine
+3981C.mp4,./features/pose_data/3981C.npy,3981,Make sure to pack any necessary medical equipment for your trip.,Travel Medicine
+3982C.mp4,./features/pose_data/3982C.npy,3982,Have you considered getting vaccinations before your trip?,Travel Medicine
+3983C.mp4,./features/pose_data/3983C.npy,3983,"It’s important to stay hydrated, especially when traveling.",Travel Medicine
+3983A.mp4,./features/pose_data/3983A.npy,3983,"It’s important to stay hydrated, especially when traveling.",Travel Medicine
+3984C.mp4,./features/pose_data/3984C.npy,3984,"If you’re traveling to a remote area, be aware of limited medical facilities.",Travel Medicine
+3984A.mp4,./features/pose_data/3984A.npy,3984,"If you’re traveling to a remote area, be aware of limited medical facilities.",Travel Medicine
+3986C.mp4,./features/pose_data/3986C.npy,3986,Make sure you know how to access healthcare in your destination country.,Travel Medicine
+3987A.mp4,./features/pose_data/3987A.npy,3987,Travel insurance that covers medical emergencies can give you peace of mind.,Travel Medicine
+3987C.mp4,./features/pose_data/3987C.npy,3987,Travel insurance that covers medical emergencies can give you peace of mind.,Travel Medicine
+3988C.mp4,./features/pose_data/3988C.npy,3988,Be mindful of time zone changes and how they may affect your sleep.,Travel Medicine
+3990C.mp4,./features/pose_data/3990C.npy,3990,You should take precautions to prevent sunburn when traveling to hot climates.,Travel Medicine
+3990A.mp4,./features/pose_data/3990A.npy,3990,You should take precautions to prevent sunburn when traveling to hot climates.,Travel Medicine
+3992C.mp4,./features/pose_data/3992C.npy,3992,Be sure to inform your travel companions about any health concerns you may have.,Travel Medicine
+3992A.mp4,./features/pose_data/3992A.npy,3992,Be sure to inform your travel companions about any health concerns you may have.,Travel Medicine
+3995C.mp4,./features/pose_data/3995C.npy,3995,Ensure you have all needed vaccinations before departing.,Travel Medicine
+3997C.mp4,./features/pose_data/3997C.npy,3997,"You might want to consult with your doctor before traveling, especially if you're pregnant.",Travel Medicine
+3999C.mp4,./features/pose_data/3999C.npy,3999,It’s a good idea to bring a travel pillow to make your journey more comfortable.,Travel Medicine
+4000A.mp4,./features/pose_data/4000A.npy,4000,"If you're prone to motion sickness, bring medication or remedies with you.",Travel Medicine
+4015C.mp4,./features/pose_data/4015C.npy,4015,This treatment will help reduce acne scarring.,Dermatology and skin conditions
+4020A.mp4,./features/pose_data/4020A.npy,4020,This steroid cream should be used sparingly.,Dermatology and skin conditions
+4025A.mp4,./features/pose_data/4025A.npy,4025,We need to monitor any unusual changes in your moles.,Dermatology and skin conditions
+86C.mp4,./features/pose_data/86C.npy,86,Can I get a copy of my ECG results?,General hospital interactions
+113C.mp4,./features/pose_data/113C.npy,113,A nurse will attend to you shortly.,General hospital interactions
+113D.mp4,./features/pose_data/113D.npy,113,A nurse will attend to you shortly.,General hospital interactions
+121A.mp4,./features/pose_data/121A.npy,121,Is there a patient massage therapy service?,General hospital interactions
+121C.mp4,./features/pose_data/121C.npy,121,Is there a patient massage therapy service?,General hospital interactions
+123A.mp4,./features/pose_data/123A.npy,123,Can I see your NHIS card?,General hospital interactions
+146D.mp4,./features/pose_data/146D.npy,146,He was shot by accident,General hospital interactions
+160A.mp4,./features/pose_data/160A.npy,160,I’m having trouble breathing.,General hospital interactions
+176D.mp4,./features/pose_data/176D.npy,176,I am hungry.,General hospital interactions
+194D.mp4,./features/pose_data/194D.npy,194,Is there a nutritionist I can speak to?,General hospital interactions
+197D.mp4,./features/pose_data/197D.npy,197,Go upstairs,General hospital interactions
+215D.mp4,./features/pose_data/215D.npy,215,Let me check your vital signs.,Doctor-Patient interactions
+238C.mp4,./features/pose_data/238C.npy,238,How often do you feel this way?,Doctor-Patient interactions
+244C.mp4,./features/pose_data/244C.npy,244,Are you comfortable right now?,Doctor-Patient interactions
+259C.mp4,./features/pose_data/259C.npy,259,Do you have any trouble with your hearing?,Doctor-Patient interactions
+273C.mp4,./features/pose_data/273C.npy,273,Do you have any trouble with your breathing?,Doctor-Patient interactions
+286A.mp4,./features/pose_data/286A.npy,286,Have you been experiencing any swelling?,Doctor-Patient interactions
+294C.mp4,./features/pose_data/294C.npy,294,Have you noticed any changes in your hair?,Doctor-Patient interactions
+316A.mp4,./features/pose_data/316A.npy,316,Point the exact location where you feel the pain.,Doctor-Patient interactions
+383A.mp4,./features/pose_data/383A.npy,383,You need a blood test.,Doctor-Patient interactions
+403D.mp4,./features/pose_data/403D.npy,403,We advise using this pomade.,Dermatology and skin conditions
+415D.mp4,./features/pose_data/415D.npy,415,Your skin appears to be reacting to a certain product.,Dermatology and skin conditions
+422C.mp4,./features/pose_data/422C.npy,422,It’s important to drink plenty of water for skin hydration.,Dermatology and skin conditions
+436A.mp4,./features/pose_data/436A.npy,436,Your skin test results will be available in a few days.,Dermatology and skin conditions
+454A.mp4,./features/pose_data/454A.npy,454,We recommend a vitamin C serum for skin brightening.,Dermatology and skin conditions
+510B.mp4,./features/pose_data/510B.npy,510,Do you have a history of mental health issues?,Medical history
+510A.mp4,./features/pose_data/510A.npy,510,Do you have a history of mental health issues?,Medical history
+612A.mp4,./features/pose_data/612A.npy,612,Does she get nosebleeds?,Medical history
+650B.mp4,./features/pose_data/650B.npy,650,Headaches are triggered by bright lights.,Medical history
+661B.mp4,./features/pose_data/661B.npy,661,Have you ever had an elbow surgery?,Medical history
+670A.mp4,./features/pose_data/670A.npy,670,Kidney stones caused frequent urination.,Medical history
+704B.mp4,./features/pose_data/704B.npy,704,I recommend you take this medication twice a day.,Treatment and diagnosis
+704A.mp4,./features/pose_data/704A.npy,704,I recommend you take this medication twice a day.,Treatment and diagnosis
+719B.mp4,./features/pose_data/719B.npy,719,The treatment will begin after your surgery.,Treatment and diagnosis
+747A.mp4,./features/pose_data/747A.npy,747,The doctor will monitor your heart rate throughout the treatment.,Treatment and diagnosis
+759B.mp4,./features/pose_data/759B.npy,759,You will need to take this medication on an empty stomach.,Treatment and diagnosis
+759A.mp4,./features/pose_data/759A.npy,759,You will need to take this medication on an empty stomach.,Treatment and diagnosis
+761A.mp4,./features/pose_data/761A.npy,761,You will need to avoid alcohol while taking this medication.,Treatment and diagnosis
+796B.mp4,./features/pose_data/796B.npy,796,Take this medicine before sleeping.,Treatment and diagnosis
+800B.mp4,./features/pose_data/800B.npy,800,Avoid heavy exercise for now.,Treatment and diagnosis
+822A.mp4,./features/pose_data/822A.npy,822,Avoid too much canned food.,Treatment and diagnosis
+843A.mp4,./features/pose_data/843A.npy,843,Take this medicine with a light breakfast.,Treatment and diagnosis
+851B.mp4,./features/pose_data/851B.npy,851,Avoid too much sugary cereal.,Treatment and diagnosis
+870A.mp4,./features/pose_data/870A.npy,870,Avoid touching your eyes with dirty hands.,Treatment and diagnosis
+886B.mp4,./features/pose_data/886B.npy,886,Use a gentle lotion to moisturize your skin.,Treatment and diagnosis
+904B.mp4,./features/pose_data/904B.npy,904,I see black spots floating in my vision.,Ophthalmology & Vision Care
+918B.mp4,./features/pose_data/918B.npy,918,Do you spend hours on phones or computers?,Ophthalmology & Vision Care
+926A.mp4,./features/pose_data/926A.npy,926,I’ll put drops in your eyes to numb them.,Ophthalmology & Vision Care
+941A.mp4,./features/pose_data/941A.npy,941,Use these drops twice a day for one week.,Ophthalmology & Vision Care
+949A.mp4,./features/pose_data/949A.npy,949,Use a clean cloth to wipe your eyes daily.,Ophthalmology & Vision Care
+962A.mp4,./features/pose_data/962A.npy,962,Call the clinic if the drops cause irritation.,Ophthalmology & Vision Care
+985A.mp4,./features/pose_data/985A.npy,985,Does your job involve staring at screens all day?,Ophthalmology & Vision Care
+994A.mp4,./features/pose_data/994A.npy,994,This test will check how well you see colors.,Ophthalmology & Vision Care
+1000B.mp4,./features/pose_data/1000B.npy,1000,This light will feel bright but won’t harm you.,Ophthalmology & Vision Care
+1046E.mp4,./features/pose_data/1046E.npy,1046,This prescription is for anti-inflammatory medication.,Prescriptions
+1069B.mp4,./features/pose_data/1069B.npy,1069,A laxative has been prescribed for constipation.,Prescriptions
+1089B.mp4,./features/pose_data/1089B.npy,1089,Take 2 teaspoons (10ml) every 6 hours. Do not mix with alcohol.,Prescriptions
+1160B.mp4,./features/pose_data/1160B.npy,1160,"Take this on an empty stomach, at least one hour before meal.",Prescriptions
+1192D.mp4,./features/pose_data/1192D.npy,1192,"Store this in a cool place, away from direct sunlight.",Prescriptions
+1204E.mp4,./features/pose_data/1204E.npy,1204,The patient is experiencing chest pain; we need to act quickly.,Medical emergencies
+1223D.mp4,./features/pose_data/1223D.npy,1223,The patient is vomiting blood; prepare for immediate intervention.,Medical emergencies
+1230E.mp4,./features/pose_data/1230E.npy,1230,Perform CPR if there is no pulse.,Medical emergencies
+1271E.mp4,./features/pose_data/1271E.npy,1271,Use an ice pack to reduce swelling.,Medical emergencies
+1274E.mp4,./features/pose_data/1274E.npy,1274,Keep the wound clean and covered.,Medical emergencies
+1276E.mp4,./features/pose_data/1276E.npy,1276,Help is on the way.,Medical emergencies
+1305B.mp4,./features/pose_data/1305B.npy,1305,Press on your chest if you feel tightness.,Medical emergencies
+1322D.mp4,./features/pose_data/1322D.npy,1322,Tap your chest if it is hard to breathe.,Medical emergencies
+1367D.mp4,./features/pose_data/1367D.npy,1367,"If you cannot feel your legs, try wiggling your toes.",Medical emergencies
+1382E.mp4,./features/pose_data/1382E.npy,1382,Are you too hot or too cold?,Medical emergencies
+1423D.mp4,./features/pose_data/1423D.npy,1423,Try gargling with warm salt water to ease throat irritation.,"ENT (Ear, Nose, and Throat) Interactions"
+1426B.mp4,./features/pose_data/1426B.npy,1426,You should avoid dairy if you have excessive mucus buildup.,"ENT (Ear, Nose, and Throat) Interactions"
+1431D.mp4,./features/pose_data/1431D.npy,1431,Do you experience a sensation of fullness in your ears?,"ENT (Ear, Nose, and Throat) Interactions"
+1431E.mp4,./features/pose_data/1431E.npy,1431,Do you experience a sensation of fullness in your ears?,"ENT (Ear, Nose, and Throat) Interactions"
+1433E.mp4,./features/pose_data/1433E.npy,1433,This throat lozenge will help soothe your sore throat.,"ENT (Ear, Nose, and Throat) Interactions"
+1451D.mp4,./features/pose_data/1451D.npy,1451,Do you feel any clicking or popping sounds in your ears?,"ENT (Ear, Nose, and Throat) Interactions"
+1451E.mp4,./features/pose_data/1451E.npy,1451,Do you feel any clicking or popping sounds in your ears?,"ENT (Ear, Nose, and Throat) Interactions"
+1470D.mp4,./features/pose_data/1470D.npy,1470,We’ll perform a nasal endoscopy for a better view of your sinuses.,"ENT (Ear, Nose, and Throat) Interactions"
+1588E.mp4,./features/pose_data/1588E.npy,1588,Is this medication safe for someone with a history of anemia?,Pharmacy interactions
+1594E.mp4,./features/pose_data/1594E.npy,1594,Do not take this medicine with milk.,Pharmacy interactions
+1594A.mp4,./features/pose_data/1594A.npy,1594,Do not take this medicine with milk.,Pharmacy interactions
+1598E.mp4,./features/pose_data/1598E.npy,1598,This medicine may cause sweating,Pharmacy interactions
+1672A.mp4,./features/pose_data/1672A.npy,1672,Take this pill with a light snack if it upsets your stomach.,Pharmacy interactions
+1678A.mp4,./features/pose_data/1678A.npy,1678,Do not take this medicine within two hours of drinking coffee.,Pharmacy interactions
+1772A.mp4,./features/pose_data/1772A.npy,1772,Please let me know if you feel any pain while walking.,Nursing/Patient care
+1782C.mp4,./features/pose_data/1782C.npy,1782,You need to avoid repetitive motions during your recovery.,Nursing/Patient care
+1818A.mp4,./features/pose_data/1818A.npy,1818,You need to avoid sudden movements during your recovery.,Nursing/Patient care
+1829A.mp4,./features/pose_data/1829A.npy,1829,I'll help you with your hand and finger exercises to improve dexterity.,Nursing/Patient care
+1864A.mp4,./features/pose_data/1864A.npy,1864,Please let me know if you feel any pain while moving.,Nursing/Patient care
+1907C.mp4,./features/pose_data/1907C.npy,1907,Do you experience stiffness in the morning?,Orthopedic & Physical Therapy
+1923C.mp4,./features/pose_data/1923C.npy,1923,Apply ice packs to reduce swelling and pain,Orthopedic & Physical Therapy
+1926E.mp4,./features/pose_data/1926E.npy,1926,Your recovery may take a few months.,Orthopedic & Physical Therapy
+1929E.mp4,./features/pose_data/1929E.npy,1929,Sit with good posture to prevent back pain.,Orthopedic & Physical Therapy
+1929C.mp4,./features/pose_data/1929C.npy,1929,Sit with good posture to prevent back pain.,Orthopedic & Physical Therapy
+1929A.mp4,./features/pose_data/1929A.npy,1929,Sit with good posture to prevent back pain.,Orthopedic & Physical Therapy
+1934A.mp4,./features/pose_data/1934A.npy,1934,This wrist brace will help stabilize your joint.,Orthopedic & Physical Therapy
+1955A.mp4,./features/pose_data/1955A.npy,1955,Your hip pain may be related to your posture.,Orthopedic & Physical Therapy
+1970E.mp4,./features/pose_data/1970E.npy,1970,This stretching routine will help reduce stiffness.,Orthopedic & Physical Therapy
+1999A.mp4,./features/pose_data/1999A.npy,1999,Do gentle shoulder rolls to ease tension,Orthopedic & Physical Therapy
+2001E.mp4,./features/pose_data/2001E.npy,2001,Can I help with your billing questions?,Admin and billing
+2005E.mp4,./features/pose_data/2005E.npy,2005,"We accept cash, mobile money, or credit cards.",Admin and billing
+2014E.mp4,./features/pose_data/2014E.npy,2014,Please update your phone number if it has changed.,Admin and billing
+2014B.mp4,./features/pose_data/2014B.npy,2014,Please update your phone number if it has changed.,Admin and billing
+2035B.mp4,./features/pose_data/2035B.npy,2035,Confirm appointment details before paying.,Admin and billing
+2036B.mp4,./features/pose_data/2036B.npy,2036,Payment must be confirmed before treatment.,Admin and billing
+2106E.mp4,./features/pose_data/2106E.npy,2106,Discounts for early payment.,Admin and billing
+2195E.mp4,./features/pose_data/2195E.npy,2195,Medical procedures have a coverage limit.,Admin and billing
+2220E.mp4,./features/pose_data/2220E.npy,2220,Is harmattan dust making it hard to breathe?,Common symptons
+2234E.mp4,./features/pose_data/2234E.npy,2234,"Do you have malaria symptoms (fever, chills, sweats)?",Common symptons
+2234B.mp4,./features/pose_data/2234B.npy,2234,"Do you have malaria symptoms (fever, chills, sweats)?",Common symptons
+2317E.mp4,./features/pose_data/2317E.npy,2317,Boil water before drinking to prevent stomach illnesses.,Common symptons
+2319B.mp4,./features/pose_data/2319B.npy,2319,Return to the clinic in 10 days for a checkup.,Common symptons
+2323E.mp4,./features/pose_data/2323E.npy,2323,Stomach worms are common—take deworming tablets every six months.,Common symptons
+2350B.mp4,./features/pose_data/2350B.npy,2350,Apply antifungal cream to the ringworm on your child’s scalp.,Common symptons
+2358E.mp4,./features/pose_data/2358E.npy,2358,Wrap the knee with a cloth for support during farming.,Common symptons
+2367E.mp4,./features/pose_data/2367E.npy,2367,Did you eat fufu or rice with unclean hands?,Common symptons
+2390E.mp4,./features/pose_data/2390E.npy,2390,Your rash is from dirty laundry—wash with soap.,Common symptons
+2415E.mp4,./features/pose_data/2415E.npy,2415,Drink plenty of water to support proper circulation.,Cardiovascular health
+2415B.mp4,./features/pose_data/2415B.npy,2415,Drink plenty of water to support proper circulation.,Cardiovascular health
+2417B.mp4,./features/pose_data/2417B.npy,2417,Your cholesterol levels should be within a healthy range.,Cardiovascular health
+2432B.mp4,./features/pose_data/2432B.npy,2432,Your heart rate should be steady and strong.,Cardiovascular health
+2434B.mp4,./features/pose_data/2434B.npy,2434,Have you noticed any pain radiating to your left arm?,Cardiovascular health
+2437E.mp4,./features/pose_data/2437E.npy,2437,Excessive caffeine can sometimes trigger heart palpitations.,Cardiovascular health
+2437B.mp4,./features/pose_data/2437B.npy,2437,Excessive caffeine can sometimes trigger heart palpitations.,Cardiovascular health
+2441E.mp4,./features/pose_data/2441E.npy,2441,A heart attack occurs when blood flow to the heart is blocked.,Cardiovascular health
+2444E.mp4,./features/pose_data/2444E.npy,2444,Do you wake up gasping for air at night?,Cardiovascular health
+2445B.mp4,./features/pose_data/2445B.npy,2445,We’ll measure your pulse rate to check for abnormalities.,Cardiovascular health
+2461B.mp4,./features/pose_data/2461B.npy,2461,Your blood circulation affects every organ in your body.,Cardiovascular health
+2489E.mp4,./features/pose_data/2489E.npy,2489,We need to ensure your arteries are not clogged.,Cardiovascular health
+2489B.mp4,./features/pose_data/2489B.npy,2489,We need to ensure your arteries are not clogged.,Cardiovascular health
+2509B.mp4,./features/pose_data/2509B.npy,2509,I need someone to talk to about how I feel.,Emotional Phrase
+2562B.mp4,./features/pose_data/2562B.npy,2562,I am hopeful that I'll regain my strength soon.,Emotional Phrase
+2573D.mp4,./features/pose_data/2573D.npy,2573,I feel anxious about the impact on my family.,Emotional Phrase
+2577D.mp4,./features/pose_data/2577D.npy,2577,I feel scared about the potential for long-term effects.,Emotional Phrase
+2607B.mp4,./features/pose_data/2607B.npy,2607,Thank you so much for being there for me.,Emotional Phrase
+2645D.mp4,./features/pose_data/2645D.npy,2645,"I wish I could take away your pain, but all I can do is stay close and offer my support.",Emotional Phrase
+2666D.mp4,./features/pose_data/2666D.npy,2666,"Thank you for taking such good care of me, it really brightens my day when you check in.",Emotional Phrase
+2738D.mp4,./features/pose_data/2738D.npy,2738,Do I need to fast before the test?,Questions from patients
+2749D.mp4,./features/pose_data/2749D.npy,2749,What should I avoid while recovering?,Questions from patients
+2749B.mp4,./features/pose_data/2749B.npy,2749,What should I avoid while recovering?,Questions from patients
+2752D.mp4,./features/pose_data/2752D.npy,2752,How will this condition affect my mental health?,Questions from patients
+2752B.mp4,./features/pose_data/2752B.npy,2752,How will this condition affect my mental health?,Questions from patients
+2789B.mp4,./features/pose_data/2789B.npy,2789,Can I take this medication if I have a history of blood clots?,Questions from patients
+2798B.mp4,./features/pose_data/2798B.npy,2798,What do the results of my X-ray/CT scan mean?,Questions from patients
+2806D.mp4,./features/pose_data/2806D.npy,2806,How will this condition affect my ability to maintain a healthy diet?,Questions from patients
+2826B.mp4,./features/pose_data/2826B.npy,2826,How long will the recovery process take?,Questions from patients
+2826D.mp4,./features/pose_data/2826D.npy,2826,How long will the recovery process take?,Questions from patients
+2844D.mp4,./features/pose_data/2844D.npy,2844,Are there any hospital rules I should know about?,Questions from patients
+2872B.mp4,./features/pose_data/2872B.npy,2872,What kind of follow-up care will I need once I’m discharged?,Questions from patients
+2891D.mp4,./features/pose_data/2891D.npy,2891,"If my test results come back normal, does that mean I’m completely fine?",Questions from patients
+2948B.mp4,./features/pose_data/2948B.npy,2948,Your cough is not stopping. I want to check if it is a long-term problem.,Respiratory & Pulmonary Care 
+2959B.mp4,./features/pose_data/2959B.npy,2959,Stopping smoking helps your health. We can talk about how to stop.,Respiratory & Pulmonary Care 
+2960D.mp4,./features/pose_data/2960D.npy,2960,"If you feel short breath or cough a lot, we need to check your lungs.",Respiratory & Pulmonary Care 
+2961D.mp4,./features/pose_data/2961D.npy,2961,A chest X-ray can help us check if smoking has hurt your lungs.,Respiratory & Pulmonary Care 
+2965D.mp4,./features/pose_data/2965D.npy,2965,We will do a chest X-ray to check.,Respiratory & Pulmonary Care 
+3022E.mp4,./features/pose_data/3022E.npy,3022,Thigh,Human Body Parts
+3022C.mp4,./features/pose_data/3022C.npy,3022,Thigh,Human Body Parts
+3033E.mp4,./features/pose_data/3033E.npy,3033,Jaw,Human Body Parts
+3047E.mp4,./features/pose_data/3047E.npy,3047,Muscles,Human Body Parts
+3053E.mp4,./features/pose_data/3053E.npy,3053,Face,Human Body Parts
+3059E.mp4,./features/pose_data/3059E.npy,3059,Adam's apple,Human Body Parts
+3117E.mp4,./features/pose_data/3117E.npy,3117,Have you been feeling hopeless or sad?,Mental health interactions
+3118E.mp4,./features/pose_data/3118E.npy,3118,Do you have a history of depression or anxiety?,Mental health interactions
+3119E.mp4,./features/pose_data/3119E.npy,3119,Have you been sleeping well recently?,Mental health interactions
+3139C.mp4,./features/pose_data/3139C.npy,3139,Have you been experiencing any hallucinations?,Mental health interactions
+3157E.mp4,./features/pose_data/3157E.npy,3157,I take medication for my mental health.,Mental health interactions
+3185C.mp4,./features/pose_data/3185C.npy,3185,Do you feel like your mental health is improving?,Mental health interactions
+3217C.mp4,./features/pose_data/3217C.npy,3217,Do you feel like you’re able to maintain a healthy sleep schedule?,Mental health interactions
+3217E.mp4,./features/pose_data/3217E.npy,3217,Do you feel like you’re able to maintain a healthy sleep schedule?,Mental health interactions
+3218E.mp4,./features/pose_data/3218E.npy,3218,Have you tried any sleep hygiene practices to improve your rest?,Mental health interactions
+3233C.mp4,./features/pose_data/3233C.npy,3233,Do you feel like you’re able to maintain a healthy self-esteem?,Mental health interactions
+3279E.mp4,./features/pose_data/3279E.npy,3279,Do you feel like you’re able to manage creative blocks?,Mental health interactions
+3301C.mp4,./features/pose_data/3301C.npy,3301,Do you feel like you’re able to maintain a healthy sense of gratitude?,Mental health interactions
+3339C.mp4,./features/pose_data/3339C.npy,3339,Diarrhea can be a sign of an infection—drink clean water.,Infectious disease and prevention
+3359E.mp4,./features/pose_data/3359E.npy,3359,Seek early treatment if you notice signs of infection.,Infectious disease and prevention
+3365E.mp4,./features/pose_data/3365E.npy,3365,Prevent malaria by sleeping under a treated mosquito net.,Infectious disease and prevention
+3376E.mp4,./features/pose_data/3376E.npy,3376,Rest is important for the body to fight infections.,Infectious disease and prevention
+3376C.mp4,./features/pose_data/3376C.npy,3376,Rest is important for the body to fight infections.,Infectious disease and prevention
+3380E.mp4,./features/pose_data/3380E.npy,3380,Keep windows open for fresh air and proper ventilation.,Infectious disease and prevention
+3398C.mp4,./features/pose_data/3398C.npy,3398,Keep garbage bins closed to stop pests from spreading disease.,Infectious disease and prevention
+3406E.mp4,./features/pose_data/3406E.npy,3406,Practice good wound care to avoid bacterial infections.,Infectious disease and prevention
+3408C.mp4,./features/pose_data/3408C.npy,3408,Use clean running water when washing hands and dishes.,Infectious disease and prevention
+3451C.mp4,./features/pose_data/3451C.npy,3451,Avoid contact with people who have contagious diseases.,Infectious disease and prevention
+3466C.mp4,./features/pose_data/3466C.npy,3466,Avoid shaking hands with people who have flu or colds.,Infectious disease and prevention
+3498C.mp4,./features/pose_data/3498C.npy,3498,Ensure your pet is vaccinated to prevent zoonotic diseases.,Infectious disease and prevention
+3502D.mp4,./features/pose_data/3502D.npy,3502,"If your baby has trouble swallowing, let me know.",Pediatric interaction
+3542A.mp4,./features/pose_data/3542A.npy,3542,"If your son complains of dizziness, let me know.",Pediatric interaction
+3575D.mp4,./features/pose_data/3575D.npy,3575,Does your son have trouble holding objects?,Pediatric interaction
+3576A.mp4,./features/pose_data/3576A.npy,3576,Your little one should avoid eating too fast.,Pediatric interaction
+3602D.mp4,./features/pose_data/3602D.npy,3602,"If your baby is constipated, give more fiber foods.",Pediatric interaction
+3622C.mp4,./features/pose_data/3622C.npy,3622,Your baby should rest when they feel sick.,Pediatric interaction
+3653A.mp4,./features/pose_data/3653A.npy,3653,Your young one should have enough time to play.,Pediatric interaction
+3670C.mp4,./features/pose_data/3670C.npy,3670,Has your son been washing his hands regularly?,Pediatric interaction
+3670D.mp4,./features/pose_data/3670D.npy,3670,Has your son been washing his hands regularly?,Pediatric interaction
+3670A.mp4,./features/pose_data/3670A.npy,3670,Has your son been washing his hands regularly?,Pediatric interaction
+3673A.mp4,./features/pose_data/3673A.npy,3673,Make sure your little one brushes their teeth before bed.,Pediatric interaction
+3675C.mp4,./features/pose_data/3675C.npy,3675,Encourage your baby to play outside in the sunshine.,Pediatric interaction
+3740C.mp4,./features/pose_data/3740C.npy,3740,Pay attention to changes in your skin or hair.,Geriatric Interactions
+3774C.mp4,./features/pose_data/3774C.npy,3774,Take your time when eating to avoid choking.,Geriatric Interactions
+3781C.mp4,./features/pose_data/3781C.npy,3781,Let me know if your skin feels itchy or irritated.,Geriatric Interactions
+3792D.mp4,./features/pose_data/3792D.npy,3792,Spend time in the sun for a little while each day.,Geriatric Interactions
+3804C.mp4,./features/pose_data/3804C.npy,3804,Clean your tongue to reduce bad breath.,Dental Interactions
+3818A.mp4,./features/pose_data/3818A.npy,3818,Get a dental cleaning every six months.,Dental Interactions
+3821A.mp4,./features/pose_data/3821A.npy,3821,Check your teeth for cavities regularly.,Dental Interactions
+3850A.mp4,./features/pose_data/3850A.npy,3850,Have you been flossing regularly?,Dental Interactions
+3877C.mp4,./features/pose_data/3877C.npy,3877,Have you had cavities treated recently?,Dental Interactions
+3877A.mp4,./features/pose_data/3877A.npy,3877,Have you had cavities treated recently?,Dental Interactions
+3913C.mp4,./features/pose_data/3913C.npy,3913,Have you noticed changes in your appetite?,Nutrition and Diet
+3930C.mp4,./features/pose_data/3930C.npy,3930,"Do you eat foods with calcium, like milk or alternatives?",Nutrition and Diet
+3930A.mp4,./features/pose_data/3930A.npy,3930,"Do you eat foods with calcium, like milk or alternatives?",Nutrition and Diet
+3933A.mp4,./features/pose_data/3933A.npy,3933,Do you sometimes feel heartburn or discomfort in your chest?,Nutrition and Diet
+3936A.mp4,./features/pose_data/3936A.npy,3936,Does your mood change because of what you eat?,Nutrition and Diet
+3942C.mp4,./features/pose_data/3942C.npy,3942,It’s good to drink enough water throughout the day.,Nutrition and Diet
+3942A.mp4,./features/pose_data/3942A.npy,3942,It’s good to drink enough water throughout the day.,Nutrition and Diet
+3957C.mp4,./features/pose_data/3957C.npy,3957,Be aware of the health advisories for the country you’re visiting.,Travel Medicine
+3957A.mp4,./features/pose_data/3957A.npy,3957,Be aware of the health advisories for the country you’re visiting.,Travel Medicine
+3978C.mp4,./features/pose_data/3978C.npy,3978,Be prepared for any changes in your health due to travel.,Travel Medicine
+3980A.mp4,./features/pose_data/3980A.npy,3980,"If you experience any health concerns while traveling, don't hesitate to seek help.",Travel Medicine
+3989A.mp4,./features/pose_data/3989A.npy,3989,It’s good to have a list of local drugstores in case you need to refill prescriptions.,Travel Medicine
+3991C.mp4,./features/pose_data/3991C.npy,3991,"If you're going to a tropical destination, be sure to pack mosquito repellents.",Travel Medicine
+3993C.mp4,./features/pose_data/3993C.npy,3993,Check if any special travel accommodations are needed for your health condition.,Travel Medicine
+3994C.mp4,./features/pose_data/3994C.npy,3994,"If you have any allergies, make sure to carry an EpiPen if needed.",Travel Medicine
+3994A.mp4,./features/pose_data/3994A.npy,3994,"If you have any allergies, make sure to carry an EpiPen if needed.",Travel Medicine
+3998A.mp4,./features/pose_data/3998A.npy,3998,Keep track of your medications to avoid running out while abroad.,Travel Medicine
+4010C.mp4,./features/pose_data/4010C.npy,4010,Your acne may be caused by hormonal changes.,Dermatology and skin conditions
+4028A.mp4,./features/pose_data/4028A.npy,4028,Your hives may be caused by an allergic reaction.,Dermatology and skin conditions

@@ -1,0 +1,39 @@
+{
+  "artifacts": [
+    {
+      "name": "sign_encoder.onnx",
+      "size_bytes": 3564736,
+      "md5": "2a63c3853628349f710ed23d433bcd9a"
+    },
+    {
+      "name": "sign_encoder.ts",
+      "size_bytes": 4115918,
+      "md5": "f1598fbc6fffb93808236705606e5098"
+    },
+    {
+      "name": "embeddings.npy",
+      "size_bytes": 1517696,
+      "md5": "8a2d5918fc1f021360815f0fba3a7b56"
+    },
+    {
+      "name": "embeddings_map.csv",
+      "size_bytes": 174919,
+      "md5": "ee6ee6d8ad30a211f233d99b13fe8d6f"
+    },
+    {
+      "name": "prototypes.npz",
+      "size_bytes": 175182,
+      "md5": "e8898883165504e01017d1808b22436c"
+    },
+    {
+      "name": "training_history.csv",
+      "size_bytes": 15948,
+      "md5": "958d9675610443211e11d913070f709d"
+    },
+    {
+      "name": "model_config.json",
+      "size_bytes": 1022,
+      "md5": "ac52ed3e5aa7ab430f91359365085b8b"
+    }
+  ]
+}
