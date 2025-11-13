@@ -327,4 +327,3 @@ class OnnxSignInferenceService:
 
     def random_sample(self) -> dict:
         return random.choice(self._mapping_records).copy()
-*** End File
