@@ -48,7 +48,7 @@ class Settings:
         embeddings_path = Path(os.getenv("EMBEDDINGS_PATH", models_dir / "embeddings.npy")).resolve()
         mapping_path = Path(os.getenv("MAPPING_PATH", models_dir / "embeddings_map.csv")).resolve()
         prototypes_env = os.getenv("PROTOTYPES_PATH", models_dir / "prototypes.npz")
-        prototypes_path = Path(prototypes_env).resolve() if prototypes_env else None
+        prototypes_path = Path(prototypes_env).expanduser().resolve() if prototypes_env else None
         default_videos_dir = base_dir.parent / "sample_dataset" / "videos"
         videos_dir_env = os.getenv("VIDEOS_DIR")
         if videos_dir_env:
@@ -57,9 +57,22 @@ class Settings:
             videos_dir_candidate = default_videos_dir.resolve()
         else:
             videos_dir_candidate = None
-        global_stats_path = Path(
-            os.getenv("GLOBAL_STATS_PATH", base_dir.parent / "proc" / "global_stats.npz")
-        ).resolve()
+        global_stats_env = os.getenv("GLOBAL_STATS_PATH")
+        if global_stats_env:
+            global_stats_path = Path(global_stats_env).expanduser().resolve()
+        else:
+            stats_candidates = [
+                models_dir / "global_stats.npz",
+                base_dir.parent / "proc" / "global_stats.npz",
+            ]
+            global_stats_path = None
+            for candidate in stats_candidates:
+                resolved_candidate = candidate.resolve()
+                if resolved_candidate.exists():
+                    global_stats_path = resolved_candidate
+                    break
+            if global_stats_path is None:
+                global_stats_path = stats_candidates[0].resolve()
         videos_base_url_env = os.getenv("VIDEOS_BASE_URL")
         videos_base_url = videos_base_url_env.rstrip("/") if videos_base_url_env else None
 
