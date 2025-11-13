@@ -79,7 +79,7 @@ class Settings:
         seq_len = int(os.getenv("SEQ_LEN", 64))
         feature_dim = int(os.getenv("FEATURE_DIM", 540))
         top_k = int(os.getenv("DEFAULT_TOP_K", 5))
-        use_gpu = cls._bool_from_env("ENABLE_CUDA", True)
+        use_gpu = cls._bool_from_env("ENABLE_CUDA", False)
         motion_floor = float(os.getenv("MOTION_FLOOR", 7.5e-4))
         sim_threshold = float(os.getenv("SIM_THRESHOLD", 0.58))
         sim_margin = float(os.getenv("SIM_MARGIN", 0.10))

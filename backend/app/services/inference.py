@@ -3,6 +3,7 @@ from __future__ import annotations
 import math
 import random
 import threading
+from numbers import Integral
 from pathlib import Path
 from typing import Iterable, List, Optional
 
@@ -77,6 +78,11 @@ class OnnxSignInferenceService:
         self._input_name = self._session.get_inputs()[0].name
         self._output_name = self._session.get_outputs()[0].name
         self._provider = self._session.get_providers()[0]
+
+        output_info = self._session.get_outputs()[0]
+        last_dim = output_info.shape[-1] if output_info.shape else None
+        embedding_dim = int(last_dim) if isinstance(last_dim, Integral) else None
+        self._embedding_dim: Optional[int] = embedding_dim
 
         self._global_mean, self._global_std = self._load_global_stats(settings.global_stats_path)
         self._embeddings = self._load_reference_embeddings(settings.embeddings_path)
@@ -170,6 +176,8 @@ class OnnxSignInferenceService:
             embedding = embedding[0]
         elif embedding.ndim != 1:
             raise ValueError("Unexpected embedding shape returned from model")
+        if self._embedding_dim is None:
+            self._embedding_dim = int(embedding.shape[0])
         norm = np.linalg.norm(embedding) + 1e-8
         return embedding / norm
 
@@ -183,6 +191,7 @@ class OnnxSignInferenceService:
         dtw_meta: dict[int, dict[str, float]] = {}
 
         if self._dtw_enabled:
+            assert fastdtw is not None  # Narrow type for static checkers
             top_candidates = refined_scores.argsort()[::-1][: self._settings.dtw_topk]
             for idx in top_candidates:
                 ref_seq = self._load_reference_sequence(idx)
@@ -300,8 +309,14 @@ class OnnxSignInferenceService:
 
     def _load_reference_embeddings(self, path: str | Path) -> np.ndarray:
         data = np.load(path)
-        if data.ndim != 2 or data.shape[1] != self._settings.feature_dim:
-            raise ValueError("Embeddings array must be 2-D with expected feature dimension")
+        if data.ndim != 2:
+            raise ValueError("Embeddings array must be 2-D")
+        if self._embedding_dim is None:
+            self._embedding_dim = int(data.shape[1])
+        elif data.shape[1] != self._embedding_dim:
+            raise ValueError(
+                f"Embeddings dimension mismatch: expected {self._embedding_dim}, received {data.shape[1]}"
+            )
         norms = np.linalg.norm(data, axis=1, keepdims=True) + 1e-8
         return data / norms
 
@@ -322,6 +337,10 @@ class OnnxSignInferenceService:
         lookup: dict[int, np.ndarray] = {}
         for sid, emb in zip(blob["sentence_ids"], blob["embeddings"]):
             vec = emb / (np.linalg.norm(emb) + 1e-8)
+            if self._embedding_dim is not None and vec.shape[0] != self._embedding_dim:
+                raise ValueError(
+                    f"Prototype embedding dimension mismatch: expected {self._embedding_dim}, received {vec.shape[0]}"
+                )
             lookup[int(sid)] = vec.astype(np.float32)
         return lookup
 
