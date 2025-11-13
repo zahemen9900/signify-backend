@@ -119,7 +119,7 @@ class OnnxSignInferenceService:
         return self._dtw_enabled
 
     def _warmup(self) -> None:
-        dummy_frames = max(self._min_input_frames, min(self._settings.seq_len, 32))
+        dummy_frames = self._settings.seq_len
         dummy = np.zeros((1, dummy_frames, self._settings.feature_dim), dtype=np.float32)
         with self._lock:
             self._session.run([self._output_name], {self._input_name: dummy})
@@ -158,11 +158,16 @@ class OnnxSignInferenceService:
 
     def _prepare_sequence(self, seq: np.ndarray, *, expand: bool = True) -> np.ndarray:
         data = seq.astype(np.float32, copy=True)
+        if data.shape[0] == 0:
+            raise ValueError("Sequence contains no frames")
         if data.shape[0] > self._settings.seq_len:
             data = center_time_crop(data, self._settings.seq_len)
         data = normalize_with_stats(data, self._global_mean, self._global_std)
         if data.shape[0] < self._min_input_frames:
             pad = np.repeat(data[-1:], self._min_input_frames - data.shape[0], axis=0)
+            data = np.vstack([data, pad])
+        if data.shape[0] < self._settings.seq_len:
+            pad = np.repeat(data[-1:], self._settings.seq_len - data.shape[0], axis=0)
             data = np.vstack([data, pad])
         if expand:
             return np.expand_dims(data, axis=0)
