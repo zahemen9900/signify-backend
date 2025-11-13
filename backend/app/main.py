@@ -2,9 +2,9 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from fastapi import Depends, FastAPI, HTTPException, status
+from fastapi import Depends, FastAPI, HTTPException, Response, status
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, RedirectResponse
 
 from .dependencies import get_inference_service, get_service_settings
 from .schemas import ConfigResponse, HealthResponse, InferenceResponse, SampleMetadata, SequencePayload
@@ -63,9 +63,15 @@ async def get_config() -> ConfigResponse:
 async def random_sample(
     service: OnnxSignInferenceService = Depends(get_inference_service),
 ) -> SampleMetadata:
+    settings = get_service_settings()
     record = service.random_sample()
     video_file = record.get("video_file")
-    video_url = f"/videos/{video_file}" if video_file else None
+    video_url = None
+    if video_file:
+        if settings.videos_dir:
+            video_url = f"/videos/{video_file}"
+        elif settings.videos_base_url:
+            video_url = f"{settings.videos_base_url}/{video_file}"
     return SampleMetadata(
         sentence_id=int(record.get("sentence_id", -1)),
         sentence=record.get("sentence"),
@@ -75,16 +81,21 @@ async def random_sample(
     )
 
 
-@app.get("/videos/{filename}", response_class=FileResponse, tags=["media"])
-async def stream_reference_video(filename: str) -> FileResponse:
+@app.get("/videos/{filename}", tags=["media"])
+async def stream_reference_video(filename: str) -> Response:
     settings = get_service_settings()
     safe_name = Path(filename).name
-    file_path = settings.videos_dir / safe_name
-    if not file_path.exists() or not file_path.is_file():
-        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Video not found")
-    if file_path.suffix.lower() != ".mp4":
-        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Unsupported media type")
-    return FileResponse(file_path, media_type="video/mp4", filename=safe_name)
+    if settings.videos_dir:
+        file_path = settings.videos_dir / safe_name
+        if not file_path.exists() or not file_path.is_file():
+            raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Video not found")
+        if file_path.suffix.lower() != ".mp4":
+            raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Unsupported media type")
+        return FileResponse(file_path, media_type="video/mp4", filename=safe_name)
+    if settings.videos_base_url:
+        remote_url = f"{settings.videos_base_url}/{safe_name}"
+        return RedirectResponse(url=remote_url)
+    raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Video streaming disabled")
 
 
 @app.post("/v1/inference", response_model=InferenceResponse, tags=["inference"])

@@ -21,7 +21,8 @@ class Settings:
     prototypes_path: Optional[Path]
     global_stats_path: Path
     use_gpu: bool
-    videos_dir: Path
+    videos_dir: Optional[Path]
+    videos_base_url: Optional[str]
     motion_floor: float
     sim_threshold: float
     sim_margin: float
@@ -48,12 +49,19 @@ class Settings:
         mapping_path = Path(os.getenv("MAPPING_PATH", models_dir / "embeddings_map.csv")).resolve()
         prototypes_env = os.getenv("PROTOTYPES_PATH", models_dir / "prototypes.npz")
         prototypes_path = Path(prototypes_env).resolve() if prototypes_env else None
-        videos_dir = Path(
-            os.getenv("VIDEOS_DIR", base_dir.parent / "sample_dataset" / "videos")
-        ).resolve()
+        default_videos_dir = base_dir.parent / "sample_dataset" / "videos"
+        videos_dir_env = os.getenv("VIDEOS_DIR")
+        if videos_dir_env:
+            videos_dir_candidate: Optional[Path] = Path(videos_dir_env).expanduser().resolve()
+        elif default_videos_dir.exists():
+            videos_dir_candidate = default_videos_dir.resolve()
+        else:
+            videos_dir_candidate = None
         global_stats_path = Path(
             os.getenv("GLOBAL_STATS_PATH", base_dir.parent / "proc" / "global_stats.npz")
         ).resolve()
+        videos_base_url_env = os.getenv("VIDEOS_BASE_URL")
+        videos_base_url = videos_base_url_env.rstrip("/") if videos_base_url_env else None
 
         seq_len = int(os.getenv("SEQ_LEN", 64))
         feature_dim = int(os.getenv("FEATURE_DIM", 540))
@@ -74,12 +82,17 @@ class Settings:
         for path in (onnx_model, embeddings_path, mapping_path):
             if not path.exists():
                 raise FileNotFoundError(f"Required model artifact missing: {path}")
-        if not videos_dir.exists():
-            raise FileNotFoundError(f"Reference video directory not found: {videos_dir}")
         if not global_stats_path.exists():
             raise FileNotFoundError(f"Global stats file not found: {global_stats_path}")
         if prototypes_path and not prototypes_path.exists():
             prototypes_path = None
+
+        if videos_dir_candidate and not videos_dir_candidate.exists():
+            raise FileNotFoundError(f"Reference video directory not found: {videos_dir_candidate}")
+        videos_dir = videos_dir_candidate
+
+        if not videos_dir and not videos_base_url:
+            print("Warning: no local video directory or base URL configured; /videos endpoint will be disabled.")
 
         return cls(
             seq_len=seq_len,
@@ -93,6 +106,7 @@ class Settings:
             global_stats_path=global_stats_path,
             use_gpu=use_gpu,
             videos_dir=videos_dir,
+            videos_base_url=videos_base_url,
             motion_floor=motion_floor,
             sim_threshold=sim_threshold,
             sim_margin=sim_margin,
